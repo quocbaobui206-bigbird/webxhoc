@@ -28,6 +28,9 @@ CREATE TABLE IF NOT EXISTS attempts(
 `);
 
 // Seed lần đầu từ data/seed.json
+// Cột source: 'web' = bài ngẫu nhiên lấy từ Open Trivia DB
+if (!db.prepare('PRAGMA table_info(lessons)').all().some(c => c.name === 'source')) db.exec('ALTER TABLE lessons ADD COLUMN source TEXT');
+
 // Bài học mới thêm vào seed.json (id chưa có trong DB) cũng được nạp ở các lần chạy sau
 {
   const seed = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'seed.json'), 'utf8'));
@@ -46,7 +49,7 @@ CREATE TABLE IF NOT EXISTS attempts(
   }
 }
 
-const qLessons = db.prepare('SELECT id,subject,name,level,description FROM lessons ORDER BY id');
+const qLessons = db.prepare('SELECT id,subject,name,level,description,source FROM lessons ORDER BY id');
 const qQuestions = db.prepare('SELECT lesson_id,text,options,answer,explanation FROM questions ORDER BY lesson_id,position');
 const qLesson = db.prepare('SELECT total FROM (SELECT COUNT(*) total FROM questions WHERE lesson_id=?) WHERE total>0');
 const insAttempt = db.prepare('INSERT INTO attempts(lesson_id,score,total,pct) VALUES(?,?,?,?)');
@@ -58,7 +61,58 @@ function getLessons() {
     if (!byLesson.has(q.lesson_id)) byLesson.set(q.lesson_id, []);
     byLesson.get(q.lesson_id).push([q.text, JSON.parse(q.options), q.answer, q.explanation]);
   }
-  return qLessons.all().map(l => ({ id: l.id, sub: l.subject, name: l.name, level: l.level, desc: l.description, q: byLesson.get(l.id) || [] }));
+  return qLessons.all().map(l => ({ id: l.id, sub: l.subject, name: l.name, level: l.level, desc: l.description, source: l.source, q: byLesson.get(l.id) || [] }));
+}
+
+// ---- Bài ngẫu nhiên từ Open Trivia DB (https://opentdb.com, CC BY-SA 4.0, tiếng Anh) ----
+const CATEGORY = {
+  'Toán': 19, 'Ngữ văn': 10, 'Tiếng Anh': 9, 'Khoa học': 17, 'Vật lý': 17, 'Hóa học': 17, 'Sinh học': 17,
+  'Giáo dục công dân': 9, 'Lịch sử': 23, 'Địa lí': 22, 'Tin học': 18, 'Công nghệ': 30,
+  'Giáo dục thể chất': 21, 'Âm nhạc': 12, 'Mĩ thuật': 25 };
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+let chain = Promise.resolve(), lastCall = 0;
+// Open Trivia DB giới hạn 1 yêu cầu / 5 giây / IP nên xếp hàng các yêu cầu
+function fetchTrivia(cat, amount) {
+  const p = chain.then(async () => {
+    for (let i = 0; i < 2; i++) {
+      const wait = lastCall + 5500 - Date.now();
+      if (wait > 0) await sleep(wait);
+      lastCall = Date.now();
+      const r = await fetch(`https://opentdb.com/api.php?amount=${amount}&category=${cat}&type=multiple&encode=url3986`, { signal: AbortSignal.timeout(10000) });
+      const j = await r.json();
+      if (j.response_code === 0) return j.results;
+      if (j.response_code !== 5) throw new Error('opentdb code ' + j.response_code);
+    }
+    throw new Error('opentdb rate limit');
+  });
+  chain = p.catch(() => {});
+  return p;
+}
+const dec = decodeURIComponent;
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const insWeb = db.prepare("INSERT INTO lessons(id,subject,name,level,description,source) VALUES((SELECT MAX(999,COALESCE(MAX(id),0))+1 FROM lessons),?,?,?,?,'web') RETURNING id");
+const updWeb = db.prepare("UPDATE lessons SET name=?, description=?, level='Ngẫu nhiên', source='web' WHERE id=?");
+const delQs = db.prepare('DELETE FROM questions WHERE lesson_id=?');
+const qSource = db.prepare('SELECT subject,source FROM lessons WHERE id=?');
+const iqWeb = db.prepare('INSERT INTO questions(lesson_id,position,text,options,answer,explanation) VALUES(?,?,?,?,?,?)');
+
+// Tạo bài ngẫu nhiên mới; nếu có lessonId thì xóa câu hỏi cũ và thay bằng bài khác (giữ id để không mất lịch sử điểm)
+async function makeWebLesson(subject, lessonId) {
+  const results = await fetchTrivia(CATEGORY[subject], 5);
+  const name = 'Ngẫu nhiên: ' + dec(results[0].category).replace(/^[^:]+:\s*/, '');
+  const desc = 'Câu hỏi tiếng Anh lấy từ Open Trivia DB (CC BY-SA 4.0). Làm xong bài này sẽ được thay bằng bài khác.';
+  db.exec('BEGIN');
+  try {
+    if (lessonId) { delQs.run(lessonId); updWeb.run(name, desc, lessonId); }
+    else lessonId = insWeb.get(subject, name, 'Ngẫu nhiên', desc).id;
+    results.forEach((r, i) => {
+      const correct = dec(r.correct_answer);
+      const opts = shuffle([correct, ...r.incorrect_answers.map(dec)]);
+      iqWeb.run(lessonId, i, dec(r.question), JSON.stringify(opts), opts.indexOf(correct), 'Đáp án đúng: ' + correct);
+    });
+    db.exec('COMMIT');
+  } catch (e) { db.exec('ROLLBACK'); throw e; }
+  return getLessons().find(l => l.id === lessonId);
 }
 
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon' };
@@ -70,6 +124,17 @@ http.createServer(async (req, res) => {
     const url = new URL(req.url, 'http://x');
     if (url.pathname === '/api/lessons' && req.method === 'GET') return json(res, 200, getLessons());
     if (url.pathname === '/api/stats' && req.method === 'GET') return json(res, 200, qStats.get());
+    if (url.pathname === '/api/random' && req.method === 'POST') {
+      let b; try { b = JSON.parse(await readBody(req)); } catch { return json(res, 400, { error: 'bad json' }); }
+      const subject = b.subject in CATEGORY ? b.subject : Object.keys(CATEGORY)[Math.floor(Math.random() * Object.keys(CATEGORY).length)];
+      try { return json(res, 201, await makeWebLesson(subject)); } catch (e) { console.error(e.message); return json(res, 502, { error: 'Không lấy được bài từ web, thử lại sau vài giây.' }); }
+    }
+    const rep = url.pathname.match(/^\/api\/lessons\/(\d+)\/replace$/);
+    if (rep && req.method === 'POST') {
+      const row = qSource.get(+rep[1]);
+      if (!row) return json(res, 404, { error: 'Không có bài này.' });
+      try { return json(res, 200, await makeWebLesson(row.subject, +rep[1])); } catch (e) { console.error(e.message); return json(res, 502, { error: 'Không lấy được bài từ web, thử lại sau vài giây.' }); }
+    }
     if (url.pathname === '/api/attempts' && req.method === 'POST') {
       let b; try { b = JSON.parse(await readBody(req)); } catch { return json(res, 400, { error: 'bad json' }); }
       const lid = +b.lesson_id, score = +b.score;
