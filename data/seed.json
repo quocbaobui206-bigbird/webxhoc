@@ -1,0 +1,587 @@
+[
+ {
+  "id": 1,
+  "subject": "Toán",
+  "name": "Hằng đẳng thức đáng nhớ",
+  "level": "Cơ bản",
+  "desc": "Ôn tập bình phương và lập phương.",
+  "questions": [
+   {
+    "text": "Khai triển (x + 2)² được gì?",
+    "options": [
+     "x²+2x+4",
+     "x²+4x+4",
+     "x²+4"
+    ],
+    "answer": 1,
+    "explain": "(a+b)²=a²+2ab+b²."
+   },
+   {
+    "text": "x²−9 phân tích thành nhân tử là:",
+    "options": [
+     "(x−3)(x+3)",
+     "(x−3)²",
+     "(x+9)(x−1)"
+    ],
+    "answer": 0,
+    "explain": "Hiệu hai bình phương."
+   },
+   {
+    "text": "(x−2)³ bằng:",
+    "options": [
+     "x³−6x²+12x−8",
+     "x³−2x²+4x−8",
+     "x³−8"
+    ],
+    "answer": 0,
+    "explain": "(a−b)³=a³−3a²b+3ab²−b³."
+   },
+   {
+    "text": "x²+6x+9 bằng:",
+    "options": [
+     "(x+6)²",
+     "(x+3)²",
+     "(x−3)²"
+    ],
+    "answer": 1,
+    "explain": "Tam thức là bình phương của x+3."
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "subject": "Toán",
+  "name": "Phân tích đa thức",
+  "level": "Ôn tập",
+  "desc": "Đặt nhân tử chung và nhóm hạng tử.",
+  "questions": [
+   {
+    "text": "x²+5x bằng:",
+    "options": [
+     "x(x+5)",
+     "5(x+1)",
+     "(x+5)²"
+    ],
+    "answer": 0,
+    "explain": "Đặt nhân tử chung x."
+   },
+   {
+    "text": "x³−8 bằng:",
+    "options": [
+     "(x−2)³",
+     "(x−2)(x²+2x+4)",
+     "(x+2)³"
+    ],
+    "answer": 1,
+    "explain": "Hiệu hai lập phương."
+   },
+   {
+    "text": "x²−4x+4 bằng:",
+    "options": [
+     "(x+2)²",
+     "(x−2)²",
+     "(x−4)²"
+    ],
+    "answer": 1,
+    "explain": "x²−4x+4=(x−2)²."
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "subject": "Ngữ văn",
+  "name": "Đọc hiểu cơ bản",
+  "level": "Cơ bản",
+  "desc": "Nhận biết nội dung và ý chính.",
+  "questions": [
+   {
+    "text": "Câu chủ đề thường có vai trò gì?",
+    "options": [
+     "Nêu ý chính đoạn văn",
+     "Chỉ liệt kê ví dụ",
+     "Không liên quan nội dung"
+    ],
+    "answer": 0,
+    "explain": "Câu chủ đề nêu nội dung khái quát."
+   },
+   {
+    "text": "So sánh là biện pháp tu từ dùng để:",
+    "options": [
+     "Đối chiếu sự vật có nét tương đồng",
+     "Lặp âm đầu",
+     "Đảo trật tự câu"
+    ],
+    "answer": 0,
+    "explain": "So sánh làm nổi bật đặc điểm sự vật."
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "subject": "Tiếng Anh",
+  "name": "English vocabulary",
+  "level": "Cơ bản",
+  "desc": "Từ vựng và ngữ pháp thông dụng.",
+  "questions": [
+   {
+    "text": "“Apple” nghĩa là gì?",
+    "options": [
+     "Quả cam",
+     "Quả táo",
+     "Quả chuối"
+    ],
+    "answer": 1,
+    "explain": "Apple là quả táo."
+   },
+   {
+    "text": "She ___ a student.",
+    "options": [
+     "am",
+     "are",
+     "is"
+    ],
+    "answer": 2,
+    "explain": "Chủ ngữ She đi với is."
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "subject": "Khoa học",
+  "name": "Kiến thức khoa học",
+  "level": "Ôn tập",
+  "desc": "Một vài câu hỏi khoa học phổ thông.",
+  "questions": [
+   {
+    "text": "Nước đóng băng ở nhiệt độ nào (áp suất thường)?",
+    "options": [
+     "0°C",
+     "50°C",
+     "100°C"
+    ],
+    "answer": 0,
+    "explain": "Nước tinh khiết đóng băng ở khoảng 0°C."
+   },
+   {
+    "text": "Hành tinh gần Mặt Trời nhất là:",
+    "options": [
+     "Trái Đất",
+     "Sao Thủy",
+     "Sao Hỏa"
+    ],
+    "answer": 1,
+    "explain": "Sao Thủy là hành tinh gần Mặt Trời nhất."
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "subject": "Vật lý",
+  "name": "Tốc độ chuyển động",
+  "level": "Cơ bản",
+  "desc": "Tìm hiểu tốc độ và cách tính tốc độ.",
+  "questions": [
+   {
+    "text": "Công thức tính tốc độ là:",
+    "options": [
+     "v = s × t",
+     "v = s / t",
+     "v = t / s"
+    ],
+    "answer": 1,
+    "explain": "Tốc độ bằng quãng đường đi được chia cho thời gian: v = s/t."
+   },
+   {
+    "text": "Một bạn đi được 120 m trong 30 s. Tốc độ là:",
+    "options": [
+     "4 m/s",
+     "30 m/s",
+     "90 m/s"
+    ],
+    "answer": 0,
+    "explain": "v = 120/30 = 4 m/s."
+   },
+   {
+    "text": "Đơn vị nào sau đây là đơn vị tốc độ?",
+    "options": [
+     "kg",
+     "m/s",
+     "N"
+    ],
+    "answer": 1,
+    "explain": "Mét trên giây (m/s) là một đơn vị đo tốc độ."
+   },
+   {
+    "text": "Đổi 36 km/h ra m/s được:",
+    "options": [
+     "5 m/s",
+     "10 m/s",
+     "36 m/s"
+    ],
+    "answer": 1,
+    "explain": "36 km/h = 36 ÷ 3,6 = 10 m/s."
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "subject": "Vật lý",
+  "name": "Áp suất",
+  "level": "Cơ bản",
+  "desc": "Áp suất, áp lực và cách làm thay đổi áp suất.",
+  "questions": [
+   {
+    "text": "Áp suất được tính bằng công thức nào?",
+    "options": [
+     "p = F/S",
+     "p = F × S",
+     "p = S/F"
+    ],
+    "answer": 0,
+    "explain": "Áp suất bằng áp lực vuông góc chia cho diện tích bị ép: p = F/S."
+   },
+   {
+    "text": "Đơn vị đo áp suất trong hệ SI là:",
+    "options": [
+     "Niutơn (N)",
+     "Pascal (Pa)",
+     "Kilôgam (kg)"
+    ],
+    "answer": 1,
+    "explain": "Đơn vị áp suất là pascal (Pa), tương đương N/m²."
+   },
+   {
+    "text": "Muốn tăng áp suất khi giữ nguyên áp lực, ta cần:",
+    "options": [
+     "Tăng diện tích bị ép",
+     "Giảm diện tích bị ép",
+     "Không thay đổi diện tích"
+    ],
+    "answer": 1,
+    "explain": "Với áp lực không đổi, diện tích bị ép càng nhỏ thì áp suất càng lớn."
+   },
+   {
+    "text": "Dao sắc dễ cắt hơn dao cùn vì:",
+    "options": [
+     "Lưỡi dao có diện tích tiếp xúc nhỏ hơn",
+     "Dao sắc nặng hơn",
+     "Dao sắc luôn tạo lực lớn hơn"
+    ],
+    "answer": 0,
+    "explain": "Diện tích tiếp xúc nhỏ làm áp suất tăng khi lực tác dụng như nhau."
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "subject": "Vật lý",
+  "name": "Áp suất chất lỏng",
+  "level": "Ôn tập",
+  "desc": "Sự thay đổi áp suất theo độ sâu và bình thông nhau.",
+  "questions": [
+   {
+    "text": "Trong chất lỏng đứng yên, áp suất:",
+    "options": [
+     "Tăng theo độ sâu",
+     "Giảm theo độ sâu",
+     "Không phụ thuộc độ sâu"
+    ],
+    "answer": 0,
+    "explain": "Ở cùng một chất lỏng, càng xuống sâu thì áp suất càng lớn."
+   },
+   {
+    "text": "Áp suất chất lỏng tại một điểm phụ thuộc vào:",
+    "options": [
+     "Độ sâu và trọng lượng riêng của chất lỏng",
+     "Màu sắc chất lỏng",
+     "Hình dạng bình chứa"
+    ],
+    "answer": 0,
+    "explain": "Áp suất chất lỏng phụ thuộc vào trọng lượng riêng và độ sâu: p = d.h."
+   },
+   {
+    "text": "Trong bình thông nhau chứa cùng một chất lỏng đứng yên, mặt thoáng ở các nhánh:",
+    "options": [
+     "Có cùng độ cao",
+     "Luôn khác độ cao",
+     "Phụ thuộc độ rộng nhánh"
+    ],
+    "answer": 0,
+    "explain": "Khi cân bằng và cùng chịu áp suất khí quyển, mặt thoáng ở các nhánh ngang nhau."
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "subject": "Vật lý",
+  "name": "Lực đẩy Archimedes",
+  "level": "Ôn tập",
+  "desc": "Tìm hiểu lực đẩy của chất lỏng tác dụng lên vật.",
+  "questions": [
+   {
+    "text": "Lực đẩy Archimedes có phương và chiều như thế nào?",
+    "options": [
+     "Phương ngang, chiều sang phải",
+     "Phương thẳng đứng, chiều từ dưới lên",
+     "Phương thẳng đứng, chiều từ trên xuống"
+    ],
+    "answer": 1,
+    "explain": "Lực đẩy Archimedes có phương thẳng đứng và chiều từ dưới lên."
+   },
+   {
+    "text": "Độ lớn lực đẩy Archimedes bằng:",
+    "options": [
+     "Trọng lượng phần chất lỏng bị vật chiếm chỗ",
+     "Khối lượng của vật",
+     "Trọng lượng của cả bình chứa"
+    ],
+    "answer": 0,
+    "explain": "Lực đẩy Archimedes bằng trọng lượng phần chất lỏng bị vật chiếm chỗ."
+   },
+   {
+    "text": "Một vật nhúng trong nước chịu lực đẩy của nước hướng:",
+    "options": [
+     "Từ dưới lên",
+     "Từ trên xuống",
+     "Nằm ngang"
+    ],
+    "answer": 0,
+    "explain": "Chất lỏng tác dụng lực đẩy hướng thẳng đứng từ dưới lên vật."
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "subject": "Hóa học",
+  "name": "Nguyên tử và phân tử",
+  "level": "Cơ bản",
+  "desc": "Làm quen với nguyên tử, phân tử và kí hiệu hóa học.",
+  "questions": [
+   {
+    "text": "Hạt vô cùng nhỏ, trung hòa về điện và cấu tạo nên các chất là:",
+    "options": [
+     "Nguyên tử",
+     "Tế bào",
+     "Phân tử nước"
+    ],
+    "answer": 0,
+    "explain": "Nguyên tử là hạt vô cùng nhỏ và trung hòa về điện."
+   },
+   {
+    "text": "Phân tử là:",
+    "options": [
+     "Hạt đại diện cho chất, gồm một số nguyên tử liên kết với nhau",
+     "Một loại tế bào",
+     "Một dụng cụ thí nghiệm"
+    ],
+    "answer": 0,
+    "explain": "Phân tử gồm các nguyên tử liên kết với nhau và đại diện cho chất."
+   },
+   {
+    "text": "Kí hiệu hóa học của oxi là:",
+    "options": [
+     "O",
+     "Ox",
+     "Om"
+    ],
+    "answer": 0,
+    "explain": "Nguyên tố oxi có kí hiệu hóa học là O."
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "subject": "Hóa học",
+  "name": "Phản ứng hóa học",
+  "level": "Ôn tập",
+  "desc": "Nhận biết chất tham gia, sản phẩm và dấu hiệu phản ứng.",
+  "questions": [
+   {
+    "text": "Phản ứng hóa học là quá trình:",
+    "options": [
+     "Biến đổi chất này thành chất khác",
+     "Chỉ thay đổi hình dạng vật",
+     "Chỉ làm vật nóng lên"
+    ],
+    "answer": 0,
+    "explain": "Trong phản ứng hóa học, chất ban đầu biến đổi thành chất mới."
+   },
+   {
+    "text": "Chất ban đầu tham gia phản ứng được gọi là:",
+    "options": [
+     "Chất phản ứng",
+     "Sản phẩm",
+     "Dung môi"
+    ],
+    "answer": 0,
+    "explain": "Chất phản ứng là những chất có trước khi phản ứng xảy ra."
+   },
+   {
+    "text": "Dấu hiệu có thể cho thấy phản ứng hóa học xảy ra là:",
+    "options": [
+     "Có khí thoát ra hoặc kết tủa tạo thành",
+     "Vật được cắt nhỏ",
+     "Nước được rót sang cốc khác"
+    ],
+    "answer": 0,
+    "explain": "Sự xuất hiện chất khí, kết tủa, đổi màu hoặc tỏa nhiệt có thể là dấu hiệu phản ứng."
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "subject": "Sinh học",
+  "name": "Tế bào – đơn vị cơ bản của sự sống",
+  "level": "Cơ bản",
+  "desc": "Tìm hiểu cấu tạo và vai trò của tế bào.",
+  "questions": [
+   {
+    "text": "Tế bào được xem là:",
+    "options": [
+     "Đơn vị cấu trúc và chức năng cơ bản của cơ thể sống",
+     "Một cơ quan tiêu hóa",
+     "Một loại khoáng chất"
+    ],
+    "answer": 0,
+    "explain": "Tế bào là đơn vị cấu trúc và chức năng cơ bản của cơ thể sống."
+   },
+   {
+    "text": "Bộ phận thường điều khiển hoạt động của tế bào nhân thực là:",
+    "options": [
+     "Nhân tế bào",
+     "Thành tế bào",
+     "Màng ngoài cơ thể"
+    ],
+    "answer": 0,
+    "explain": "Nhân tế bào chứa vật chất di truyền và điều khiển nhiều hoạt động của tế bào."
+   },
+   {
+    "text": "Màng tế bào có vai trò chính là:",
+    "options": [
+     "Bao bọc và kiểm soát trao đổi chất",
+     "Tạo ra ánh sáng",
+     "Bơm máu"
+    ],
+    "answer": 0,
+    "explain": "Màng tế bào bao bọc tế bào và điều hòa các chất đi vào, đi ra."
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "subject": "Sinh học",
+  "name": "Hệ cơ quan trong cơ thể người",
+  "level": "Ôn tập",
+  "desc": "Ôn tập vai trò của một số hệ cơ quan chính.",
+  "questions": [
+   {
+    "text": "Hệ cơ quan thực hiện chức năng trao đổi khí là:",
+    "options": [
+     "Hệ hô hấp",
+     "Hệ tiêu hóa",
+     "Hệ vận động"
+    ],
+    "answer": 0,
+    "explain": "Hệ hô hấp giúp cơ thể lấy oxi và thải khí carbon dioxide."
+   },
+   {
+    "text": "Tim và mạch máu thuộc hệ cơ quan nào?",
+    "options": [
+     "Hệ tuần hoàn",
+     "Hệ thần kinh",
+     "Hệ bài tiết"
+    ],
+    "answer": 0,
+    "explain": "Tim và mạch máu là các cơ quan của hệ tuần hoàn."
+   },
+   {
+    "text": "Cơ quan nào hấp thụ phần lớn chất dinh dưỡng ở người?",
+    "options": [
+     "Ruột non",
+     "Thực quản",
+     "Khí quản"
+    ],
+    "answer": 0,
+    "explain": "Ruột non là nơi diễn ra phần lớn quá trình hấp thụ chất dinh dưỡng."
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "subject": "Giáo dục công dân",
+  "name": "Tự hào về truyền thống dân tộc",
+  "level": "Cơ bản",
+  "desc": "Nhận biết và trân trọng những truyền thống tốt đẹp.",
+  "questions": [
+   {
+    "text": "Việc làm nào thể hiện sự trân trọng truyền thống dân tộc?",
+    "options": [
+     "Tìm hiểu lịch sử và giữ gìn di sản văn hóa",
+     "Chê bai phong tục tốt đẹp",
+     "Phá hoại di tích"
+    ],
+    "answer": 0,
+    "explain": "Tìm hiểu lịch sử và bảo vệ di sản là cách trân trọng truyền thống."
+   },
+   {
+    "text": "Khi tham gia lễ hội truyền thống, em nên:",
+    "options": [
+     "Ứng xử văn minh, tôn trọng quy định",
+     "Chen lấn, xả rác",
+     "Tự ý làm hư hại đồ thờ tự"
+    ],
+    "answer": 0,
+    "explain": "Ứng xử văn minh góp phần gìn giữ nét đẹp lễ hội."
+   },
+   {
+    "text": "Truyền thống tốt đẹp của dân tộc cần được:",
+    "options": [
+     "Kế thừa và phát huy",
+     "Lãng quên hoàn toàn",
+     "Thay thế bằng mọi trào lưu"
+    ],
+    "answer": 0,
+    "explain": "Mỗi thế hệ có trách nhiệm kế thừa và phát huy giá trị tốt đẹp."
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "subject": "Giáo dục công dân",
+  "name": "Tôn trọng sự khác biệt",
+  "level": "Ôn tập",
+  "desc": "Rèn luyện thái độ tôn trọng, lắng nghe và hợp tác.",
+  "questions": [
+   {
+    "text": "Khi bạn có ý kiến khác mình, em nên:",
+    "options": [
+     "Lắng nghe và trao đổi lịch sự",
+     "Chế giễu bạn",
+     "Không cho bạn phát biểu"
+    ],
+    "answer": 0,
+    "explain": "Tôn trọng sự khác biệt bắt đầu từ việc lắng nghe và trao đổi bình đẳng."
+   },
+   {
+    "text": "Hành động nào thể hiện sự tôn trọng người khác?",
+    "options": [
+     "Không phân biệt đối xử",
+     "Đặt biệt danh xúc phạm",
+     "Cố tình cô lập bạn"
+    ],
+    "answer": 0,
+    "explain": "Không phân biệt đối xử là biểu hiện của sự tôn trọng."
+   },
+   {
+    "text": "Khi xảy ra bất đồng, cách giải quyết phù hợp là:",
+    "options": [
+     "Bình tĩnh trao đổi để tìm tiếng nói chung",
+     "La hét và đe dọa",
+     "Đăng lời xúc phạm lên mạng"
+    ],
+    "answer": 0,
+    "explain": "Trao đổi bình tĩnh giúp giải quyết bất đồng một cách tích cực."
+   }
+  ]
+ }
+]

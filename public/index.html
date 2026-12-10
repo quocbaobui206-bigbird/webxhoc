@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><title>Xhamhoc - Học vui mỗi ngày</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fc;color:#18233b;font:15px system-ui,Arial}header{background:white;padding:16px 6%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 1px 8px #15264a12;position:sticky;top:0}.brand{font-size:23px;font-weight:850;color:#2457df}.logo{height:44px;width:auto;vertical-align:middle;margin-right:8px}.brand b{background:#2457df;color:white;padding:7px 11px;border-radius:10px;margin-right:8px}button{cursor:pointer;border:0;border-radius:10px;padding:11px 16px;font-weight:700}.primary{background:#2457df;color:white}.wrap{max-width:1080px;margin:28px auto;padding:0 18px}.hero{padding:40px;border-radius:22px;color:white;background:linear-gradient(115deg,#14244b,#2457df 70%,#713bd5)}h1{font-size:clamp(32px,5vw,48px);line-height:1.1;margin:12px 0}.hero p{max-width:600px;color:#e0eaff}.section{margin-top:32px}.section h2{margin-bottom:5px}.muted{color:#68758d}.subjects,.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:13px}.subject,.card,.stat{background:white;border:1px solid #e4e9f2;border-radius:15px;padding:17px}.subject{text-align:left}.subject.active{border:2px solid #2457df;background:#eff4ff}.subject strong{display:block;margin-top:8px}.cards{grid-template-columns:repeat(3,1fr)}.card h3{margin:12px 0 5px}.card p{color:#68758d;font-size:13px}.tag{color:#2457df;background:#edf3ff;padding:4px 9px;border-radius:20px;font-size:12px}.search{padding:11px;border:1px solid #dce3ee;border-radius:10px;width:260px;max-width:100%}.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.filters{display:flex;gap:8px;margin:15px 0}.filter{background:white;border:1px solid #dce3ee}.filter.active{background:#eaf1ff;color:#2457df}.card button{background:#2457df;color:white}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}.stat strong{font-size:22px;display:block}.stat span{font-size:13px;color:#68758d}.modal{display:none;position:fixed;inset:0;background:#101827bb;align-items:center;justify-content:center;padding:15px}.modal.open{display:flex}.box{background:white;border-radius:18px;padding:23px;width:min(620px,100%);max-height:90vh;overflow:auto}.option{display:block;width:100%;text-align:left;background:white;border:1px solid #dce3ee;margin:8px 0}.option.good{background:#edfff3;border-color:#63c58b}.option.bad{background:#fff0f0;border-color:#e99}.feedback{padding:12px;background:#f1f5f9;border-radius:10px;margin-top:12px}.progress{height:7px;background:#e5eaf2;border-radius:9px;margin:12px 0}.progress i{display:block;height:100%;background:#2457df}.foot{text-align:center;padding:25px;color:#8290a5}.note{padding:15px;background:white;border:1px dashed #cbd5e1;border-radius:12px;margin-top:25px;color:#68758d;font-size:13px}
+@media(max-width:700px){.subjects{grid-template-columns:repeat(2,1fr)}.cards{grid-template-columns:1fr}.hero{padding:27px}.stats{gap:7px}.stat{padding:11px}.stat strong{font-size:18px}}
+
+/* Giao diện danh mục bài học lấy cảm hứng từ trang tham khảo */
+body{background:#f6f8fc;color:#1d2a42}
+header{border-bottom:1px solid #e8edf5;z-index:5}
+.wrap{max-width:980px;margin:24px auto 40px}
+.hero{background:linear-gradient(120deg,#14264b,#2457df 72%,#6744c8);padding:34px 38px}
+.hero:after{content:"";display:block}
+.hero h1{font-size:clamp(29px,4vw,42px)}
+.hero p{font-size:15px}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:15px}
+.stat{padding:15px 18px}
+.section{margin-top:30px}
+.section h2{font-size:23px}
+.subjects{grid-template-columns:repeat(auto-fit,minmax(145px,1fr))}
+.subject{min-height:84px;border-radius:12px}
+#practice{background:#fff;border:1px solid #e7ebf2;border-radius:18px;padding:22px}
+#practice .row{align-items:flex-end}
+.search{width:min(420px,100%);background:#fbfcff}
+.filters{flex-wrap:wrap}
+.cards{display:flex;flex-direction:column;gap:12px}
+.lesson-entry{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;background:#fff;border:1px solid #e3e9f2;border-radius:14px;padding:17px 18px;box-shadow:0 2px 8px #15264a08}
+.lesson-no{font-size:24px;font-weight:850;color:#2457df;background:#edf3ff;border-radius:12px;display:flex;align-items:center;justify-content:center;min-height:62px}
+.lesson-main{min-width:0}
+.lesson-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.lesson-entry h3{margin:8px 0 4px;font-size:18px}
+.lesson-entry p{margin:0 0 12px;color:#68758d;font-size:14px}
+.lesson-meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:#6b7890;font-size:12px}
+.lesson-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:13px}
+.lesson-actions button{background:#2457df;color:white}
+.lesson-label{font-size:11px;letter-spacing:.04em;text-transform:uppercase;font-weight:800;color:#78869d}
+.tag{display:inline-block}
+.empty-state{padding:22px;border:1px dashed #cad4e3;border-radius:12px;color:#68758d;background:#fbfcff}
+@media(max-width:700px){
+ .hero{padding:25px 22px}
+ .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .stat{padding:10px}
+ .lesson-entry{grid-template-columns:48px minmax(0,1fr);gap:11px;padding:13px}
+ .lesson-no{font-size:19px;min-height:50px}
+ #practice{padding:15px}
+ #practice .row{align-items:stretch}
+ .search{width:100%}
+}
+
+</style></head><body>
+<header><div class="brand"><img src="/logo.png" alt="" class="logo">Xhamhoc</div><button class="primary" onclick="document.querySelector('#practice').scrollIntoView({behavior:'smooth'})">Học ngay</button></header>
+<main class="wrap">
+<section class="hero"><div>TRUNG TÂM HỌC TẬP XHAMHOC<h1>Tra cứu bài học<br>và luyện tập nhanh</h1><p>Tìm theo môn học, chủ đề hoặc tên bài. Chọn bài để ôn kiến thức và làm trắc nghiệm ngay trên website.</p><button onclick="document.querySelector('#practice').scrollIntoView({behavior:'smooth'})">Bắt đầu luyện tập →</button></div></section>
+<div class="stats"><div class="stat"><strong>5 môn</strong><span>Nhóm môn học</span></div><div class="stat"><strong id="attempts">0</strong><span>Tổng lượt làm bài</span></div><div class="stat"><strong id="best">—</strong><span>Điểm cao nhất</span></div></div>
+<section class="section" id="subjects"><h2>Khám phá môn học</h2><p class="muted">Chọn một môn để lọc danh sách bài học.</p><div class="subjects">
+<button class="subject active" data-sub="Tất cả">📚<strong>Tất cả môn</strong><small>Xem mọi bài</small></button><button class="subject" data-sub="Toán">📐<strong>Toán học</strong><small>Đại số, hình học</small></button><button class="subject" data-sub="Ngữ văn">📖<strong>Ngữ văn</strong><small>Đọc hiểu, tiếng Việt</small></button><button class="subject" data-sub="Tiếng Anh">🌍<strong>Tiếng Anh</strong><small>Từ vựng, ngữ pháp</small></button><button class="subject" data-sub="Khoa học">🔬<strong>Khoa học</strong><small>Kiến thức khoa học</small></button><button class="subject" data-sub="Vật lý">⚡<strong>Vật lý</strong><small>Kiến thức lớp 8</small></button><button class="subject" data-sub="Hóa học">🧪<strong>Hóa học</strong><small>Chất và phản ứng hóa học</small></button><button class="subject" data-sub="Sinh học">🌱<strong>Sinh học</strong><small>Cơ thể sống và môi trường</small></button><button class="subject" data-sub="Giáo dục công dân">⚖️<strong>Giáo dục công dân</strong><small>Đạo đức, pháp luật, kỹ năng sống</small></button></div></section>
+<section class="section" id="practice"><div class="row"><div><h2>Danh sách bài học</h2><p class="muted">Các bài được trình bày theo từng mục, kèm số câu hỏi và nút luyện tập.</p></div><input id="search" class="search" placeholder="Tìm theo môn, tên bài hoặc chủ đề..."></div><div class="filters"><button class="filter active" data-level="Tất cả">Tất cả</button><button class="filter" data-level="Cơ bản">Cơ bản</button><button class="filter" data-level="Ôn tập">Ôn tập</button></div><div class="cards" id="cards"></div></section>
+<div class="note">Dữ liệu bài học và kết quả làm bài được lưu trong cơ sở dữ liệu SQLite trên máy chủ.</div>
+</main><div class="foot">© 2026 Xhamhoc · Học vui mỗi ngày</div>
+<div class="modal" id="modal"><div class="box"><div class="row"><h2 id="title">Bài tập</h2><button onclick="closeQuiz()">✕</button></div><div id="quiz"></div></div></div>
+<script>
+let lessons=[];
+let sub='Tất cả',level='Tất cả',active=null,pos=0,score=0,locked=false;
+function render(){let term=document.querySelector('#search').value.toLowerCase();let arr=lessons.filter(x=>(sub==='Tất cả'||x.sub===sub)&&(level==='Tất cả'||x.level===level)&&(x.name+x.desc+x.sub).toLowerCase().includes(term));document.querySelector('#cards').innerHTML=arr.map((x,i)=>`<article class="lesson-entry"><div class="lesson-no">#${String(i+1).padStart(2,'0')}</div><div class="lesson-main"><div class="lesson-top"><span class="tag">${x.sub}</span><span class="lesson-label">${x.level}</span></div><h3>${x.name}</h3><p>${x.desc}</p><div class="lesson-meta"><span>📘 Nội dung ôn tập</span><span>•</span><span>✍️ ${x.q.length} câu trắc nghiệm</span></div><div class="lesson-actions"><button onclick="start(${x.id})">Làm bài ngay →</button></div></div></article>`).join('')||'<div class="empty-state">Không tìm thấy bài học phù hợp. Hãy thử từ khóa hoặc bộ lọc khác.</div>'}
+document.querySelectorAll('.subject').forEach(b=>b.onclick=()=>{document.querySelectorAll('.subject').forEach(x=>x.classList.remove('active'));b.classList.add('active');sub=b.dataset.sub;render()});
+document.querySelectorAll('.filter').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));b.classList.add('active');level=b.dataset.level;render()});
+document.querySelector('#search').oninput=render;
+function start(id){active=lessons.find(x=>x.id===id);pos=0;score=0;document.querySelector('#title').textContent=active.name;document.querySelector('#modal').classList.add('open');show()}
+function closeQuiz(){document.querySelector('#modal').classList.remove('open')}
+function show(){locked=false;let q=active.q[pos];document.querySelector('#quiz').innerHTML=`<small>Câu ${pos+1}/${active.q.length}</small><div class="progress"><i style="width:${pos/active.q.length*100}%"></i></div><h3>${q[0]}</h3><div>${q[1].map((v,i)=>`<button class="option" onclick="answer(${i})">${String.fromCharCode(65+i)}. ${v}</button>`).join('')}</div><div id="fb"></div><div class="row" style="margin-top:18px"><button onclick="closeQuiz()">Thoát</button><button class="primary" id="next" disabled onclick="next()">Câu tiếp theo →</button></div>`}
+function answer(i){if(locked)return;locked=true;let q=active.q[pos],ok=i===q[2];if(ok)score++;document.querySelectorAll('.option').forEach((b,n)=>{if(n===q[2])b.classList.add('good');if(n===i&&!ok)b.classList.add('bad')});document.querySelector('#fb').innerHTML=`<div class="feedback">${ok?'✓ Chính xác!':'✗ Chưa đúng.'} ${q[3]}</div>`;document.querySelector('#next').disabled=false;document.querySelector('#next').textContent=pos===active.q.length-1?'Xem kết quả':'Câu tiếp theo →'}
+function next(){if(pos<active.q.length-1){pos++;show()}else{let pct=Math.round(score/active.q.length*100);fetch('/api/attempts',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({lesson_id:active.id,score})}).then(r=>r.json()).then(showStats).catch(()=>{});document.querySelector('#quiz').innerHTML=`<div style="text-align:center;padding:20px"><h1 style="color:#2457df">${pct}%</h1><h2>${score}/${active.q.length} câu đúng</h2><p>${pct>=80?'Rất tốt!':pct>=50?'Khá tốt, cố gắng thêm nhé!':'Hãy ôn lại rồi thử lần nữa nhé!'}</p><button class="primary" onclick="start(${active.id})">Làm lại</button> <button onclick="closeQuiz()">Đóng</button></div>`}}
+function showStats(t){if(!t||t.attempts===undefined)return;document.querySelector('#attempts').textContent=t.attempts;document.querySelector('#best').textContent=t.attempts?t.best+'%':'—'}
+fetch('/api/stats').then(r=>r.json()).then(showStats);
+fetch('/api/lessons').then(r=>r.json()).then(d=>{lessons=d;render()});
+</script></body></html>
