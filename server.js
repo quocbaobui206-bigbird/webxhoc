@@ -69,6 +69,9 @@ const CATEGORY = {
   'Toán': 19, 'Ngữ văn': 10, 'Tiếng Anh': 9, 'Khoa học': 17, 'Vật lý': 17, 'Hóa học': 17, 'Sinh học': 17,
   'Giáo dục công dân': 9, 'Lịch sử': 23, 'Địa lí': 22, 'Tin học': 18, 'Công nghệ': 30,
   'Giáo dục thể chất': 21, 'Âm nhạc': 12, 'Mĩ thuật': 25 };
+// Kho câu hỏi đã dịch sẵn (data/bank.json): ưu tiên dùng, không cần mạng hay API key
+let BANK = {};
+try { BANK = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'bank.json'), 'utf8')); } catch (e) { console.warn('Không đọc được data/bank.json:', e.message); }
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let chain = Promise.resolve(), lastCall = 0;
 // Open Trivia DB giới hạn 1 yêu cầu / 5 giây / IP nên xếp hàng các yêu cầu
@@ -127,18 +130,27 @@ async function translateQuestions(items) {
 
 // Tạo bài ngẫu nhiên mới; nếu có lessonId thì xóa câu hỏi cũ và thay bằng bài khác (giữ id để không mất lịch sử điểm)
 async function makeWebLesson(subject, lessonId) {
-  const results = await fetchTrivia(CATEGORY[subject], 5);
-  let items = results.map(r => {
-    const correct = dec(r.correct_answer);
-    const options = shuffle([correct, ...r.incorrect_answers.map(dec)]);
-    return { q: dec(r.question), options, answer: options.indexOf(correct) };
-  });
-  let translated = false;
-  if (subject !== 'Tiếng Anh') {
-    try {
-      const vi = await translateQuestions(items.map(({ q, options }) => ({ q, options })));
-      if (vi) { items = items.map((it, i) => ({ q: vi[i].q, options: vi[i].options, answer: it.answer })); translated = true; }
-    } catch (e) { console.error('Dịch lỗi, giữ tiếng Anh:', e.message); }
+  let items, translated = false;
+  const pool = Array.isArray(BANK[subject]) ? BANK[subject] : [];
+  if (pool.length >= 5) {
+    items = shuffle(pool.slice()).slice(0, 5).map(([q, c, w]) => {
+      const options = shuffle([c, ...w]);
+      return { q, options, answer: options.indexOf(c) };
+    });
+    translated = true;
+  } else {
+    const results = await fetchTrivia(CATEGORY[subject], 5);
+    items = results.map(r => {
+      const correct = dec(r.correct_answer);
+      const options = shuffle([correct, ...r.incorrect_answers.map(dec)]);
+      return { q: dec(r.question), options, answer: options.indexOf(correct) };
+    });
+    if (subject !== 'Tiếng Anh') {
+      try {
+        const vi = await translateQuestions(items.map(({ q, options }) => ({ q, options })));
+        if (vi) { items = items.map((it, i) => ({ q: vi[i].q, options: vi[i].options, answer: it.answer })); translated = true; }
+      } catch (e) { console.error('Dịch lỗi, giữ tiếng Anh:', e.message); }
+    }
   }
   const name = 'Ngẫu nhiên: ' + subject;
   const desc = 'Câu hỏi lấy từ Open Trivia DB (CC BY-SA 4.0)' + (translated ? ', đã dịch sang tiếng Việt.' : ', bằng tiếng Anh.') + ' Làm xong bài này sẽ được thay bằng bài khác.';
