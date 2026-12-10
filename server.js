@@ -96,19 +96,30 @@ const delQs = db.prepare('DELETE FROM questions WHERE lesson_id=?');
 const qSource = db.prepare('SELECT subject,source FROM lessons WHERE id=?');
 const iqWeb = db.prepare('INSERT INTO questions(lesson_id,position,text,options,answer,explanation) VALUES(?,?,?,?,?,?)');
 
-// Dịch câu hỏi sang tiếng Việt bằng Claude API (cần biến môi trường ANTHROPIC_API_KEY).
+// Dịch câu hỏi sang tiếng Việt: dùng Claude (ANTHROPIC_API_KEY) hoặc Gemini miễn phí (GEMINI_API_KEY).
 // Giữ nguyên tên riêng, thuật ngữ, công thức; thứ tự đáp án không đổi nên chỉ số đáp án đúng vẫn đúng.
 async function translateQuestions(items) {
-  const key = process.env.ANTHROPIC_API_KEY;
-  if (!key) return null;
+  const claudeKey = process.env.ANTHROPIC_API_KEY, geminiKey = process.env.GEMINI_API_KEY;
+  if (!claudeKey && !geminiKey) return null;
   const prompt = 'Dịch các câu hỏi trắc nghiệm sau sang tiếng Việt tự nhiên. Giữ nguyên tên riêng, thuật ngữ chuyên môn (có thể để tiếng Anh trong ngoặc), công thức, số liệu, ký hiệu. ' +
     'Giữ nguyên số lượng và thứ tự các đáp án. Chỉ trả về một mảng JSON [{"q":"...","options":["..."]}], không giải thích.\n\n' + JSON.stringify(items);
-  const r = await fetch('https://api.anthropic.com/v1/messages', {
-    method: 'POST', signal: AbortSignal.timeout(60000),
-    headers: { 'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
-    body: JSON.stringify({ model: process.env.TRANSLATE_MODEL || 'claude-haiku-5-5', max_tokens: 4000, messages: [{ role: 'user', content: prompt }] }) });
-  if (!r.ok) throw new Error('translate http ' + r.status);
-  const text = (await r.json()).content.map(c => c.text || '').join('');
+  let text;
+  if (claudeKey) {
+    const r = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST', signal: AbortSignal.timeout(60000),
+      headers: { 'x-api-key': claudeKey, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
+      body: JSON.stringify({ model: process.env.TRANSLATE_MODEL || 'claude-haiku-5-5', max_tokens: 4000, messages: [{ role: 'user', content: prompt }] }) });
+    if (!r.ok) throw new Error('claude http ' + r.status);
+    text = (await r.json()).content.map(c => c.text || '').join('');
+  } else {
+    const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+      method: 'POST', signal: AbortSignal.timeout(60000),
+      headers: { 'x-goog-api-key': geminiKey, 'content-type': 'application/json' },
+      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json' } }) });
+    if (!r.ok) throw new Error('gemini http ' + r.status);
+    text = ((await r.json()).candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
+  }
   const out = JSON.parse(text.slice(text.indexOf('['), text.lastIndexOf(']') + 1));
   if (!Array.isArray(out) || out.length !== items.length || out.some((o, i) => !o.q || !Array.isArray(o.options) || o.options.length !== items[i].options.length)) throw new Error('translate bad shape');
   return out;
