@@ -96,20 +96,46 @@ const delQs = db.prepare('DELETE FROM questions WHERE lesson_id=?');
 const qSource = db.prepare('SELECT subject,source FROM lessons WHERE id=?');
 const iqWeb = db.prepare('INSERT INTO questions(lesson_id,position,text,options,answer,explanation) VALUES(?,?,?,?,?,?)');
 
+// Dịch câu hỏi sang tiếng Việt bằng Claude API (cần biến môi trường ANTHROPIC_API_KEY).
+// Giữ nguyên tên riêng, thuật ngữ, công thức; thứ tự đáp án không đổi nên chỉ số đáp án đúng vẫn đúng.
+async function translateQuestions(items) {
+  const key = process.env.ANTHROPIC_API_KEY;
+  if (!key) return null;
+  const prompt = 'Dịch các câu hỏi trắc nghiệm sau sang tiếng Việt tự nhiên. Giữ nguyên tên riêng, thuật ngữ chuyên môn (có thể để tiếng Anh trong ngoặc), công thức, số liệu, ký hiệu. ' +
+    'Giữ nguyên số lượng và thứ tự các đáp án. Chỉ trả về một mảng JSON [{"q":"...","options":["..."]}], không giải thích.\n\n' + JSON.stringify(items);
+  const r = await fetch('https://api.anthropic.com/v1/messages', {
+    method: 'POST', signal: AbortSignal.timeout(60000),
+    headers: { 'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
+    body: JSON.stringify({ model: process.env.TRANSLATE_MODEL || 'claude-haiku-5-5', max_tokens: 4000, messages: [{ role: 'user', content: prompt }] }) });
+  if (!r.ok) throw new Error('translate http ' + r.status);
+  const text = (await r.json()).content.map(c => c.text || '').join('');
+  const out = JSON.parse(text.slice(text.indexOf('['), text.lastIndexOf(']') + 1));
+  if (!Array.isArray(out) || out.length !== items.length || out.some((o, i) => !o.q || !Array.isArray(o.options) || o.options.length !== items[i].options.length)) throw new Error('translate bad shape');
+  return out;
+}
+
 // Tạo bài ngẫu nhiên mới; nếu có lessonId thì xóa câu hỏi cũ và thay bằng bài khác (giữ id để không mất lịch sử điểm)
 async function makeWebLesson(subject, lessonId) {
   const results = await fetchTrivia(CATEGORY[subject], 5);
-  const name = 'Ngẫu nhiên: ' + dec(results[0].category).replace(/^[^:]+:\s*/, '');
-  const desc = 'Câu hỏi tiếng Anh lấy từ Open Trivia DB (CC BY-SA 4.0). Làm xong bài này sẽ được thay bằng bài khác.';
+  let items = results.map(r => {
+    const correct = dec(r.correct_answer);
+    const options = shuffle([correct, ...r.incorrect_answers.map(dec)]);
+    return { q: dec(r.question), options, answer: options.indexOf(correct) };
+  });
+  let translated = false;
+  if (subject !== 'Tiếng Anh') {
+    try {
+      const vi = await translateQuestions(items.map(({ q, options }) => ({ q, options })));
+      if (vi) { items = items.map((it, i) => ({ q: vi[i].q, options: vi[i].options, answer: it.answer })); translated = true; }
+    } catch (e) { console.error('Dịch lỗi, giữ tiếng Anh:', e.message); }
+  }
+  const name = 'Ngẫu nhiên: ' + subject;
+  const desc = 'Câu hỏi lấy từ Open Trivia DB (CC BY-SA 4.0)' + (translated ? ', đã dịch sang tiếng Việt.' : ', bằng tiếng Anh.') + ' Làm xong bài này sẽ được thay bằng bài khác.';
   db.exec('BEGIN');
   try {
     if (lessonId) { delQs.run(lessonId); updWeb.run(name, desc, lessonId); }
     else lessonId = insWeb.get(subject, name, 'Ngẫu nhiên', desc).id;
-    results.forEach((r, i) => {
-      const correct = dec(r.correct_answer);
-      const opts = shuffle([correct, ...r.incorrect_answers.map(dec)]);
-      iqWeb.run(lessonId, i, dec(r.question), JSON.stringify(opts), opts.indexOf(correct), 'Đáp án đúng: ' + correct);
-    });
+    items.forEach((it, i) => iqWeb.run(lessonId, i, it.q, JSON.stringify(it.options), it.answer, 'Đáp án đúng: ' + it.options[it.answer]));
     db.exec('COMMIT');
   } catch (e) { db.exec('ROLLBACK'); throw e; }
   return getLessons().find(l => l.id === lessonId);
