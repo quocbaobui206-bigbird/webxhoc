@@ -583,5 +583,1475 @@
     "explain": "Trao đổi bình tĩnh giúp giải quyết bất đồng một cách tích cực."
    }
   ]
+ },
+ {
+  "id": 16,
+  "subject": "Toán",
+  "name": "Phép nhân và chia đa thức",
+  "level": "Cơ bản",
+  "desc": "Nhân, chia đơn thức và đa thức.",
+  "questions": [
+   {
+    "text": "Kết quả của 2x·(x²−3x) là:",
+    "options": [
+     "2x³−6x²",
+     "2x³−3x²",
+     "2x²−6x"
+    ],
+    "answer": 0,
+    "explain": "Nhân 2x với từng hạng tử."
+   },
+   {
+    "text": "(x+2)(x+3) bằng:",
+    "options": [
+     "x²+6",
+     "x²+5x+6",
+     "x²+5x+5"
+    ],
+    "answer": 1,
+    "explain": "x²+3x+2x+6."
+   },
+   {
+    "text": "Chia 6x³y² cho 3xy được:",
+    "options": [
+     "2x²y",
+     "2x³y",
+     "3x²y"
+    ],
+    "answer": 0,
+    "explain": "Chia hệ số và từng biến."
+   },
+   {
+    "text": "(x²−4x+4):(x−2) bằng:",
+    "options": [
+     "x+2",
+     "x²−2",
+     "x−2"
+    ],
+    "answer": 2,
+    "explain": "x²−4x+4=(x−2)²."
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "subject": "Toán",
+  "name": "Phân thức đại số",
+  "level": "Ôn tập",
+  "desc": "Điều kiện xác định, rút gọn, cộng phân thức.",
+  "questions": [
+   {
+    "text": "Điều kiện xác định của 1/(x−3) là:",
+    "options": [
+     "x≠3",
+     "x≠−3",
+     "x≠0"
+    ],
+    "answer": 0,
+    "explain": "Mẫu thức phải khác 0."
+   },
+   {
+    "text": "Rút gọn (x²−1)/(x−1) với x≠1:",
+    "options": [
+     "x−1",
+     "x²+1",
+     "x+1"
+    ],
+    "answer": 2,
+    "explain": "x²−1=(x−1)(x+1)."
+   },
+   {
+    "text": "1/x + 2/x (x≠0) bằng:",
+    "options": [
+     "2/x²",
+     "3/x",
+     "3/(2x)"
+    ],
+    "answer": 1,
+    "explain": "Cộng tử, giữ nguyên mẫu."
+   },
+   {
+    "text": "Giá trị của 2x/(x+1) tại x=1:",
+    "options": [
+     "2",
+     "1",
+     "1/2"
+    ],
+    "answer": 1,
+    "explain": "2·1/(1+1)=1."
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "subject": "Ngữ văn",
+  "name": "Từ loại tiếng Việt",
+  "level": "Cơ bản",
+  "desc": "Danh từ, động từ, tính từ và các kiểu câu.",
+  "questions": [
+   {
+    "text": "Từ nào là danh từ?",
+    "options": [
+     "chạy",
+     "quyển sách",
+     "đẹp"
+    ],
+    "answer": 1,
+    "explain": "Danh từ chỉ người, vật, hiện tượng."
+   },
+   {
+    "text": "Từ 'nhanh' trong 'chạy nhanh' là:",
+    "options": [
+     "tính từ",
+     "động từ",
+     "danh từ"
+    ],
+    "answer": 0,
+    "explain": "Chỉ đặc điểm, tính chất."
+   },
+   {
+    "text": "Câu nào là câu cảm thán?",
+    "options": [
+     "Hôm nay bạn đi học à?",
+     "Chao ôi, cảnh đẹp quá!",
+     "Hãy đóng cửa lại."
+    ],
+    "answer": 1,
+    "explain": "Câu cảm thán bộc lộ cảm xúc."
+   },
+   {
+    "text": "Từ trái nghĩa với 'chăm chỉ' là:",
+    "options": [
+     "siêng năng",
+     "cần cù",
+     "lười biếng"
+    ],
+    "answer": 2,
+    "explain": "Ý nghĩa đối lập nhau."
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "subject": "Ngữ văn",
+  "name": "Biện pháp tu từ",
+  "level": "Ôn tập",
+  "desc": "Nhận biết so sánh, nhân hóa, điệp ngữ, nói quá.",
+  "questions": [
+   {
+    "text": "'Mặt trời xuống biển như hòn lửa' dùng biện pháp:",
+    "options": [
+     "so sánh",
+     "nhân hóa",
+     "ẩn dụ"
+    ],
+    "answer": 0,
+    "explain": "Có từ so sánh 'như'."
+   },
+   {
+    "text": "'Cây bàng đang thức dậy sau giấc ngủ đông' dùng biện pháp:",
+    "options": [
+     "so sánh",
+     "nhân hóa",
+     "hoán dụ"
+    ],
+    "answer": 1,
+    "explain": "Gán hành động của người cho cây."
+   },
+   {
+    "text": "Lặp lại một từ ngữ nhiều lần để nhấn mạnh gọi là:",
+    "options": [
+     "nói quá",
+     "liệt kê",
+     "điệp ngữ"
+    ],
+    "answer": 2,
+    "explain": "Đó là phép điệp ngữ."
+   },
+   {
+    "text": "'Cười vỡ bụng' dùng biện pháp:",
+    "options": [
+     "so sánh",
+     "nói quá",
+     "điệp ngữ"
+    ],
+    "answer": 1,
+    "explain": "Phóng đại mức độ."
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "subject": "Tiếng Anh",
+  "name": "Present simple & continuous",
+  "level": "Cơ bản",
+  "desc": "Thì hiện tại đơn và hiện tại tiếp diễn.",
+  "questions": [
+   {
+    "text": "She ___ to school every day.",
+    "options": [
+     "go",
+     "goes",
+     "is going"
+    ],
+    "answer": 1,
+    "explain": "Chủ ngữ ngôi thứ ba số ít thêm -es."
+   },
+   {
+    "text": "Look! The children ___ in the garden.",
+    "options": [
+     "play",
+     "plays",
+     "are playing"
+    ],
+    "answer": 2,
+    "explain": "'Look!' báo hiệu hành động đang diễn ra."
+   },
+   {
+    "text": "He ___ TV at the moment.",
+    "options": [
+     "watches",
+     "is watching",
+     "watch"
+    ],
+    "answer": 1,
+    "explain": "'at the moment' dùng hiện tại tiếp diễn."
+   },
+   {
+    "text": "I ___ breakfast at 6 a.m. every day.",
+    "options": [
+     "have",
+     "am having",
+     "has"
+    ],
+    "answer": 0,
+    "explain": "Thói quen hằng ngày: hiện tại đơn."
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "subject": "Tiếng Anh",
+  "name": "Past simple & prepositions",
+  "level": "Ôn tập",
+  "desc": "Thì quá khứ đơn và giới từ thời gian, nơi chốn.",
+  "questions": [
+   {
+    "text": "Yesterday I ___ to the zoo.",
+    "options": [
+     "went",
+     "go",
+     "goes"
+    ],
+    "answer": 0,
+    "explain": "Quá khứ của go là went."
+   },
+   {
+    "text": "She ___ TV last night.",
+    "options": [
+     "watch",
+     "watched",
+     "watches"
+    ],
+    "answer": 1,
+    "explain": "'last night' dùng quá khứ đơn."
+   },
+   {
+    "text": "The book is ___ the table.",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": 1,
+    "explain": "on dùng cho vật nằm trên bề mặt."
+   },
+   {
+    "text": "My birthday is ___ May.",
+    "options": [
+     "on",
+     "at",
+     "in"
+    ],
+    "answer": 2,
+    "explain": "in + tháng."
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "subject": "Khoa học",
+  "name": "Trái Đất và Hệ Mặt Trời",
+  "level": "Cơ bản",
+  "desc": "Hành tinh, chuyển động của Trái Đất, Mặt Trăng.",
+  "questions": [
+   {
+    "text": "Hành tinh gần Mặt Trời nhất là:",
+    "options": [
+     "Thủy tinh",
+     "Kim tinh",
+     "Trái Đất"
+    ],
+    "answer": 0,
+    "explain": "Thủy tinh (Mercury)."
+   },
+   {
+    "text": "Trái Đất quay quanh Mặt Trời một vòng hết khoảng:",
+    "options": [
+     "30 ngày",
+     "365 ngày",
+     "24 giờ"
+    ],
+    "answer": 1,
+    "explain": "Khoảng một năm."
+   },
+   {
+    "text": "Mặt Trăng là:",
+    "options": [
+     "hành tinh",
+     "ngôi sao",
+     "vệ tinh tự nhiên của Trái Đất"
+    ],
+    "answer": 2,
+    "explain": "Mặt Trăng quay quanh Trái Đất."
+   },
+   {
+    "text": "Hiện tượng ngày và đêm là do:",
+    "options": [
+     "Trái Đất tự quay quanh trục",
+     "Trái Đất quay quanh Mặt Trời",
+     "Mặt Trăng quay quanh Trái Đất"
+    ],
+    "answer": 0,
+    "explain": "Trái Đất tự quay một vòng khoảng 24 giờ."
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "subject": "Khoa học",
+  "name": "Năng lượng và môi trường",
+  "level": "Ôn tập",
+  "desc": "Năng lượng tái tạo, hiệu ứng nhà kính, bảo vệ môi trường.",
+  "questions": [
+   {
+    "text": "Nguồn năng lượng nào là tái tạo?",
+    "options": [
+     "Than đá",
+     "Năng lượng gió",
+     "Dầu mỏ"
+    ],
+    "answer": 1,
+    "explain": "Gió không cạn kiệt."
+   },
+   {
+    "text": "Khí nào chủ yếu gây hiệu ứng nhà kính?",
+    "options": [
+     "CO₂",
+     "O₂",
+     "N₂"
+    ],
+    "answer": 0,
+    "explain": "CO₂ giữ nhiệt trong khí quyển."
+   },
+   {
+    "text": "Khi quang hợp, cây hấp thụ ___ và thải ___.",
+    "options": [
+     "O₂ và CO₂",
+     "N₂ và O₂",
+     "CO₂ và O₂"
+    ],
+    "answer": 2,
+    "explain": "Hấp thụ CO₂, thải O₂."
+   },
+   {
+    "text": "Việc nào giúp bảo vệ môi trường?",
+    "options": [
+     "Xả rác ra sông",
+     "Phân loại rác",
+     "Đốt rác bừa bãi"
+    ],
+    "answer": 1,
+    "explain": "Phân loại rác giúp tái chế."
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "subject": "Vật lý",
+  "name": "Lực và quán tính",
+  "level": "Cơ bản",
+  "desc": "Đơn vị lực, quán tính, ma sát, lực cân bằng.",
+  "questions": [
+   {
+    "text": "Đơn vị của lực là:",
+    "options": [
+     "Niutơn (N)",
+     "Kilôgam (kg)",
+     "Mét (m)"
+    ],
+    "answer": 0,
+    "explain": "Kí hiệu N."
+   },
+   {
+    "text": "Khi xe buýt đột ngột phanh, hành khách bị:",
+    "options": [
+     "ngã về phía sau",
+     "ngã về phía trước",
+     "đứng yên"
+    ],
+    "answer": 1,
+    "explain": "Do quán tính."
+   },
+   {
+    "text": "Lực ma sát trượt xuất hiện khi:",
+    "options": [
+     "vật đứng yên",
+     "vật lăn",
+     "vật trượt trên bề mặt vật khác"
+    ],
+    "answer": 2,
+    "explain": "Xuất hiện ở bề mặt tiếp xúc khi trượt."
+   },
+   {
+    "text": "Hai lực cân bằng có đặc điểm:",
+    "options": [
+     "cùng phương, ngược chiều, cùng độ lớn",
+     "cùng chiều, khác độ lớn",
+     "khác phương, cùng độ lớn"
+    ],
+    "answer": 0,
+    "explain": "Cùng đặt lên một vật."
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "subject": "Vật lý",
+  "name": "Công và công suất",
+  "level": "Ôn tập",
+  "desc": "Công cơ học và công suất.",
+  "questions": [
+   {
+    "text": "Công cơ học tính bằng công thức:",
+    "options": [
+     "A = F/s",
+     "A = F.s",
+     "A = F+s"
+    ],
+    "answer": 1,
+    "explain": "Công = lực × quãng đường."
+   },
+   {
+    "text": "Đơn vị của công là:",
+    "options": [
+     "Jun (J)",
+     "Niutơn (N)",
+     "Oát (W)"
+    ],
+    "answer": 0,
+    "explain": "Kí hiệu J."
+   },
+   {
+    "text": "Kéo vật bằng lực 50 N đi 2 m cùng hướng lực, công là:",
+    "options": [
+     "25 J",
+     "52 J",
+     "100 J"
+    ],
+    "answer": 2,
+    "explain": "50 × 2 = 100 J."
+   },
+   {
+    "text": "Công suất cho biết:",
+    "options": [
+     "độ lớn của lực",
+     "khả năng thực hiện công nhanh hay chậm",
+     "quãng đường đi được"
+    ],
+    "answer": 1,
+    "explain": "P = A/t."
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "subject": "Hóa học",
+  "name": "Nguyên tố hóa học",
+  "level": "Cơ bản",
+  "desc": "Kí hiệu, công thức, cấu tạo nguyên tử.",
+  "questions": [
+   {
+    "text": "Kí hiệu hóa học của sắt là:",
+    "options": [
+     "Si",
+     "Cu",
+     "Fe"
+    ],
+    "answer": 2,
+    "explain": "Fe từ Ferrum."
+   },
+   {
+    "text": "Nước có công thức hóa học là:",
+    "options": [
+     "CO₂",
+     "H₂O",
+     "NaCl"
+    ],
+    "answer": 1,
+    "explain": "2 H và 1 O."
+   },
+   {
+    "text": "Nguyên tử trung hòa về điện vì:",
+    "options": [
+     "số proton bằng số electron",
+     "số proton bằng số neutron",
+     "có nhiều electron hơn proton"
+    ],
+    "answer": 0,
+    "explain": "Điện tích dương và âm triệt tiêu."
+   },
+   {
+    "text": "Khối lượng nguyên tử tập trung chủ yếu ở:",
+    "options": [
+     "vỏ electron",
+     "lớp ngoài cùng",
+     "hạt nhân"
+    ],
+    "answer": 2,
+    "explain": "Electron có khối lượng rất nhỏ."
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "subject": "Hóa học",
+  "name": "Oxygen và không khí",
+  "level": "Ôn tập",
+  "desc": "Thành phần không khí, tính chất oxygen.",
+  "questions": [
+   {
+    "text": "Oxygen chiếm khoảng bao nhiêu thể tích không khí?",
+    "options": [
+     "78%",
+     "21%",
+     "1%"
+    ],
+    "answer": 1,
+    "explain": "Khoảng 1/5."
+   },
+   {
+    "text": "Khí duy trì sự cháy và sự hô hấp là:",
+    "options": [
+     "oxygen",
+     "nitrogen",
+     "hydrogen"
+    ],
+    "answer": 0,
+    "explain": "Oxygen (O₂)."
+   },
+   {
+    "text": "Carbon cháy trong oxygen tạo ra:",
+    "options": [
+     "H₂O",
+     "NaCl",
+     "CO₂"
+    ],
+    "answer": 2,
+    "explain": "C + O₂ → CO₂."
+   },
+   {
+    "text": "Chất làm đục nước vôi trong là:",
+    "options": [
+     "O₂",
+     "CO₂",
+     "N₂"
+    ],
+    "answer": 1,
+    "explain": "Tạo kết tủa CaCO₃."
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "subject": "Sinh học",
+  "name": "Quang hợp và hô hấp ở thực vật",
+  "level": "Cơ bản",
+  "desc": "Quang hợp, hô hấp tế bào.",
+  "questions": [
+   {
+    "text": "Quang hợp xảy ra chủ yếu ở:",
+    "options": [
+     "rễ",
+     "lá",
+     "thân"
+    ],
+    "answer": 1,
+    "explain": "Lá nhiều lục lạp."
+   },
+   {
+    "text": "Bào quan thực hiện quang hợp là:",
+    "options": [
+     "lục lạp",
+     "ti thể",
+     "nhân"
+    ],
+    "answer": 0,
+    "explain": "Chứa diệp lục."
+   },
+   {
+    "text": "Sản phẩm của quang hợp gồm:",
+    "options": [
+     "CO₂ và nước",
+     "nước và muối khoáng",
+     "chất hữu cơ và oxygen"
+    ],
+    "answer": 2,
+    "explain": "Tạo chất hữu cơ, thải O₂."
+   },
+   {
+    "text": "Nguyên liệu của hô hấp tế bào là:",
+    "options": [
+     "CO₂ và nước",
+     "chất hữu cơ và oxygen",
+     "ánh sáng và nước"
+    ],
+    "answer": 1,
+    "explain": "Giải phóng năng lượng."
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "subject": "Sinh học",
+  "name": "Hệ tuần hoàn và hô hấp",
+  "level": "Ôn tập",
+  "desc": "Tim, mạch máu, trao đổi khí.",
+  "questions": [
+   {
+    "text": "Cơ quan bơm máu trong cơ thể là:",
+    "options": [
+     "phổi",
+     "gan",
+     "tim"
+    ],
+    "answer": 2,
+    "explain": "Tim co bóp đẩy máu."
+   },
+   {
+    "text": "Trao đổi khí ở phổi diễn ra tại:",
+    "options": [
+     "phế nang",
+     "khí quản",
+     "thanh quản"
+    ],
+    "answer": 0,
+    "explain": "Phế nang có thành mỏng."
+   },
+   {
+    "text": "Máu từ tim đi nuôi cơ thể theo:",
+    "options": [
+     "tĩnh mạch",
+     "động mạch",
+     "mao mạch"
+    ],
+    "answer": 1,
+    "explain": "Động mạch dẫn máu ra khỏi tim."
+   },
+   {
+    "text": "Hồng cầu có chức năng chính là:",
+    "options": [
+     "vận chuyển oxygen",
+     "tiêu diệt vi khuẩn",
+     "đông máu"
+    ],
+    "answer": 0,
+    "explain": "Nhờ hemoglobin."
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "subject": "Giáo dục công dân",
+  "name": "Tự lập",
+  "level": "Cơ bản",
+  "desc": "Ý nghĩa và biểu hiện của tính tự lập.",
+  "questions": [
+   {
+    "text": "Tự lập là:",
+    "options": [
+     "tự làm lấy việc của mình, không ỷ lại",
+     "luôn nhờ người khác",
+     "làm theo ý mình bất chấp"
+    ],
+    "answer": 0,
+    "explain": "Không dựa dẫm."
+   },
+   {
+    "text": "Biểu hiện của người tự lập:",
+    "options": [
+     "nhờ bạn làm bài hộ",
+     "tự giác học bài",
+     "chờ bố mẹ nhắc mọi việc"
+    ],
+    "answer": 1,
+    "explain": "Chủ động việc của mình."
+   },
+   {
+    "text": "Tự lập giúp chúng ta:",
+    "options": [
+     "dựa dẫm hơn",
+     "ngại khó",
+     "tự tin và trưởng thành"
+    ],
+    "answer": 2,
+    "explain": "Rèn bản lĩnh."
+   },
+   {
+    "text": "Gặp bài khó, em nên:",
+    "options": [
+     "cố gắng tìm cách, hỏi thầy cô khi cần",
+     "chép bài bạn",
+     "bỏ không làm"
+    ],
+    "answer": 0,
+    "explain": "Tự cố gắng trước."
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "subject": "Giáo dục công dân",
+  "name": "Phòng chống bạo lực học đường",
+  "level": "Ôn tập",
+  "desc": "Nhận biết và ứng xử trước bạo lực học đường.",
+  "questions": [
+   {
+    "text": "Hành vi nào là bạo lực học đường?",
+    "options": [
+     "cùng bạn học nhóm",
+     "đánh bạn, xúc phạm bạn",
+     "giúp bạn làm bài"
+    ],
+    "answer": 1,
+    "explain": "Gây tổn hại thân thể, tinh thần."
+   },
+   {
+    "text": "Thấy bạn bị bắt nạt, em nên:",
+    "options": [
+     "cười theo",
+     "làm ngơ",
+     "báo thầy cô hoặc người lớn tin cậy"
+    ],
+    "answer": 2,
+    "explain": "Cần ngăn chặn kịp thời."
+   },
+   {
+    "text": "Bạo lực học đường để lại hậu quả:",
+    "options": [
+     "ảnh hưởng tâm lý, sức khỏe nạn nhân",
+     "không ảnh hưởng gì",
+     "chỉ ảnh hưởng người xem"
+    ],
+    "answer": 0,
+    "explain": "Gây tổn thương lâu dài."
+   },
+   {
+    "text": "Tổng đài quốc gia bảo vệ trẻ em ở Việt Nam là:",
+    "options": [
+     "113",
+     "111",
+     "115"
+    ],
+    "answer": 1,
+    "explain": "Số 111."
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "subject": "Lịch sử",
+  "name": "Cách mạng tư sản và công nghiệp",
+  "level": "Cơ bản",
+  "desc": "Các cuộc cách mạng lớn ở châu Âu và Bắc Mỹ.",
+  "questions": [
+   {
+    "text": "Cách mạng tư sản Anh bùng nổ vào giữa thế kỉ:",
+    "options": [
+     "XVI",
+     "XVII",
+     "XVIII"
+    ],
+    "answer": 1,
+    "explain": "Bùng nổ năm 1640."
+   },
+   {
+    "text": "Tuyên ngôn Độc lập của Hoa Kỳ ra đời năm:",
+    "options": [
+     "1776",
+     "1789",
+     "1804"
+    ],
+    "answer": 0,
+    "explain": "Ngày 4/7/1776."
+   },
+   {
+    "text": "Cách mạng tư sản Pháp bùng nổ năm:",
+    "options": [
+     "1776",
+     "1848",
+     "1789"
+    ],
+    "answer": 2,
+    "explain": "Mở đầu bằng việc phá ngục Bastille."
+   },
+   {
+    "text": "Cách mạng công nghiệp lần thứ nhất bắt đầu ở nước:",
+    "options": [
+     "Pháp",
+     "Anh",
+     "Mỹ"
+    ],
+    "answer": 1,
+    "explain": "Nước Anh nửa sau thế kỉ XVIII."
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "subject": "Lịch sử",
+  "name": "Việt Nam thời Nguyễn",
+  "level": "Ôn tập",
+  "desc": "Triều Nguyễn và cuộc kháng chiến chống Pháp xâm lược.",
+  "questions": [
+   {
+    "text": "Vua đầu tiên của triều Nguyễn (thành lập năm 1802) là:",
+    "options": [
+     "Gia Long",
+     "Minh Mạng",
+     "Tự Đức"
+    ],
+    "answer": 0,
+    "explain": "Nguyễn Ánh lên ngôi hiệu Gia Long."
+   },
+   {
+    "text": "Kinh đô của nhà Nguyễn đặt ở:",
+    "options": [
+     "Thăng Long",
+     "Hoa Lư",
+     "Huế"
+    ],
+    "answer": 2,
+    "explain": "Phú Xuân - Huế."
+   },
+   {
+    "text": "Thực dân Pháp nổ súng tấn công Đà Nẵng năm:",
+    "options": [
+     "1802",
+     "1858",
+     "1884"
+    ],
+    "answer": 1,
+    "explain": "Mở đầu cuộc xâm lược Việt Nam."
+   },
+   {
+    "text": "Hiệp ước Pa-tơ-nốt (1884) đánh dấu:",
+    "options": [
+     "nhà Nguyễn đầu hàng hoàn toàn thực dân Pháp",
+     "Pháp rút khỏi Việt Nam",
+     "Pháp thất bại ở Đà Nẵng"
+    ],
+    "answer": 0,
+    "explain": "Việt Nam trở thành nước thuộc địa nửa phong kiến."
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "subject": "Địa lí",
+  "name": "Châu Á",
+  "level": "Cơ bản",
+  "desc": "Vị trí, địa hình và sông ngòi châu Á.",
+  "questions": [
+   {
+    "text": "Châu lục có diện tích lớn nhất thế giới là:",
+    "options": [
+     "Châu Á",
+     "Châu Phi",
+     "Châu Mỹ"
+    ],
+    "answer": 0,
+    "explain": "Khoảng 44 triệu km²."
+   },
+   {
+    "text": "Dãy núi Himalaya nằm ở châu lục nào?",
+    "options": [
+     "Châu Phi",
+     "Châu Á",
+     "Châu Âu"
+    ],
+    "answer": 1,
+    "explain": "Là dãy núi cao nhất thế giới."
+   },
+   {
+    "text": "Đỉnh núi cao nhất thế giới là:",
+    "options": [
+     "Phan-xi-păng",
+     "Mont Blanc",
+     "Everest"
+    ],
+    "answer": 2,
+    "explain": "Cao khoảng 8.849 m."
+   },
+   {
+    "text": "Sông dài nhất châu Á là:",
+    "options": [
+     "Hoàng Hà",
+     "Trường Giang",
+     "Mê Công"
+    ],
+    "answer": 1,
+    "explain": "Trường Giang (Dương Tử) dài khoảng 6.300 km."
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "subject": "Địa lí",
+  "name": "Địa lí Việt Nam",
+  "level": "Ôn tập",
+  "desc": "Địa hình, khí hậu và đồng bằng Việt Nam.",
+  "questions": [
+   {
+    "text": "Đỉnh núi cao nhất Việt Nam là:",
+    "options": [
+     "Phan-xi-păng",
+     "Ngọc Linh",
+     "Bạch Mã"
+    ],
+    "answer": 0,
+    "explain": "Cao 3.143 m."
+   },
+   {
+    "text": "Thủ đô của Việt Nam là:",
+    "options": [
+     "Huế",
+     "Hà Nội",
+     "Đà Nẵng"
+    ],
+    "answer": 1,
+    "explain": "Hà Nội."
+   },
+   {
+    "text": "Khí hậu Việt Nam thuộc kiểu:",
+    "options": [
+     "ôn đới",
+     "hàn đới",
+     "nhiệt đới gió mùa"
+    ],
+    "answer": 2,
+    "explain": "Nóng ẩm, mưa theo mùa."
+   },
+   {
+    "text": "Đồng bằng lớn nhất Việt Nam là:",
+    "options": [
+     "Đồng bằng sông Hồng",
+     "Đồng bằng sông Cửu Long",
+     "Đồng bằng duyên hải miền Trung"
+    ],
+    "answer": 1,
+    "explain": "Do phù sa sông Mê Công bồi đắp."
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "subject": "Tin học",
+  "name": "Máy tính và Internet",
+  "level": "Cơ bản",
+  "desc": "Phần cứng, phần mềm và mạng Internet.",
+  "questions": [
+   {
+    "text": "CPU là:",
+    "options": [
+     "bộ xử lý trung tâm",
+     "bộ nhớ ngoài",
+     "thiết bị xuất"
+    ],
+    "answer": 0,
+    "explain": "Là bộ não của máy tính."
+   },
+   {
+    "text": "Thiết bị nào là thiết bị nhập?",
+    "options": [
+     "Màn hình",
+     "Bàn phím",
+     "Loa"
+    ],
+    "answer": 1,
+    "explain": "Dùng để đưa dữ liệu vào máy tính."
+   },
+   {
+    "text": "Internet là:",
+    "options": [
+     "một phần mềm soạn thảo",
+     "một loại máy in",
+     "mạng kết nối các máy tính trên toàn cầu"
+    ],
+    "answer": 2,
+    "explain": "Mạng của các mạng máy tính."
+   },
+   {
+    "text": "Phần mềm nào dùng để duyệt web?",
+    "options": [
+     "Chrome",
+     "Word",
+     "Excel"
+    ],
+    "answer": 0,
+    "explain": "Chrome là trình duyệt web."
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "subject": "Tin học",
+  "name": "Thuật toán và biểu diễn thông tin",
+  "level": "Ôn tập",
+  "desc": "Thuật toán, cấu trúc điều khiển, số nhị phân.",
+  "questions": [
+   {
+    "text": "Thuật toán là:",
+    "options": [
+     "một chương trình máy tính",
+     "dãy hữu hạn các bước để giải quyết một bài toán",
+     "một thiết bị phần cứng"
+    ],
+    "answer": 1,
+    "explain": "Các bước rõ ràng, hữu hạn."
+   },
+   {
+    "text": "Cấu trúc 'nếu... thì...' là cấu trúc:",
+    "options": [
+     "rẽ nhánh",
+     "lặp",
+     "tuần tự"
+    ],
+    "answer": 0,
+    "explain": "Chọn việc làm theo điều kiện."
+   },
+   {
+    "text": "Cấu trúc lặp dùng để:",
+    "options": [
+     "chọn một trong hai việc",
+     "dừng chương trình",
+     "thực hiện một việc nhiều lần"
+    ],
+    "answer": 2,
+    "explain": "Lặp lại khi điều kiện còn đúng."
+   },
+   {
+    "text": "Số nhị phân 101 bằng số thập phân:",
+    "options": [
+     "3",
+     "5",
+     "7"
+    ],
+    "answer": 1,
+    "explain": "1·4 + 0·2 + 1·1 = 5."
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "subject": "Công nghệ",
+  "name": "Bản vẽ kĩ thuật",
+  "level": "Cơ bản",
+  "desc": "Hình chiếu và quy ước trên bản vẽ.",
+  "questions": [
+   {
+    "text": "Bản vẽ kĩ thuật dùng để:",
+    "options": [
+     "diễn tả hình dạng, kích thước sản phẩm",
+     "trang trí sản phẩm",
+     "quảng cáo sản phẩm"
+    ],
+    "answer": 0,
+    "explain": "Là ngôn ngữ chung của kĩ thuật."
+   },
+   {
+    "text": "Hình chiếu đứng có hướng chiếu từ:",
+    "options": [
+     "trên xuống",
+     "trước tới",
+     "trái sang"
+    ],
+    "answer": 1,
+    "explain": "Nhìn từ phía trước vật thể."
+   },
+   {
+    "text": "Ba hình chiếu vuông góc gồm:",
+    "options": [
+     "trước, sau, trên",
+     "trái, phải, dưới",
+     "đứng, bằng, cạnh"
+    ],
+    "answer": 2,
+    "explain": "Hình chiếu đứng, bằng và cạnh."
+   },
+   {
+    "text": "Đơn vị mặc định của kích thước trên bản vẽ kĩ thuật là:",
+    "options": [
+     "cm",
+     "mm",
+     "m"
+    ],
+    "answer": 1,
+    "explain": "Milimét, không cần ghi đơn vị."
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "subject": "Công nghệ",
+  "name": "Vật liệu và an toàn điện",
+  "level": "Ôn tập",
+  "desc": "Vật liệu dẫn điện, cách điện và an toàn khi dùng điện.",
+  "questions": [
+   {
+    "text": "Vật liệu nào dẫn điện tốt?",
+    "options": [
+     "Nhựa",
+     "Gỗ khô",
+     "Đồng"
+    ],
+    "answer": 2,
+    "explain": "Kim loại dẫn điện tốt."
+   },
+   {
+    "text": "Vật liệu cách điện là:",
+    "options": [
+     "nhựa",
+     "sắt",
+     "nhôm"
+    ],
+    "answer": 0,
+    "explain": "Không cho dòng điện đi qua."
+   },
+   {
+    "text": "Việc nào KHÔNG an toàn khi dùng điện?",
+    "options": [
+     "Rút phích cắm trước khi sửa chữa",
+     "Chạm tay ướt vào dây điện hở",
+     "Dùng dây điện có vỏ cách điện"
+    ],
+    "answer": 1,
+    "explain": "Nước dẫn điện, rất nguy hiểm."
+   },
+   {
+    "text": "Thiết bị bảo vệ mạch điện khi quá tải là:",
+    "options": [
+     "cầu chì",
+     "bóng đèn",
+     "công tắc"
+    ],
+    "answer": 0,
+    "explain": "Cầu chì đứt để ngắt mạch."
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "subject": "Giáo dục thể chất",
+  "name": "Sức khỏe và vận động",
+  "level": "Cơ bản",
+  "desc": "Khởi động, thả lỏng và thói quen tập luyện.",
+  "questions": [
+   {
+    "text": "Trước khi tập luyện nên:",
+    "options": [
+     "khởi động",
+     "ngồi nghỉ",
+     "ăn no"
+    ],
+    "answer": 0,
+    "explain": "Giúp cơ thể sẵn sàng, tránh chấn thương."
+   },
+   {
+    "text": "Sau khi tập luyện nên:",
+    "options": [
+     "ngồi ngay xuống",
+     "uống thật nhiều nước đá",
+     "thả lỏng, hít thở sâu"
+    ],
+    "answer": 2,
+    "explain": "Giúp cơ thể hồi phục."
+   },
+   {
+    "text": "Khi tập luyện, nên uống nước:",
+    "options": [
+     "thật nhiều một lần",
+     "từng ít một",
+     "không uống"
+    ],
+    "answer": 1,
+    "explain": "Bù nước dần dần."
+   },
+   {
+    "text": "Môn nào thuộc điền kinh?",
+    "options": [
+     "Chạy 100 m",
+     "Bóng bàn",
+     "Cờ vua"
+    ],
+    "answer": 0,
+    "explain": "Chạy cự li ngắn thuộc điền kinh."
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "subject": "Giáo dục thể chất",
+  "name": "Thể thao và luật chơi",
+  "level": "Ôn tập",
+  "desc": "Luật cơ bản của một số môn thể thao.",
+  "questions": [
+   {
+    "text": "Mỗi đội bóng đá thi đấu trên sân có tối đa bao nhiêu cầu thủ?",
+    "options": [
+     "9",
+     "11",
+     "13"
+    ],
+    "answer": 1,
+    "explain": "11 cầu thủ, gồm cả thủ môn."
+   },
+   {
+    "text": "Bóng chuyền, mỗi đội có trên sân:",
+    "options": [
+     "5 người",
+     "7 người",
+     "6 người"
+    ],
+    "answer": 2,
+    "explain": "6 người."
+   },
+   {
+    "text": "Một hiệp trong trận bóng đá chuẩn kéo dài:",
+    "options": [
+     "45 phút",
+     "30 phút",
+     "60 phút"
+    ],
+    "answer": 0,
+    "explain": "Hai hiệp, mỗi hiệp 45 phút."
+   },
+   {
+    "text": "Tập thể dục đều đặn giúp:",
+    "options": [
+     "dễ ốm hơn",
+     "tăng cường sức khỏe",
+     "giảm sức đề kháng"
+    ],
+    "answer": 1,
+    "explain": "Cơ thể khỏe mạnh, dẻo dai."
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "subject": "Âm nhạc",
+  "name": "Kí hiệu âm nhạc",
+  "level": "Cơ bản",
+  "desc": "Nốt nhạc, khuông nhạc và nhịp.",
+  "questions": [
+   {
+    "text": "Một quãng tám cơ bản (Đô–Si) có bao nhiêu nốt nhạc?",
+    "options": [
+     "7",
+     "5",
+     "9"
+    ],
+    "answer": 0,
+    "explain": "Đô, Rê, Mi, Fa, Sol, La, Si."
+   },
+   {
+    "text": "Thứ tự các nốt nhạc đúng là:",
+    "options": [
+     "Đô, Mi, Rê, Fa, La, Sol, Si",
+     "Đô, Rê, Mi, Fa, Sol, La, Si",
+     "Si, La, Sol, Đô, Rê, Mi, Fa"
+    ],
+    "answer": 1,
+    "explain": "Từ thấp lên cao."
+   },
+   {
+    "text": "Nhịp 2/4 mỗi ô nhịp có:",
+    "options": [
+     "4 phách",
+     "3 phách",
+     "2 phách"
+    ],
+    "answer": 2,
+    "explain": "Mỗi phách là một nốt đen."
+   },
+   {
+    "text": "Khuông nhạc gồm:",
+    "options": [
+     "5 dòng kẻ và 4 khe",
+     "4 dòng kẻ và 5 khe",
+     "6 dòng kẻ"
+    ],
+    "answer": 0,
+    "explain": "5 dòng kẻ song song."
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "subject": "Âm nhạc",
+  "name": "Nhạc cụ và dân ca",
+  "level": "Ôn tập",
+  "desc": "Nhạc cụ dân tộc và dân ca Việt Nam.",
+  "questions": [
+   {
+    "text": "Đàn bầu có mấy dây?",
+    "options": [
+     "1 dây",
+     "2 dây",
+     "4 dây"
+    ],
+    "answer": 0,
+    "explain": "Còn gọi là đàn độc huyền."
+   },
+   {
+    "text": "Nhạc cụ nào thuộc bộ gõ?",
+    "options": [
+     "Sáo trúc",
+     "Trống",
+     "Đàn nhị"
+    ],
+    "answer": 1,
+    "explain": "Phát âm khi được gõ, đánh."
+   },
+   {
+    "text": "'Lý cây bông' là dân ca của miền:",
+    "options": [
+     "Bắc Bộ",
+     "Trung Bộ",
+     "Nam Bộ"
+    ],
+    "answer": 2,
+    "explain": "Dân ca Nam Bộ."
+   },
+   {
+    "text": "Hát bè là hình thức:",
+    "options": [
+     "hát một người",
+     "hát nhiều bè cùng lúc",
+     "hát không lời"
+    ],
+    "answer": 1,
+    "explain": "Nhiều giọng hát với các bè khác nhau."
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "subject": "Mĩ thuật",
+  "name": "Màu sắc",
+  "level": "Cơ bản",
+  "desc": "Màu cơ bản, màu nóng - lạnh và màu bổ túc.",
+  "questions": [
+   {
+    "text": "Ba màu cơ bản (màu gốc) là:",
+    "options": [
+     "đỏ, vàng, lam",
+     "đỏ, lục, tím",
+     "cam, lục, tím"
+    ],
+    "answer": 0,
+    "explain": "Các màu khác pha từ ba màu này."
+   },
+   {
+    "text": "Trộn màu vàng với màu lam được màu:",
+    "options": [
+     "cam",
+     "lục",
+     "tím"
+    ],
+    "answer": 1,
+    "explain": "Vàng + lam = lục."
+   },
+   {
+    "text": "Nhóm màu nóng gồm:",
+    "options": [
+     "xanh lam, tím",
+     "xanh lục, lam",
+     "đỏ, cam, vàng"
+    ],
+    "answer": 2,
+    "explain": "Gợi cảm giác ấm áp."
+   },
+   {
+    "text": "Màu bổ túc của màu đỏ là:",
+    "options": [
+     "lục",
+     "vàng",
+     "cam"
+    ],
+    "answer": 0,
+    "explain": "Hai màu đối nhau trên vòng màu."
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "subject": "Mĩ thuật",
+  "name": "Hình khối và bố cục",
+  "level": "Ôn tập",
+  "desc": "Yếu tố tạo hình, bố cục và các loại hình mĩ thuật.",
+  "questions": [
+   {
+    "text": "Các yếu tố tạo hình cơ bản gồm:",
+    "options": [
+     "giai điệu, nhịp điệu",
+     "đường nét, hình khối, màu sắc",
+     "chữ viết, con số"
+    ],
+    "answer": 1,
+    "explain": "Là ngôn ngữ của mĩ thuật."
+   },
+   {
+    "text": "Tranh phong cảnh thể hiện:",
+    "options": [
+     "cảnh vật thiên nhiên",
+     "chân dung người",
+     "đồ vật trên bàn"
+    ],
+    "answer": 0,
+    "explain": "Đối tượng chính là cảnh quan."
+   },
+   {
+    "text": "Bố cục trong tranh là:",
+    "options": [
+     "màu của bức tranh",
+     "khung của bức tranh",
+     "cách sắp xếp hình ảnh, mảng khối trên mặt tranh"
+    ],
+    "answer": 2,
+    "explain": "Sắp xếp để tạo sự hài hòa."
+   },
+   {
+    "text": "Tượng, phù điêu là loại hình:",
+    "options": [
+     "hội họa",
+     "điêu khắc",
+     "đồ họa"
+    ],
+    "answer": 1,
+    "explain": "Tạo hình trong không gian ba chiều."
+   }
+  ]
  }
 ]

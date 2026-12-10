@@ -28,17 +28,22 @@ CREATE TABLE IF NOT EXISTS attempts(
 `);
 
 // Seed lần đầu từ data/seed.json
-if (db.prepare('SELECT COUNT(*) c FROM lessons').get().c === 0) {
+// Bài học mới thêm vào seed.json (id chưa có trong DB) cũng được nạp ở các lần chạy sau
+{
   const seed = JSON.parse(fs.readFileSync(path.join(__dirname, 'data', 'seed.json'), 'utf8'));
-  const il = db.prepare('INSERT INTO lessons(id,subject,name,level,description) VALUES(?,?,?,?,?)');
-  const iq = db.prepare('INSERT INTO questions(lesson_id,position,text,options,answer,explanation) VALUES(?,?,?,?,?,?)');
-  db.exec('BEGIN');
-  for (const l of seed) {
-    il.run(l.id, l.subject, l.name, l.level, l.desc);
-    l.questions.forEach((q, i) => iq.run(l.id, i, q.text, JSON.stringify(q.options), q.answer, q.explain ?? ""));
+  const existing = new Set(db.prepare('SELECT id FROM lessons').all().map(r => r.id));
+  const fresh = seed.filter(l => !existing.has(l.id));
+  if (fresh.length) {
+    const il = db.prepare('INSERT INTO lessons(id,subject,name,level,description) VALUES(?,?,?,?,?)');
+    const iq = db.prepare('INSERT INTO questions(lesson_id,position,text,options,answer,explanation) VALUES(?,?,?,?,?,?)');
+    db.exec('BEGIN');
+    for (const l of fresh) {
+      il.run(l.id, l.subject, l.name, l.level, l.desc);
+      l.questions.forEach((q, i) => iq.run(l.id, i, q.text, JSON.stringify(q.options), q.answer, q.explain ?? ""));
+    }
+    db.exec('COMMIT');
+    console.log(`Seeded ${fresh.length} lessons`);
   }
-  db.exec('COMMIT');
-  console.log(`Seeded ${seed.length} lessons`);
 }
 
 const qLessons = db.prepare('SELECT id,subject,name,level,description FROM lessons ORDER BY id');
