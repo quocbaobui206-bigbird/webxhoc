@@ -1,0 +1,1166 @@
+[
+ {
+  "id": 2301,
+  "subject": "Địa lí",
+  "name": "Bài 1. Vị trí địa lí và phạm vi lãnh thổ Việt Nam",
+  "term": 1,
+  "desc": "Chương 1. Địa lí tự nhiên Việt Nam",
+  "questions": [
+   {
+    "text": "Việt Nam nằm ở:",
+    "options": [
+     "Nam Á",
+     "bán đảo Đông Dương, khu vực Đông Nam Á",
+     "Trung Á",
+     "Đông Á"
+    ],
+    "answer": 1,
+    "explain": "Thuộc Đông Nam Á."
+   },
+   {
+    "text": "Điểm cực Bắc trên đất liền thuộc tỉnh:",
+    "options": [
+     "Hà Giang",
+     "Quảng Ninh",
+     "Cao Bằng",
+     "Lai Châu"
+    ],
+    "answer": 0,
+    "explain": "Xã Lũng Cú."
+   },
+   {
+    "text": "Điểm cực Nam trên đất liền thuộc tỉnh:",
+    "options": [
+     "Kiên Giang",
+     "Cà Mau",
+     "Bạc Liêu",
+     "Sóc Trăng"
+    ],
+    "answer": 1,
+    "explain": "Mũi Cà Mau."
+   },
+   {
+    "text": "Vùng biển nước ta nằm ở:",
+    "options": [
+     "Ấn Độ Dương",
+     "Biển Hoa Đông",
+     "Biển Đen",
+     "Biển Đông"
+    ],
+    "answer": 3,
+    "explain": "Biển Đông."
+   },
+   {
+    "text": "Vùng đất của nước ta gồm:",
+    "options": [
+     "đất liền và các hải đảo",
+     "chỉ đất liền",
+     "chỉ biển",
+     "chỉ đảo"
+    ],
+    "answer": 0,
+    "explain": "Phần đất liền và đảo."
+   },
+   {
+    "text": "Vùng trời nước ta là khoảng không gian:",
+    "options": [
+     "trên đất liền, vùng biển và đảo",
+     "không xác định",
+     "chỉ trên núi",
+     "chỉ trên biển"
+    ],
+    "answer": 0,
+    "explain": "Xác định bởi biên giới."
+   },
+   {
+    "text": "Nước ta tiếp giáp trên đất liền với:",
+    "options": [
+     "Thái Lan",
+     "Ma-lai-xi-a",
+     "Mi-an-ma",
+     "Trung Quốc, Lào, Cam-pu-chia"
+    ],
+    "answer": 3,
+    "explain": "Ba nước láng giềng."
+   },
+   {
+    "text": "Vị trí địa lí tạo thuận lợi cho nước ta:",
+    "options": [
+     "cô lập",
+     "khép kín",
+     "giao thương, giao lưu với các nước",
+     "khó phát triển"
+    ],
+    "answer": 2,
+    "explain": "Nằm trên đường hàng hải quốc tế."
+   }
+  ]
+ },
+ {
+  "id": 2302,
+  "subject": "Địa lí",
+  "name": "Bài 2. Địa hình Việt Nam",
+  "term": 1,
+  "desc": "Chương 1. Địa lí tự nhiên Việt Nam",
+  "questions": [
+   {
+    "text": "Địa hình chủ yếu của nước ta là:",
+    "options": [
+     "bồn địa",
+     "đồng bằng",
+     "đồi núi",
+     "cao nguyên"
+    ],
+    "answer": 2,
+    "explain": "Khoảng 3/4 diện tích."
+   },
+   {
+    "text": "Đỉnh núi cao nhất Việt Nam là:",
+    "options": [
+     "Bạch Mã",
+     "Phan-xi-păng",
+     "Ngọc Linh",
+     "Tam Đảo"
+    ],
+    "answer": 1,
+    "explain": "Hoàng Liên Sơn."
+   },
+   {
+    "text": "Dãy núi Trường Sơn nằm ở:",
+    "options": [
+     "miền Nam",
+     "ven biển",
+     "miền Bắc",
+     "miền Trung và phía tây"
+    ],
+    "answer": 3,
+    "explain": "Trường Sơn Bắc và Nam."
+   },
+   {
+    "text": "Đồng bằng lớn nhất cả nước là:",
+    "options": [
+     "đồng bằng duyên hải miền Trung",
+     "đồng bằng sông Hồng",
+     "đồng bằng Thanh Hóa",
+     "đồng bằng sông Cửu Long"
+    ],
+    "answer": 3,
+    "explain": "Khoảng 40 nghìn km²."
+   },
+   {
+    "text": "Địa hình nước ta chịu ảnh hưởng mạnh của:",
+    "options": [
+     "băng hà",
+     "núi lửa hiện nay",
+     "sa mạc",
+     "con người và quá trình ngoại lực"
+    ],
+    "answer": 3,
+    "explain": "Khí hậu nhiệt đới ẩm."
+   },
+   {
+    "text": "Địa hình nước ta chia thành các bậc:",
+    "options": [
+     "thấp dần từ tây bắc xuống đông nam",
+     "không phân bậc",
+     "bằng phẳng",
+     "cao đều"
+    ],
+    "answer": 0,
+    "explain": "Hướng nghiêng chính."
+   },
+   {
+    "text": "Cao nguyên ở Tây Nguyên có đất:",
+    "options": [
+     "đá vôi",
+     "cát",
+     "badan màu mỡ",
+     "phù sa mặn"
+    ],
+    "answer": 2,
+    "explain": "Thuận lợi trồng cây công nghiệp."
+   },
+   {
+    "text": "Địa hình đá vôi (cac-xtơ) thường gặp ở:",
+    "options": [
+     "Hạ Long, Phong Nha",
+     "đồng bằng Nam Bộ",
+     "Tây Nguyên",
+     "ven biển"
+    ],
+    "answer": 0,
+    "explain": "Hang động."
+   }
+  ]
+ },
+ {
+  "id": 2303,
+  "subject": "Địa lí",
+  "name": "Bài 3. Khoáng sản Việt Nam",
+  "term": 1,
+  "desc": "Chương 1. Địa lí tự nhiên Việt Nam",
+  "questions": [
+   {
+    "text": "Nước ta có nguồn khoáng sản:",
+    "options": [
+     "không có",
+     "chỉ có dầu",
+     "phong phú, đa dạng",
+     "rất ít"
+    ],
+    "answer": 2,
+    "explain": "Hơn 5000 mỏ và điểm quặng."
+   },
+   {
+    "text": "Khoáng sản năng lượng gồm:",
+    "options": [
+     "sắt, đồng",
+     "cát, đá",
+     "muối",
+     "than, dầu mỏ, khí tự nhiên"
+    ],
+    "answer": 3,
+    "explain": "Cung cấp nhiên liệu."
+   },
+   {
+    "text": "Than đá tập trung nhiều nhất ở:",
+    "options": [
+     "Tây Nguyên",
+     "Cà Mau",
+     "Quảng Ninh",
+     "Đồng Tháp"
+    ],
+    "answer": 2,
+    "explain": "Bể than Quảng Ninh."
+   },
+   {
+    "text": "Dầu mỏ, khí tự nhiên chủ yếu ở:",
+    "options": [
+     "Bắc Trung Bộ",
+     "Tây Bắc",
+     "Đông Bắc",
+     "thềm lục địa phía nam"
+    ],
+    "answer": 3,
+    "explain": "Bể Cửu Long, Nam Côn Sơn."
+   },
+   {
+    "text": "Bô-xít tập trung ở:",
+    "options": [
+     "Đồng bằng sông Hồng",
+     "Tây Nguyên",
+     "Tây Bắc",
+     "Đông Nam Bộ"
+    ],
+    "answer": 1,
+    "explain": "Đắk Nông, Lâm Đồng."
+   },
+   {
+    "text": "Cần sử dụng khoáng sản:",
+    "options": [
+     "bỏ không",
+     "khai thác tối đa",
+     "xuất khẩu hết",
+     "hợp lí, tiết kiệm và bảo vệ"
+    ],
+    "answer": 3,
+    "explain": "Tài nguyên không tái tạo."
+   },
+   {
+    "text": "Khoáng sản kim loại gồm:",
+    "options": [
+     "muối",
+     "sắt, đồng, thiếc",
+     "cát, sỏi",
+     "than, dầu"
+    ],
+    "answer": 1,
+    "explain": "Dùng cho luyện kim."
+   },
+   {
+    "text": "Apatit được dùng làm:",
+    "options": [
+     "nhiên liệu",
+     "vật liệu xây dựng",
+     "phân lân",
+     "kim loại"
+    ],
+    "answer": 2,
+    "explain": "Phân bón."
+   }
+  ]
+ },
+ {
+  "id": 2304,
+  "subject": "Địa lí",
+  "name": "Bài 4. Khí hậu Việt Nam",
+  "term": 1,
+  "desc": "Chương 1. Địa lí tự nhiên Việt Nam",
+  "questions": [
+   {
+    "text": "Khí hậu nước ta là:",
+    "options": [
+     "nhiệt đới ẩm gió mùa",
+     "hoang mạc",
+     "ôn đới",
+     "hàn đới"
+    ],
+    "answer": 0,
+    "explain": "Đặc điểm chung."
+   },
+   {
+    "text": "Gió mùa mùa đông thổi theo hướng:",
+    "options": [
+     "tây",
+     "đông bắc",
+     "tây nam",
+     "nam"
+    ],
+    "answer": 1,
+    "explain": "Gây lạnh ở miền Bắc."
+   },
+   {
+    "text": "Gió mùa mùa hạ thổi theo hướng chủ yếu:",
+    "options": [
+     "đông bắc",
+     "bắc",
+     "tây nam và đông nam",
+     "tây bắc"
+    ],
+    "answer": 2,
+    "explain": "Mang mưa."
+   },
+   {
+    "text": "Nhiệt độ trung bình năm của nước ta:",
+    "options": [
+     "trên 20 °C",
+     "dưới 10 °C",
+     "dưới 0 °C",
+     "trên 40 °C"
+    ],
+    "answer": 0,
+    "explain": "Nóng quanh năm."
+   },
+   {
+    "text": "Lượng mưa trung bình năm:",
+    "options": [
+     "1500–2000 mm",
+     "100 mm",
+     "5000 mm",
+     "dưới 500 mm"
+    ],
+    "answer": 0,
+    "explain": "Mưa nhiều."
+   },
+   {
+    "text": "Miền khí hậu có mùa đông lạnh là:",
+    "options": [
+     "Tây Nguyên",
+     "miền Nam",
+     "miền Bắc",
+     "Nam Bộ"
+    ],
+    "answer": 2,
+    "explain": "Bắc Bộ và Bắc Trung Bộ."
+   },
+   {
+    "text": "Khí hậu miền Nam có đặc điểm:",
+    "options": [
+     "bốn mùa rõ",
+     "nóng quanh năm, hai mùa mưa – khô",
+     "lạnh",
+     "khô hạn"
+    ],
+    "answer": 1,
+    "explain": "Cận xích đạo."
+   },
+   {
+    "text": "Hiện tượng thời tiết cực đoan thường gặp:",
+    "options": [
+     "động đất lớn",
+     "tuyết",
+     "núi lửa",
+     "bão, lũ lụt, hạn hán"
+    ],
+    "answer": 3,
+    "explain": "Gây thiệt hại."
+   }
+  ]
+ },
+ {
+  "id": 2305,
+  "subject": "Địa lí",
+  "name": "Bài 5. Thực hành: Vẽ và phân tích biểu đồ khí hậu",
+  "term": 1,
+  "desc": "Chương 1. Địa lí tự nhiên Việt Nam",
+  "questions": [
+   {
+    "text": "Biểu đồ khí hậu thường thể hiện:",
+    "options": [
+     "dân số",
+     "nhiệt độ và lượng mưa các tháng",
+     "diện tích",
+     "GDP"
+    ],
+    "answer": 1,
+    "explain": "Hai yếu tố."
+   },
+   {
+    "text": "Nhiệt độ thường vẽ bằng:",
+    "options": [
+     "hình vuông",
+     "hình tròn",
+     "cột",
+     "đường biểu diễn"
+    ],
+    "answer": 3,
+    "explain": "Đường."
+   },
+   {
+    "text": "Lượng mưa thường vẽ bằng:",
+    "options": [
+     "miền",
+     "tròn",
+     "đường",
+     "cột"
+    ],
+    "answer": 3,
+    "explain": "Biểu đồ cột."
+   },
+   {
+    "text": "Để biết mùa mưa, nhìn:",
+    "options": [
+     "tiêu đề",
+     "các tháng có cột lượng mưa cao",
+     "màu nền",
+     "tên trạm"
+    ],
+    "answer": 1,
+    "explain": "Tháng mưa nhiều."
+   },
+   {
+    "text": "Nhiệt độ trung bình năm tính bằng:",
+    "options": [
+     "tháng thấp nhất",
+     "tháng cao nhất",
+     "trung bình cộng nhiệt độ 12 tháng",
+     "tổng 12 tháng"
+    ],
+    "answer": 2,
+    "explain": "Cộng rồi chia 12."
+   },
+   {
+    "text": "Biên độ nhiệt năm là:",
+    "options": [
+     "trung bình",
+     "tổng",
+     "tháng mát",
+     "hiệu giữa tháng nóng nhất và lạnh nhất"
+    ],
+    "answer": 3,
+    "explain": "Max − min."
+   },
+   {
+    "text": "Tổng lượng mưa năm là:",
+    "options": [
+     "tháng cao nhất",
+     "tháng thấp nhất",
+     "trung bình",
+     "tổng lượng mưa 12 tháng"
+    ],
+    "answer": 3,
+    "explain": "Cộng 12 tháng."
+   },
+   {
+    "text": "Khi vẽ cần có:",
+    "options": [
+     "chỉ số liệu",
+     "chỉ màu",
+     "không cần",
+     "tên, chú giải, đơn vị trên trục"
+    ],
+    "answer": 3,
+    "explain": "Biểu đồ đầy đủ."
+   }
+  ]
+ },
+ {
+  "id": 2306,
+  "subject": "Địa lí",
+  "name": "Bài 6. Thủy văn Việt Nam",
+  "term": 1,
+  "desc": "Chương 1. Địa lí tự nhiên Việt Nam",
+  "questions": [
+   {
+    "text": "Mạng lưới sông ngòi nước ta:",
+    "options": [
+     "thưa thớt",
+     "rất ít",
+     "dày đặc",
+     "không có"
+    ],
+    "answer": 2,
+    "explain": "Hơn 2360 sông dài trên 10 km."
+   },
+   {
+    "text": "Sông dài nhất chảy qua nước ta là:",
+    "options": [
+     "sông Hồng",
+     "sông Đà",
+     "sông Mê Công (Cửu Long)",
+     "sông Đồng Nai"
+    ],
+    "answer": 2,
+    "explain": "Mê Công."
+   },
+   {
+    "text": "Chế độ nước sông thất thường theo:",
+    "options": [
+     "không",
+     "ngày",
+     "mùa",
+     "giờ"
+    ],
+    "answer": 2,
+    "explain": "Mùa lũ và mùa cạn."
+   },
+   {
+    "text": "Sông miền Trung thường:",
+    "options": [
+     "ngắn, dốc, lũ nhanh",
+     "không có lũ",
+     "dài, êm",
+     "rộng"
+    ],
+    "answer": 0,
+    "explain": "Do địa hình hẹp ngang."
+   },
+   {
+    "text": "Hồ nhân tạo có tác dụng:",
+    "options": [
+     "chỉ du lịch",
+     "giao thông",
+     "chỉ nuôi trồng",
+     "thủy điện, thủy lợi"
+    ],
+    "answer": 3,
+    "explain": "Hồ Hòa Bình, Trị An."
+   },
+   {
+    "text": "Nước ngầm là:",
+    "options": [
+     "nước dưới lòng đất",
+     "nước biển",
+     "nước sông",
+     "nước mưa"
+    ],
+    "answer": 0,
+    "explain": "Nguồn tài nguyên."
+   },
+   {
+    "text": "Sông Hồng bắt nguồn từ:",
+    "options": [
+     "Trung Quốc",
+     "Mi-an-ma",
+     "Thái Lan",
+     "Lào"
+    ],
+    "answer": 0,
+    "explain": "Vân Nam."
+   },
+   {
+    "text": "Phù sa sông bồi đắp nên:",
+    "options": [
+     "núi",
+     "đồng bằng",
+     "cao nguyên",
+     "hoang mạc"
+    ],
+    "answer": 1,
+    "explain": "Đồng bằng châu thổ."
+   }
+  ]
+ },
+ {
+  "id": 2307,
+  "subject": "Địa lí",
+  "name": "Bài 7. Vai trò của tài nguyên khí hậu và tài nguyên nước đối với sự phát triển kinh tế – xã hội",
+  "term": 1,
+  "desc": "Chương 1. Địa lí tự nhiên Việt Nam",
+  "questions": [
+   {
+    "text": "Tài nguyên khí hậu thuận lợi cho:",
+    "options": [
+     "nông nghiệp nhiệt đới",
+     "khai thác tuyết",
+     "sa mạc hóa",
+     "trượt băng"
+    ],
+    "answer": 0,
+    "explain": "Nóng ẩm quanh năm."
+   },
+   {
+    "text": "Nguồn năng lượng khí hậu có thể khai thác là:",
+    "options": [
+     "dầu",
+     "khí",
+     "than",
+     "gió, mặt trời"
+    ],
+    "answer": 3,
+    "explain": "Năng lượng tái tạo."
+   },
+   {
+    "text": "Tài nguyên nước phục vụ:",
+    "options": [
+     "sản xuất, sinh hoạt, thủy điện",
+     "không",
+     "chỉ du lịch",
+     "chỉ giao thông"
+    ],
+    "answer": 0,
+    "explain": "Rất đa dạng."
+   },
+   {
+    "text": "Nước ta có tiềm năng:",
+    "options": [
+     "thủy điện lớn",
+     "băng",
+     "núi lửa",
+     "tuyết"
+    ],
+    "answer": 0,
+    "explain": "Sông dốc."
+   },
+   {
+    "text": "Biện pháp sử dụng nước hợp lí:",
+    "options": [
+     "xả thải sông",
+     "chặn dòng",
+     "lãng phí",
+     "tiết kiệm, bảo vệ chống ô nhiễm"
+    ],
+    "answer": 3,
+    "explain": "Bền vững."
+   },
+   {
+    "text": "Thiên tai khí hậu cần phòng chống là:",
+    "options": [
+     "núi lửa",
+     "động đất",
+     "bão, lũ, hạn",
+     "sóng thần chỉ"
+    ],
+    "answer": 2,
+    "explain": "Gây thiệt hại."
+   },
+   {
+    "text": "Du lịch phụ thuộc vào khí hậu như:",
+    "options": [
+     "thể thao tuyết",
+     "biển, nghỉ dưỡng",
+     "trượt băng",
+     "sa mạc"
+    ],
+    "answer": 1,
+    "explain": "Nhiều điểm du lịch."
+   },
+   {
+    "text": "Ô nhiễm nguồn nước do:",
+    "options": [
+     "mưa",
+     "nắng",
+     "gió",
+     "nước thải sinh hoạt, công nghiệp"
+    ],
+    "answer": 3,
+    "explain": "Hoạt động con người."
+   }
+  ]
+ },
+ {
+  "id": 2308,
+  "subject": "Địa lí",
+  "name": "Bài 8. Tác động của biến đổi khí hậu đối với khí hậu và thủy văn Việt Nam",
+  "term": 2,
+  "desc": "Chương 1. Địa lí tự nhiên Việt Nam",
+  "questions": [
+   {
+    "text": "Biến đổi khí hậu biểu hiện ở:",
+    "options": [
+     "nhiệt độ tăng, nước biển dâng",
+     "mưa ít",
+     "không đổi",
+     "nhiệt độ giảm"
+    ],
+    "answer": 0,
+    "explain": "Toàn cầu."
+   },
+   {
+    "text": "Nguyên nhân chính là khí:",
+    "options": [
+     "nhà kính tăng",
+     "oxygen",
+     "hydrogen",
+     "nitrogen"
+    ],
+    "answer": 0,
+    "explain": "CO₂, CH₄."
+   },
+   {
+    "text": "Hệ quả ở đồng bằng ven biển:",
+    "options": [
+     "xâm nhập mặn",
+     "lạnh hơn",
+     "băng",
+     "khô hạn"
+    ],
+    "answer": 0,
+    "explain": "Đặc biệt ĐBSCL."
+   },
+   {
+    "text": "Mực nước biển dâng gây:",
+    "options": [
+     "giảm bão",
+     "tăng đất",
+     "giảm mưa",
+     "ngập lụt vùng thấp"
+    ],
+    "answer": 3,
+    "explain": "Mất đất ven biển."
+   },
+   {
+    "text": "Biện pháp ứng phó:",
+    "options": [
+     "chặt rừng",
+     "giảm phát thải, trồng rừng",
+     "xả thải",
+     "đốt rác"
+    ],
+    "answer": 1,
+    "explain": "Giảm nhẹ và thích ứng."
+   },
+   {
+    "text": "Biến đổi khí hậu làm hạn hán, lũ lụt:",
+    "options": [
+     "biến mất",
+     "thường xuyên, khốc liệt hơn",
+     "không đổi",
+     "ít đi"
+    ],
+    "answer": 1,
+    "explain": "Cực đoan."
+   },
+   {
+    "text": "Rừng ngập mặn giúp:",
+    "options": [
+     "gây lụt",
+     "giảm cá",
+     "chắn sóng, chống xói lở",
+     "tăng mặn"
+    ],
+    "answer": 2,
+    "explain": "Bảo vệ bờ biển."
+   },
+   {
+    "text": "Mọi người có thể góp phần bằng:",
+    "options": [
+     "đốt rác",
+     "phá rừng",
+     "tiết kiệm năng lượng, hạn chế rác thải",
+     "lãng phí điện"
+    ],
+    "answer": 2,
+    "explain": "Lối sống xanh."
+   }
+  ]
+ },
+ {
+  "id": 2309,
+  "subject": "Địa lí",
+  "name": "Bài 9. Thổ nhưỡng Việt Nam",
+  "term": 2,
+  "desc": "Chương 1. Địa lí tự nhiên Việt Nam",
+  "questions": [
+   {
+    "text": "Hai nhóm đất chiếm diện tích lớn nhất là:",
+    "options": [
+     "đất feralit và đất phù sa",
+     "đất xám",
+     "than bùn và phèn",
+     "đất cát và mặn"
+    ],
+    "answer": 0,
+    "explain": "Feralit đồi núi, phù sa đồng bằng."
+   },
+   {
+    "text": "Đất feralit phân bố ở:",
+    "options": [
+     "hải đảo",
+     "miền đồi núi",
+     "đồng bằng",
+     "ven biển"
+    ],
+    "answer": 1,
+    "explain": "Màu đỏ vàng."
+   },
+   {
+    "text": "Đất phù sa phân bố ở:",
+    "options": [
+     "cao nguyên",
+     "núi cao",
+     "rừng",
+     "đồng bằng"
+    ],
+    "answer": 3,
+    "explain": "Màu mỡ."
+   },
+   {
+    "text": "Đất badan thích hợp trồng:",
+    "options": [
+     "rừng ngập mặn",
+     "lúa nước",
+     "cà phê, cao su",
+     "cói"
+    ],
+    "answer": 2,
+    "explain": "Tây Nguyên."
+   },
+   {
+    "text": "Đất phèn, mặn nhiều ở:",
+    "options": [
+     "ĐBSCL",
+     "Đông Bắc",
+     "Tây Bắc",
+     "Tây Nguyên"
+    ],
+    "answer": 0,
+    "explain": "Ven biển."
+   },
+   {
+    "text": "Nguyên nhân thoái hóa đất:",
+    "options": [
+     "luân canh",
+     "trồng cây",
+     "bón phân vừa",
+     "xói mòn, rửa trôi, canh tác sai"
+    ],
+    "answer": 3,
+    "explain": "Cần chống."
+   },
+   {
+    "text": "Biện pháp bảo vệ đất:",
+    "options": [
+     "trồng rừng, làm ruộng bậc thang",
+     "bỏ hoang",
+     "đốt nương",
+     "phá rừng"
+    ],
+    "answer": 0,
+    "explain": "Chống xói mòn."
+   },
+   {
+    "text": "Đất là tài nguyên:",
+    "options": [
+     "không quan trọng",
+     "dùng một lần",
+     "vô hạn",
+     "quý giá, cần sử dụng hợp lí"
+    ],
+    "answer": 3,
+    "explain": "Cơ sở sản xuất nông nghiệp."
+   }
+  ]
+ },
+ {
+  "id": 2310,
+  "subject": "Địa lí",
+  "name": "Bài 10. Sinh vật Việt Nam",
+  "term": 2,
+  "desc": "Chương 1. Địa lí tự nhiên Việt Nam",
+  "questions": [
+   {
+    "text": "Sinh vật nước ta:",
+    "options": [
+     "chỉ có rừng",
+     "phong phú, đa dạng",
+     "nghèo nàn",
+     "chỉ có thú"
+    ],
+    "answer": 1,
+    "explain": "Nhiều loài đặc hữu."
+   },
+   {
+    "text": "Loại rừng ven biển nhiệt đới là:",
+    "options": [
+     "rừng lá kim",
+     "rừng thông",
+     "rừng ngập mặn",
+     "rừng băng"
+    ],
+    "answer": 2,
+    "explain": "Cà Mau, Cần Giờ."
+   },
+   {
+    "text": "Vườn quốc gia Cúc Phương thuộc tỉnh:",
+    "options": [
+     "Lào Cai",
+     "Cà Mau",
+     "Gia Lai",
+     "Ninh Bình"
+    ],
+    "answer": 3,
+    "explain": "Rừng đặc dụng."
+   },
+   {
+    "text": "Rừng đặc dụng có chức năng:",
+    "options": [
+     "bảo tồn thiên nhiên",
+     "trồng lúa",
+     "khai thác gỗ",
+     "làm đường"
+    ],
+    "answer": 0,
+    "explain": "Vườn quốc gia, khu bảo tồn."
+   },
+   {
+    "text": "Động vật quý hiếm của nước ta là:",
+    "options": [
+     "cáo tuyết",
+     "gấu trắng",
+     "sao la, voọc",
+     "chim cánh cụt"
+    ],
+    "answer": 2,
+    "explain": "Sách Đỏ."
+   },
+   {
+    "text": "Sách Đỏ Việt Nam ghi:",
+    "options": [
+     "giá cả",
+     "loài sinh vật nguy cấp",
+     "dân cư",
+     "danh sách thực phẩm"
+    ],
+    "answer": 1,
+    "explain": "Bảo vệ loài."
+   },
+   {
+    "text": "Nguyên nhân suy giảm đa dạng sinh học:",
+    "options": [
+     "nuôi dưỡng",
+     "trồng rừng",
+     "bảo tồn",
+     "săn bắt, phá rừng"
+    ],
+    "answer": 3,
+    "explain": "Tác động của con người."
+   },
+   {
+    "text": "Biện pháp bảo vệ sinh vật:",
+    "options": [
+     "săn bắt",
+     "phá rừng",
+     "đốt rừng",
+     "xây dựng khu bảo tồn"
+    ],
+    "answer": 3,
+    "explain": "Bảo vệ môi trường sống."
+   }
+  ]
+ },
+ {
+  "id": 2311,
+  "subject": "Địa lí",
+  "name": "Bài 11. Phạm vi Biển Đông. Vùng biển đảo và đặc điểm tự nhiên vùng biển đảo Việt Nam",
+  "term": 2,
+  "desc": "Chương 2. Biển đảo Việt Nam",
+  "questions": [
+   {
+    "text": "Biển Đông là biển:",
+    "options": [
+     "trong đất liền",
+     "rộng, tương đối kín",
+     "ở Bắc Cực",
+     "nhỏ"
+    ],
+    "answer": 1,
+    "explain": "Thuộc Thái Bình Dương."
+   },
+   {
+    "text": "Vùng biển Việt Nam rộng khoảng:",
+    "options": [
+     "100 km²",
+     "50 nghìn km²",
+     "10 triệu km²",
+     "1 triệu km²"
+    ],
+    "answer": 3,
+    "explain": "Ở Biển Đông."
+   },
+   {
+    "text": "Các vùng biển của Việt Nam gồm:",
+    "options": [
+     "nội thủy, lãnh hải, tiếp giáp, đặc quyền kinh tế, thềm lục địa",
+     "chỉ nội thủy",
+     "không có",
+     "chỉ lãnh hải"
+    ],
+    "answer": 0,
+    "explain": "Theo luật biển."
+   },
+   {
+    "text": "Lãnh hải rộng:",
+    "options": [
+     "5 hải lí",
+     "12 hải lí",
+     "200 hải lí",
+     "24 hải lí"
+    ],
+    "answer": 1,
+    "explain": "Tính từ đường cơ sở."
+   },
+   {
+    "text": "Vùng đặc quyền kinh tế rộng:",
+    "options": [
+     "12 hải lí",
+     "100 hải lí",
+     "24 hải lí",
+     "200 hải lí"
+    ],
+    "answer": 3,
+    "explain": "Tính từ đường cơ sở."
+   },
+   {
+    "text": "Quần đảo Hoàng Sa thuộc:",
+    "options": [
+     "Cà Mau",
+     "Đà Nẵng",
+     "Kiên Giang",
+     "Khánh Hòa"
+    ],
+    "answer": 1,
+    "explain": "Huyện Hoàng Sa."
+   },
+   {
+    "text": "Quần đảo Trường Sa thuộc:",
+    "options": [
+     "Khánh Hòa",
+     "Quảng Ninh",
+     "Hải Phòng",
+     "Đà Nẵng"
+    ],
+    "answer": 0,
+    "explain": "Huyện Trường Sa."
+   },
+   {
+    "text": "Đảo lớn nhất nước ta là:",
+    "options": [
+     "Côn Đảo",
+     "Cát Bà",
+     "Lý Sơn",
+     "Phú Quốc"
+    ],
+    "answer": 3,
+    "explain": "Kiên Giang."
+   }
+  ]
+ },
+ {
+  "id": 2312,
+  "subject": "Địa lí",
+  "name": "Bài 12. Môi trường và tài nguyên thiên nhiên biển đảo Việt Nam",
+  "term": 2,
+  "desc": "Chương 2. Biển đảo Việt Nam",
+  "questions": [
+   {
+    "text": "Tài nguyên sinh vật biển là:",
+    "options": [
+     "than",
+     "cá, tôm, san hô",
+     "quặng",
+     "đất"
+    ],
+    "answer": 1,
+    "explain": "Hải sản."
+   },
+   {
+    "text": "Tài nguyên khoáng sản biển quan trọng là:",
+    "options": [
+     "than bùn",
+     "vàng",
+     "dầu khí",
+     "kim cương"
+    ],
+    "answer": 2,
+    "explain": "Thềm lục địa."
+   },
+   {
+    "text": "Biển còn có tiềm năng:",
+    "options": [
+     "chỉ cát",
+     "chỉ muối",
+     "không có",
+     "du lịch, giao thông, năng lượng"
+    ],
+    "answer": 3,
+    "explain": "Kinh tế biển."
+   },
+   {
+    "text": "Ô nhiễm môi trường biển do:",
+    "options": [
+     "rác thải, tràn dầu",
+     "gió",
+     "mưa",
+     "sóng"
+    ],
+    "answer": 0,
+    "explain": "Hoạt động con người."
+   },
+   {
+    "text": "Biện pháp bảo vệ biển:",
+    "options": [
+     "xả thải",
+     "đánh bắt hủy diệt",
+     "lấp biển",
+     "hạn chế rác thải nhựa, bảo vệ san hô"
+    ],
+    "answer": 3,
+    "explain": "Phát triển bền vững."
+   },
+   {
+    "text": "Khai thác hải sản bằng chất nổ:",
+    "options": [
+     "không ảnh hưởng",
+     "nên",
+     "tốt",
+     "hủy hoại môi trường"
+    ],
+    "answer": 3,
+    "explain": "Bị cấm."
+   },
+   {
+    "text": "Muối biển là tài nguyên:",
+    "options": [
+     "nước ngọt",
+     "rừng",
+     "sản xuất muối ở ven biển",
+     "khoáng đá"
+    ],
+    "answer": 2,
+    "explain": "Ninh Thuận, Khánh Hòa."
+   },
+   {
+    "text": "Chủ quyền biển đảo cần được:",
+    "options": [
+     "cho thuê",
+     "nhường",
+     "bỏ qua",
+     "bảo vệ"
+    ],
+    "answer": 3,
+    "explain": "Thiêng liêng."
+   }
+  ]
+ }
+]

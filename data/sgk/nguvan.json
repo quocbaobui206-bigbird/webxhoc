@@ -1,0 +1,972 @@
+[
+ {
+  "id": 2401,
+  "subject": "Ngữ văn",
+  "name": "Bài 1. Câu chuyện của lịch sử",
+  "term": 1,
+  "desc": "Tập một",
+  "questions": [
+   {
+    "text": "'Lá cờ thêu sáu chữ vàng' là văn bản thuộc thể loại:",
+    "options": [
+     "tùy bút",
+     "truyện lịch sử",
+     "kịch",
+     "thơ lục bát"
+    ],
+    "answer": 1,
+    "explain": "Truyện lịch sử của Nguyễn Huy Tưởng."
+   },
+   {
+    "text": "Sáu chữ vàng trên lá cờ của Trần Quốc Toản là:",
+    "options": [
+     "Nước Nam độc lập",
+     "Phá cường địch báo hoàng ân",
+     "Bình Tây đại nguyên soái",
+     "Thiên hạ thái bình"
+    ],
+    "answer": 1,
+    "explain": "Nhân vật Trần Quốc Toản thời Trần."
+   },
+   {
+    "text": "Truyện lịch sử thường dựa trên:",
+    "options": [
+     "khoa học viễn tưởng",
+     "tự truyện",
+     "hoàn toàn tưởng tượng",
+     "sự kiện, nhân vật có thật kết hợp hư cấu"
+    ],
+    "answer": 3,
+    "explain": "Đặc trưng thể loại."
+   },
+   {
+    "text": "Từ ngữ địa phương là:",
+    "options": [
+     "từ mượn",
+     "từ chỉ dùng ở một hoặc một số vùng",
+     "từ toàn dân",
+     "từ Hán Việt"
+    ],
+    "answer": 1,
+    "explain": "Ví dụ: má, mạ."
+   },
+   {
+    "text": "Trong 'Quang Trung đại phá quân Thanh', Quang Trung được miêu tả là:",
+    "options": [
+     "kẻ cướp",
+     "vị vua hèn nhát",
+     "nhà quân sự tài ba, quyết đoán",
+     "quan văn"
+    ],
+    "answer": 2,
+    "explain": "Hoàng Lê nhất thống chí."
+   },
+   {
+    "text": "Hoàng Lê nhất thống chí viết theo thể:",
+    "options": [
+     "tùy bút",
+     "kịch",
+     "thơ",
+     "tiểu thuyết chương hồi"
+    ],
+    "answer": 3,
+    "explain": "Nhóm Ngô gia văn phái."
+   },
+   {
+    "text": "Từ 'má' (mẹ) ở miền Nam là:",
+    "options": [
+     "thành ngữ",
+     "từ Hán Việt",
+     "từ láy",
+     "từ ngữ địa phương"
+    ],
+    "answer": 3,
+    "explain": "Biệt ngữ vùng miền."
+   },
+   {
+    "text": "Biện pháp tu từ liệt kê dùng để:",
+    "options": [
+     "nhân hóa",
+     "kể ra hàng loạt sự vật, sự việc",
+     "ẩn dụ",
+     "so sánh"
+    ],
+    "answer": 1,
+    "explain": "Nhấn mạnh."
+   }
+  ]
+ },
+ {
+  "id": 2402,
+  "subject": "Ngữ văn",
+  "name": "Bài 2. Vẻ đẹp cổ điển",
+  "term": 1,
+  "desc": "Tập một",
+  "questions": [
+   {
+    "text": "Bài thơ 'Thu điếu' của Nguyễn Khuyến thuộc thể:",
+    "options": [
+     "lục bát",
+     "tứ tuyệt",
+     "tự do",
+     "thất ngôn bát cú"
+    ],
+    "answer": 3,
+    "explain": "Thơ Nôm Đường luật."
+   },
+   {
+    "text": "Bài 'Thiên Trường vãn vọng' của:",
+    "options": [
+     "Hồ Xuân Hương",
+     "Nguyễn Du",
+     "Nguyễn Trãi",
+     "Trần Nhân Tông"
+    ],
+    "answer": 3,
+    "explain": "Cảnh quê Thiên Trường lúc chiều."
+   },
+   {
+    "text": "Từ tượng hình là từ:",
+    "options": [
+     "chỉ số",
+     "mô phỏng âm thanh",
+     "gợi tả hình ảnh, dáng vẻ",
+     "chỉ màu"
+    ],
+    "answer": 2,
+    "explain": "Ví dụ: lom khom."
+   },
+   {
+    "text": "Từ tượng thanh là từ:",
+    "options": [
+     "chỉ thời gian",
+     "mô phỏng âm thanh",
+     "chỉ cảm xúc",
+     "gợi tả hình dáng"
+    ],
+    "answer": 1,
+    "explain": "Ví dụ: ầm ầm."
+   },
+   {
+    "text": "Thơ thất ngôn tứ tuyệt có:",
+    "options": [
+     "8 câu",
+     "4 câu, mỗi câu 7 chữ",
+     "4 câu 5 chữ",
+     "6 câu"
+    ],
+    "answer": 1,
+    "explain": "Đường luật."
+   },
+   {
+    "text": "Thơ thất ngôn bát cú có:",
+    "options": [
+     "8 câu 5 chữ",
+     "10 câu",
+     "8 câu, mỗi câu 7 chữ",
+     "4 câu"
+    ],
+    "answer": 2,
+    "explain": "Đường luật."
+   },
+   {
+    "text": "'Ca Huế trên sông Hương' là văn bản:",
+    "options": [
+     "thuyết minh về ca Huế",
+     "thơ",
+     "truyện",
+     "kịch"
+    ],
+    "answer": 0,
+    "explain": "Văn bản thông tin."
+   },
+   {
+    "text": "Hình ảnh trong 'Thu điếu' là:",
+    "options": [
+     "rừng",
+     "thành phố",
+     "ao thu, thuyền câu, trời xanh",
+     "biển"
+    ],
+    "answer": 2,
+    "explain": "Cảnh thu làng quê Bắc Bộ."
+   }
+  ]
+ },
+ {
+  "id": 2403,
+  "subject": "Ngữ văn",
+  "name": "Bài 3. Lời sông núi",
+  "term": 1,
+  "desc": "Tập một",
+  "questions": [
+   {
+    "text": "'Nam quốc sơn hà' được xem là:",
+    "options": [
+     "bài ca dao",
+     "bản tuyên ngôn độc lập đầu tiên",
+     "truyện",
+     "kịch"
+    ],
+    "answer": 1,
+    "explain": "Gắn với Lý Thường Kiệt."
+   },
+   {
+    "text": "'Hịch tướng sĩ' của:",
+    "options": [
+     "Trần Quốc Tuấn",
+     "Lý Thường Kiệt",
+     "Nguyễn Trãi",
+     "Quang Trung"
+    ],
+    "answer": 0,
+    "explain": "Khích lệ tướng sĩ chống Nguyên – Mông."
+   },
+   {
+    "text": "Hịch là thể văn dùng để:",
+    "options": [
+     "cổ vũ, kêu gọi chiến đấu",
+     "kể chuyện",
+     "miêu tả",
+     "biểu cảm riêng tư"
+    ],
+    "answer": 0,
+    "explain": "Văn nghị luận cổ."
+   },
+   {
+    "text": "'Tinh thần yêu nước của nhân dân ta' do ai viết?",
+    "options": [
+     "Nguyễn Du",
+     "Nguyễn Trãi",
+     "Phạm Văn Đồng",
+     "Hồ Chí Minh"
+    ],
+    "answer": 3,
+    "explain": "Văn nghị luận."
+   },
+   {
+    "text": "Đoạn văn diễn dịch có câu chủ đề ở:",
+    "options": [
+     "không có",
+     "giữa đoạn",
+     "đầu đoạn",
+     "cuối đoạn"
+    ],
+    "answer": 2,
+    "explain": "Đi từ chung đến riêng."
+   },
+   {
+    "text": "Đoạn văn quy nạp có câu chủ đề ở:",
+    "options": [
+     "không có",
+     "cuối đoạn",
+     "đầu đoạn",
+     "giữa"
+    ],
+    "answer": 1,
+    "explain": "Từ riêng đến chung."
+   },
+   {
+    "text": "Đoạn văn song song:",
+    "options": [
+     "chỉ một câu",
+     "có câu chủ đề đầu",
+     "không có ý",
+     "các câu cùng ngang hàng, không có câu chủ đề"
+    ],
+    "answer": 3,
+    "explain": "Các ý ngang hàng."
+   },
+   {
+    "text": "Đoạn văn phối hợp:",
+    "options": [
+     "chỉ giữa",
+     "chỉ một câu",
+     "không có",
+     "có câu chủ đề ở đầu và cuối"
+    ],
+    "answer": 3,
+    "explain": "Diễn dịch + quy nạp."
+   }
+  ]
+ },
+ {
+  "id": 2404,
+  "subject": "Ngữ văn",
+  "name": "Bài 4. Tiếng cười trào phúng trong thơ",
+  "term": 1,
+  "desc": "Tập một",
+  "questions": [
+   {
+    "text": "'Lễ xướng danh khoa Đinh Dậu' của:",
+    "options": [
+     "Tú Xương và Nguyễn Công Trứ",
+     "Trần Tế Xương",
+     "Nguyễn Du",
+     "Nguyễn Khuyến"
+    ],
+    "answer": 1,
+    "explain": "Tú Xương."
+   },
+   {
+    "text": "Mục đích bài thơ trào phúng là:",
+    "options": [
+     "miêu tả cảnh",
+     "kể chuyện",
+     "châm biếm, phê phán cái xấu",
+     "ca ngợi"
+    ],
+    "answer": 2,
+    "explain": "Gây cười có ý nghĩa."
+   },
+   {
+    "text": "'Lai Tân' của Hồ Chí Minh nằm trong tập:",
+    "options": [
+     "Thơ Bác",
+     "Đồng chí",
+     "Nhật kí trong tù",
+     "Việt Bắc"
+    ],
+    "answer": 2,
+    "explain": "Phê phán chính quyền nhà tù."
+   },
+   {
+    "text": "Từ Hán Việt là từ:",
+    "options": [
+     "mượn tiếng Pháp",
+     "thuần Việt",
+     "tự tạo",
+     "mượn của tiếng Hán, đọc theo âm Việt"
+    ],
+    "answer": 3,
+    "explain": "Ví dụ: sơn hà."
+   },
+   {
+    "text": "Sắc thái nghĩa của từ Hán Việt thường:",
+    "options": [
+     "hài hước",
+     "thô tục",
+     "suồng sã",
+     "trang trọng, tao nhã"
+    ],
+    "answer": 3,
+    "explain": "Dùng trong văn bản trang trọng."
+   },
+   {
+    "text": "Từ 'phụ nữ' so với 'đàn bà' có sắc thái:",
+    "options": [
+     "thân mật hơn",
+     "trang trọng hơn",
+     "không khác",
+     "thô tục"
+    ],
+    "answer": 1,
+    "explain": "Từ Hán Việt."
+   },
+   {
+    "text": "Thủ pháp tạo tiếng cười thường dùng:",
+    "options": [
+     "ẩn dụ",
+     "liệt kê",
+     "so sánh",
+     "phóng đại, đối lập"
+    ],
+    "answer": 3,
+    "explain": "Trào phúng."
+   },
+   {
+    "text": "Thể thơ 'Lai Tân' là:",
+    "options": [
+     "thất ngôn tứ tuyệt",
+     "tự do",
+     "bát cú",
+     "lục bát"
+    ],
+    "answer": 0,
+    "explain": "Bốn câu bảy chữ."
+   }
+  ]
+ },
+ {
+  "id": 2405,
+  "subject": "Ngữ văn",
+  "name": "Bài 5. Những câu chuyện hài",
+  "term": 1,
+  "desc": "Tập một",
+  "questions": [
+   {
+    "text": "Nhân vật chính trong 'Trưởng giả học làm sang' là:",
+    "options": [
+     "ông Giuốc-đanh",
+     "Hăm-lét",
+     "Rô-mê-ô",
+     "Đôn Ki-hô-tê"
+    ],
+    "answer": 0,
+    "explain": "Hài kịch của Mô-li-e."
+   },
+   {
+    "text": "Mô-li-e là nhà soạn kịch nước:",
+    "options": [
+     "Pháp",
+     "Mỹ",
+     "Anh",
+     "Nga"
+    ],
+    "answer": 0,
+    "explain": "Molière."
+   },
+   {
+    "text": "Truyện cười có đặc điểm:",
+    "options": [
+     "rất dài",
+     "ngắn, có yếu tố gây cười",
+     "chỉ thơ",
+     "bi thương"
+    ],
+    "answer": 1,
+    "explain": "Dân gian."
+   },
+   {
+    "text": "Ca dao trào phúng thường:",
+    "options": [
+     "ca ngợi quê hương",
+     "châm biếm thói hư tật xấu",
+     "thuần túy tả cảnh",
+     "khóc than"
+    ],
+    "answer": 1,
+    "explain": "Gây cười."
+   },
+   {
+    "text": "Nghĩa tường minh là nghĩa:",
+    "options": [
+     "ngụ ý",
+     "nói thẳng, hiểu ngay từ câu chữ",
+     "bóng gió",
+     "ẩn dụ"
+    ],
+    "answer": 1,
+    "explain": "Hiển ngôn."
+   },
+   {
+    "text": "Nghĩa hàm ẩn là nghĩa:",
+    "options": [
+     "ngụ ý, người nghe suy ra",
+     "định nghĩa",
+     "nói thẳng",
+     "số liệu"
+    ],
+    "answer": 0,
+    "explain": "Hàm ý."
+   },
+   {
+    "text": "Hài kịch là thể loại:",
+    "options": [
+     "thơ",
+     "kịch bi",
+     "truyện dài",
+     "kịch gây cười, phê phán thói xấu"
+    ],
+    "answer": 3,
+    "explain": "Mua vui và giáo dục."
+   },
+   {
+    "text": "Lời nói 'Trời nóng quá nhỉ' có thể ngụ ý:",
+    "options": [
+     "mời ăn",
+     "đề nghị bật quạt",
+     "xin lỗi",
+     "chào tạm biệt"
+    ],
+    "answer": 1,
+    "explain": "Hàm ý."
+   }
+  ]
+ },
+ {
+  "id": 2406,
+  "subject": "Ngữ văn",
+  "name": "Bài 6. Chân dung cuộc sống",
+  "term": 2,
+  "desc": "Tập hai",
+  "questions": [
+   {
+    "text": "'Lặng lẽ Sa Pa' của:",
+    "options": [
+     "Kim Lân",
+     "Nguyễn Minh Châu",
+     "Nguyễn Thành Long",
+     "Nam Cao"
+    ],
+    "answer": 2,
+    "explain": "Truyện ngắn."
+   },
+   {
+    "text": "Nhân vật chính trong 'Lặng lẽ Sa Pa' là:",
+    "options": [
+     "ông họa sĩ",
+     "bác lái xe",
+     "anh thanh niên làm khí tượng",
+     "cô kĩ sư"
+    ],
+    "answer": 2,
+    "explain": "Sống trên đỉnh Yên Sơn."
+   },
+   {
+    "text": "'Bếp lửa' của Bằng Việt là bài thơ viết về:",
+    "options": [
+     "bà và tuổi thơ",
+     "cha",
+     "mẹ",
+     "em"
+    ],
+    "answer": 0,
+    "explain": "Tình bà cháu."
+   },
+   {
+    "text": "Trợ từ là những từ:",
+    "options": [
+     "nối câu",
+     "đi kèm từ khác để nhấn mạnh",
+     "chỉ sự vật",
+     "chỉ hoạt động"
+    ],
+    "answer": 1,
+    "explain": "Ví dụ: chính, những."
+   },
+   {
+    "text": "Thán từ là từ:",
+    "options": [
+     "chỉ số",
+     "chỉ màu",
+     "nối câu",
+     "bộc lộ cảm xúc, dùng để gọi đáp"
+    ],
+    "answer": 3,
+    "explain": "Ví dụ: ôi, a."
+   },
+   {
+    "text": "'Mắt sói' là tác phẩm của:",
+    "options": [
+     "Kim Lân",
+     "Đa-ni-en Pen-nắc",
+     "Nguyễn Du",
+     "Tô Hoài"
+    ],
+    "answer": 1,
+    "explain": "Dịch từ tiếng Pháp."
+   },
+   {
+    "text": "Thể loại 'Lặng lẽ Sa Pa' là:",
+    "options": [
+     "truyện ngắn",
+     "kí",
+     "kịch",
+     "thơ"
+    ],
+    "answer": 0,
+    "explain": "Tự sự."
+   },
+   {
+    "text": "Hình ảnh trung tâm trong 'Bếp lửa' là:",
+    "options": [
+     "ngọn đèn",
+     "bếp lửa",
+     "dòng sông",
+     "cây đa"
+    ],
+    "answer": 1,
+    "explain": "Biểu tượng tình bà."
+   }
+  ]
+ },
+ {
+  "id": 2407,
+  "subject": "Ngữ văn",
+  "name": "Bài 7. Tin yêu và ước vọng",
+  "term": 2,
+  "desc": "Tập hai",
+  "questions": [
+   {
+    "text": "'Đồng chí' của:",
+    "options": [
+     "Xuân Quỳnh",
+     "Chính Hữu",
+     "Tố Hữu",
+     "Huy Cận"
+    ],
+    "answer": 1,
+    "explain": "Thơ tự do."
+   },
+   {
+    "text": "Đề tài bài thơ 'Đồng chí' là:",
+    "options": [
+     "tình đồng đội của người lính",
+     "tình mẫu tử",
+     "quê hương",
+     "tình yêu"
+    ],
+    "answer": 0,
+    "explain": "Kháng chiến chống Pháp."
+   },
+   {
+    "text": "Tác giả 'Đồng chí', Chính Hữu, thuộc thế hệ nhà thơ:",
+    "options": [
+     "chống Pháp",
+     "thơ mới",
+     "thời Trần",
+     "chống Mỹ"
+    ],
+    "answer": 0,
+    "explain": "Làm thơ trong kháng chiến chống Pháp."
+   },
+   {
+    "text": "'Những ngôi sao xa xôi' của:",
+    "options": [
+     "Lê Minh Khuê",
+     "Tô Hoài",
+     "Nam Cao",
+     "Nguyễn Thi"
+    ],
+    "answer": 0,
+    "explain": "Truyện ngắn về nữ thanh niên xung phong."
+   },
+   {
+    "text": "Nhân vật chính 'Những ngôi sao xa xôi' là:",
+    "options": [
+     "ba người lính",
+     "ba nhà báo",
+     "ba cô gái trinh sát mặt đường",
+     "ba bà mẹ"
+    ],
+    "answer": 2,
+    "explain": "Phương Định."
+   },
+   {
+    "text": "Thơ tự do là thơ:",
+    "options": [
+     "không hạn chế số chữ, số dòng",
+     "5 chữ",
+     "7 chữ",
+     "lục bát"
+    ],
+    "answer": 0,
+    "explain": "Linh hoạt."
+   },
+   {
+    "text": "Hình ảnh 'đầu súng trăng treo' trong:",
+    "options": [
+     "Lá đỏ",
+     "Việt Bắc",
+     "Đồng chí",
+     "Bếp lửa"
+    ],
+    "answer": 2,
+    "explain": "Biểu tượng chiến sĩ – thi sĩ."
+   },
+   {
+    "text": "Chủ đề 'Tin yêu và ước vọng' nói về:",
+    "options": [
+     "thiên nhiên",
+     "tình cảm và khát vọng",
+     "chiến tranh",
+     "khoa học"
+    ],
+    "answer": 1,
+    "explain": "Giá trị nhân văn."
+   }
+  ]
+ },
+ {
+  "id": 2408,
+  "subject": "Ngữ văn",
+  "name": "Bài 8. Nhà văn và trang viết",
+  "term": 2,
+  "desc": "Tập hai",
+  "questions": [
+   {
+    "text": "Thành phần biệt lập là thành phần:",
+    "options": [
+     "không tham gia diễn đạt nghĩa sự việc của câu",
+     "vị ngữ",
+     "bổ ngữ",
+     "chủ ngữ"
+    ],
+    "answer": 0,
+    "explain": "Tình thái, cảm thán, gọi đáp, phụ chú."
+   },
+   {
+    "text": "Thành phần gọi đáp dùng để:",
+    "options": [
+     "tạo lập hoặc duy trì quan hệ giao tiếp",
+     "nêu giả định",
+     "chú thích",
+     "bộc lộ cảm xúc"
+    ],
+    "answer": 0,
+    "explain": "Ví dụ: này, vâng."
+   },
+   {
+    "text": "Thành phần tình thái thể hiện:",
+    "options": [
+     "cảm xúc",
+     "chú thích",
+     "thái độ của người nói",
+     "gọi đáp"
+    ],
+    "answer": 2,
+    "explain": "Ví dụ: có lẽ."
+   },
+   {
+    "text": "Thành phần cảm thán thể hiện:",
+    "options": [
+     "gọi đáp",
+     "tâm trạng của người nói",
+     "giả định",
+     "phụ chú"
+    ],
+    "answer": 1,
+    "explain": "Ví dụ: trời ơi."
+   },
+   {
+    "text": "Thành phần phụ chú dùng để:",
+    "options": [
+     "cảm thán",
+     "bổ sung chi tiết cho nội dung chính",
+     "gọi",
+     "nêu thái độ"
+    ],
+    "answer": 1,
+    "explain": "Đặt giữa dấu gạch ngang."
+   },
+   {
+    "text": "Cảm thán 'Ôi!' trong câu thuộc thành phần:",
+    "options": [
+     "cảm thán",
+     "gọi đáp",
+     "tình thái",
+     "phụ chú"
+    ],
+    "answer": 0,
+    "explain": "Bộc lộ cảm xúc."
+   },
+   {
+    "text": "Nhà văn viết nên tác phẩm dựa trên:",
+    "options": [
+     "trải nghiệm và tưởng tượng",
+     "số liệu",
+     "quảng cáo",
+     "sao chép"
+    ],
+    "answer": 0,
+    "explain": "Sáng tạo."
+   },
+   {
+    "text": "Câu 'Chao ôi, hôm nay đẹp trời!' có thành phần:",
+    "options": [
+     "cảm thán",
+     "tình thái",
+     "gọi đáp",
+     "phụ chú"
+    ],
+    "answer": 0,
+    "explain": "Chao ôi."
+   }
+  ]
+ },
+ {
+  "id": 2409,
+  "subject": "Ngữ văn",
+  "name": "Bài 9. Hôm nay và ngày mai",
+  "term": 2,
+  "desc": "Tập hai",
+  "questions": [
+   {
+    "text": "Diễn từ ứng khẩu của thủ lĩnh da đỏ Xi-át-tơn thuộc loại văn bản:",
+    "options": [
+     "thơ",
+     "nghị luận",
+     "truyện",
+     "kịch"
+    ],
+    "answer": 1,
+    "explain": "Kêu gọi bảo vệ đất."
+   },
+   {
+    "text": "Nội dung chính bức thư của thủ lĩnh Xi-át-tơn:",
+    "options": [
+     "kể chuyện",
+     "khoa học",
+     "tình yêu",
+     "bảo vệ đất đai, thiên nhiên"
+    ],
+    "answer": 3,
+    "explain": "Gửi tổng thống Mỹ."
+   },
+   {
+    "text": "Câu nghi vấn dùng để:",
+    "options": [
+     "hỏi",
+     "cầu khiến",
+     "trần thuật",
+     "cảm thán"
+    ],
+    "answer": 0,
+    "explain": "Thường có dấu ?."
+   },
+   {
+    "text": "Câu cầu khiến dùng để:",
+    "options": [
+     "ra lệnh, yêu cầu",
+     "kể",
+     "hỏi",
+     "cảm thán"
+    ],
+    "answer": 0,
+    "explain": "Ví dụ: Hãy đi!"
+   },
+   {
+    "text": "Câu cảm thán dùng để:",
+    "options": [
+     "kể",
+     "ra lệnh",
+     "bộc lộ cảm xúc",
+     "hỏi"
+    ],
+    "answer": 2,
+    "explain": "Có từ: ôi, thay."
+   },
+   {
+    "text": "Câu phủ định là câu có:",
+    "options": [
+     "từ hỏi",
+     "từ cảm thán",
+     "từ ra lệnh",
+     "từ phủ định như không, chưa, chẳng"
+    ],
+    "answer": 3,
+    "explain": "Ví dụ: Tôi không đi."
+   },
+   {
+    "text": "Câu khẳng định:",
+    "options": [
+     "hỏi",
+     "cầu khiến",
+     "phủ định",
+     "xác nhận sự việc"
+    ],
+    "answer": 3,
+    "explain": "Đối lập với câu phủ định."
+   },
+   {
+    "text": "Chủ đề 'Hôm nay và ngày mai' hướng tới:",
+    "options": [
+     "trách nhiệm với tương lai",
+     "quá khứ",
+     "tình yêu",
+     "hài hước"
+    ],
+    "answer": 0,
+    "explain": "Bảo vệ môi trường."
+   }
+  ]
+ },
+ {
+  "id": 2410,
+  "subject": "Ngữ văn",
+  "name": "Bài 10. Sách, người bạn đồng hành",
+  "term": 2,
+  "desc": "Tập hai",
+  "questions": [
+   {
+    "text": "Đọc sách giúp ta:",
+    "options": [
+     "mệt mỏi",
+     "không có lợi",
+     "lười",
+     "mở mang tri thức, bồi dưỡng tâm hồn"
+    ],
+    "answer": 3,
+    "explain": "Giá trị của sách."
+   },
+   {
+    "text": "Văn bản về sách thường thuộc loại:",
+    "options": [
+     "kịch",
+     "truyện thần thoại",
+     "thơ",
+     "nghị luận"
+    ],
+    "answer": 3,
+    "explain": "Bàn về lợi ích."
+   },
+   {
+    "text": "Khi đọc sách nên:",
+    "options": [
+     "không ghi chép",
+     "đọc ngẫu nhiên",
+     "chọn sách phù hợp, đọc có suy nghĩ",
+     "đọc nhanh bỏ qua"
+    ],
+    "answer": 2,
+    "explain": "Đọc hiệu quả."
+   },
+   {
+    "text": "Một cách đọc hiệu quả là:",
+    "options": [
+     "đọc to mọi lúc",
+     "ghi chép và tóm tắt",
+     "đọc cho qua",
+     "chỉ xem ảnh"
+    ],
+    "answer": 1,
+    "explain": "Rèn kĩ năng."
+   },
+   {
+    "text": "Thư viện là nơi:",
+    "options": [
+     "ăn uống",
+     "chơi game",
+     "lưu giữ và cho mượn sách",
+     "bán hàng"
+    ],
+    "answer": 2,
+    "explain": "Nguồn tri thức."
+   },
+   {
+    "text": "Ngày Sách và Văn hóa đọc Việt Nam là:",
+    "options": [
+     "2/9",
+     "20/11",
+     "21/4",
+     "1/1"
+    ],
+    "answer": 2,
+    "explain": "Ngày 21 tháng 4."
+   },
+   {
+    "text": "Giữ gìn sách cần:",
+    "options": [
+     "để ướt",
+     "xé",
+     "bọc, không viết vẽ bậy",
+     "gấp góc"
+    ],
+    "answer": 2,
+    "explain": "Trân trọng sách."
+   },
+   {
+    "text": "Sách là 'người bạn đồng hành' vì:",
+    "options": [
+     "gây phiền",
+     "không có ích",
+     "luôn cung cấp tri thức, cảm xúc",
+     "không cần"
+    ],
+    "answer": 2,
+    "explain": "Ẩn dụ."
+   }
+  ]
+ }
+]

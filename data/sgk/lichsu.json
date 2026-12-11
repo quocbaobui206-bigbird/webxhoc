@@ -1,0 +1,1845 @@
+[
+ {
+  "id": 2201,
+  "subject": "Lịch sử",
+  "name": "Bài 1. Cách mạng tư sản Anh và chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ",
+  "term": 1,
+  "desc": "Phần 1. Thế giới từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Cách mạng tư sản Anh bùng nổ vào năm:",
+    "options": [
+     "1688",
+     "1776",
+     "1789",
+     "1640"
+    ],
+    "answer": 3,
+    "explain": "Nội chiến Anh bắt đầu năm 1640."
+   },
+   {
+    "text": "Vua Anh bị xử tử trong cách mạng là:",
+    "options": [
+     "Hen-ri VIII",
+     "Sác-lơ I",
+     "Gioóc-giơ III",
+     "Giêm I"
+    ],
+    "answer": 1,
+    "explain": "Sác-lơ I bị xử tử năm 1649."
+   },
+   {
+    "text": "Lãnh tụ quân đội của phe Nghị viện là:",
+    "options": [
+     "Oa-sinh-tơn",
+     "Ô-li-vơ Crôm-oen",
+     "Na-pô-lê-ông",
+     "Rô-bơ-xpie"
+    ],
+    "answer": 1,
+    "explain": "Crôm-oen."
+   },
+   {
+    "text": "Cách mạng Anh mở đầu cho thời kì:",
+    "options": [
+     "công xã nguyên thủy",
+     "thực dân cũ",
+     "phong kiến phân quyền",
+     "cách mạng tư sản thế giới"
+    ],
+    "answer": 3,
+    "explain": "Cuộc cách mạng tư sản đầu tiên."
+   },
+   {
+    "text": "Tuyên ngôn Độc lập của Hợp chúng quốc Hoa Kỳ ra đời năm:",
+    "options": [
+     "1789",
+     "1766",
+     "1783",
+     "1776"
+    ],
+    "answer": 3,
+    "explain": "Ngày 4/7/1776."
+   },
+   {
+    "text": "Người chỉ huy quân đội thuộc địa trong chiến tranh giành độc lập Bắc Mỹ là:",
+    "options": [
+     "Oa-sinh-tơn",
+     "Crôm-oen",
+     "Lin-côn",
+     "Giê-phơ-xơn"
+    ],
+    "answer": 0,
+    "explain": "Gioóc-giơ Oa-sinh-tơn."
+   },
+   {
+    "text": "Chiến tranh giành độc lập ở Bắc Mỹ kết thúc với:",
+    "options": [
+     "thắng lợi của 13 thuộc địa, Hoa Kỳ ra đời",
+     "thất bại của 13 thuộc địa",
+     "chia đôi lãnh thổ",
+     "Anh thắng hoàn toàn"
+    ],
+    "answer": 0,
+    "explain": "Hiệp ước Véc-xai 1783."
+   },
+   {
+    "text": "Nguyên nhân sâu xa dẫn đến chiến tranh ở Bắc Mỹ là mâu thuẫn giữa:",
+    "options": [
+     "các bang với nhau",
+     "thực dân Anh và nhân dân 13 thuộc địa",
+     "Anh và Pháp",
+     "nông dân và địa chủ"
+    ],
+    "answer": 1,
+    "explain": "Chính sách áp bức, thuế khóa của Anh."
+   }
+  ]
+ },
+ {
+  "id": 2202,
+  "subject": "Lịch sử",
+  "name": "Bài 2. Cách mạng tư sản Pháp cuối thế kỉ XVIII",
+  "term": 1,
+  "desc": "Phần 1. Thế giới từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Cách mạng tư sản Pháp bùng nổ năm:",
+    "options": [
+     "1640",
+     "1776",
+     "1815",
+     "1789"
+    ],
+    "answer": 3,
+    "explain": "Năm 1789."
+   },
+   {
+    "text": "Sự kiện mở đầu cách mạng Pháp là:",
+    "options": [
+     "xử tử vua",
+     "Tuyên ngôn nhân quyền",
+     "đánh chiếm ngục Ba-xti ngày 14/7/1789",
+     "lập nền cộng hòa"
+    ],
+    "answer": 2,
+    "explain": "Chiếm pháo đài Ba-xti."
+   },
+   {
+    "text": "Tuyên ngôn Nhân quyền và Dân quyền được thông qua năm:",
+    "options": [
+     "1789",
+     "1799",
+     "1793",
+     "1792"
+    ],
+    "answer": 0,
+    "explain": "Tháng 8/1789."
+   },
+   {
+    "text": "Vua Pháp bị xử tử năm 1793 là:",
+    "options": [
+     "Sác-lơ I",
+     "Lu-i XIV",
+     "Lu-i XVI",
+     "Na-pô-lê-ông"
+    ],
+    "answer": 2,
+    "explain": "Lu-i XVI."
+   },
+   {
+    "text": "Lãnh tụ phái Gia-cô-banh là:",
+    "options": [
+     "La Pha-giết",
+     "Mi-ra-bô",
+     "Na-pô-lê-ông",
+     "Rô-bơ-xpie"
+    ],
+    "answer": 3,
+    "explain": "Rô-bơ-xpie."
+   },
+   {
+    "text": "Khẩu hiệu của cách mạng Pháp là:",
+    "options": [
+     "Hòa bình – Độc lập",
+     "Tự do – Bình đẳng – Bác ái",
+     "Đoàn kết – Sáng tạo",
+     "Ruộng đất cho dân cày"
+    ],
+    "answer": 1,
+    "explain": "Liberté, Égalité, Fraternité."
+   },
+   {
+    "text": "Cách mạng Pháp kết thúc với sự kiện:",
+    "options": [
+     "Na-pô-lê-ông lên nắm quyền (1799)",
+     "vua trốn thoát",
+     "lập nền cộng hòa",
+     "Ba-xti thất thủ"
+    ],
+    "answer": 0,
+    "explain": "Đảo chính 18 tháng Sương mù."
+   },
+   {
+    "text": "Ý nghĩa của cách mạng Pháp là:",
+    "options": [
+     "củng cố chế độ phong kiến",
+     "chấm dứt chiến tranh châu Âu",
+     "xóa bỏ giai cấp",
+     "lật đổ chế độ phong kiến, mở đường cho chủ nghĩa tư bản phát triển"
+    ],
+    "answer": 3,
+    "explain": "Ảnh hưởng lớn tới châu Âu."
+   }
+  ]
+ },
+ {
+  "id": 2203,
+  "subject": "Lịch sử",
+  "name": "Bài 3. Cách mạng công nghiệp",
+  "term": 1,
+  "desc": "Phần 1. Thế giới từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Cách mạng công nghiệp lần thứ nhất bắt đầu ở:",
+    "options": [
+     "Mỹ",
+     "Pháp",
+     "Anh",
+     "Đức"
+    ],
+    "answer": 2,
+    "explain": "Nước Anh, giữa thế kỉ XVIII."
+   },
+   {
+    "text": "Phát minh máy hơi nước hoàn thiện bởi:",
+    "options": [
+     "Giêm Oát",
+     "Xtêphenxơn",
+     "Ác-crai-tơ",
+     "Ni-cô-la Tesla"
+    ],
+    "answer": 0,
+    "explain": "Giêm Oát."
+   },
+   {
+    "text": "Đầu máy xe lửa đầu tiên do ai chế tạo?",
+    "options": [
+     "Ê-đi-xơn",
+     "Mô-xơ",
+     "Xtê-phen-xơn",
+     "Phơn-tơn"
+    ],
+    "answer": 2,
+    "explain": "Xtê-phen-xơn (1814)."
+   },
+   {
+    "text": "Ngành đầu tiên diễn ra cách mạng công nghiệp ở Anh là:",
+    "options": [
+     "khai mỏ",
+     "luyện kim",
+     "hóa chất",
+     "dệt"
+    ],
+    "answer": 3,
+    "explain": "Công nghiệp dệt."
+   },
+   {
+    "text": "Cách mạng công nghiệp lần thứ hai gắn với nguồn năng lượng:",
+    "options": [
+     "củi",
+     "điện và động cơ đốt trong",
+     "sức nước",
+     "sức gió"
+    ],
+    "answer": 1,
+    "explain": "Điện, dầu mỏ."
+   },
+   {
+    "text": "Hệ quả xã hội của cách mạng công nghiệp là:",
+    "options": [
+     "không có thay đổi",
+     "hình thành giai cấp tư sản và giai cấp vô sản công nghiệp",
+     "xóa bỏ giai cấp",
+     "chỉ có nông dân"
+    ],
+    "answer": 1,
+    "explain": "Phân hóa xã hội."
+   },
+   {
+    "text": "Cách mạng công nghiệp làm cho:",
+    "options": [
+     "sản xuất đình trệ",
+     "thành thị thu hẹp",
+     "dân số giảm",
+     "năng suất lao động tăng mạnh"
+    ],
+    "answer": 3,
+    "explain": "Chuyển từ thủ công sang máy móc."
+   },
+   {
+    "text": "Người phát minh bóng đèn điện sợi đốt là:",
+    "options": [
+     "Ma-rô-ni",
+     "Oát",
+     "Ê-đi-xơn",
+     "Nobel"
+    ],
+    "answer": 2,
+    "explain": "Thô-mát Ê-đi-xơn."
+   }
+  ]
+ },
+ {
+  "id": 2204,
+  "subject": "Lịch sử",
+  "name": "Bài 4. Đông Nam Á từ nửa sau thế kỉ XVI đến giữa thế kỉ XIX",
+  "term": 1,
+  "desc": "Phần 1. Thế giới từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Quốc gia Đông Nam Á không bị thực dân phương Tây xâm chiếm thành thuộc địa là:",
+    "options": [
+     "Việt Nam",
+     "Cam-pu-chia",
+     "Xiêm (Thái Lan)",
+     "Miến Điện"
+    ],
+    "answer": 2,
+    "explain": "Xiêm giữ được độc lập tương đối."
+   },
+   {
+    "text": "Vương quốc Lào thời kì này nổi tiếng với:",
+    "options": [
+     "Ăng-co",
+     "Pa-gan",
+     "Mô-giô-pa-hít",
+     "Lan Xang"
+    ],
+    "answer": 3,
+    "explain": "Vương quốc Lạn Xạng."
+   },
+   {
+    "text": "Thực dân Tây Ban Nha xâm chiếm:",
+    "options": [
+     "Phi-líp-pin",
+     "Miến Điện",
+     "In-đô-nê-xi-a",
+     "Ma-lai-xi-a"
+    ],
+    "answer": 0,
+    "explain": "Từ thế kỉ XVI."
+   },
+   {
+    "text": "Thực dân Hà Lan chiếm:",
+    "options": [
+     "Việt Nam",
+     "Phi-líp-pin",
+     "Thái Lan",
+     "In-đô-nê-xi-a"
+    ],
+    "answer": 3,
+    "explain": "Đông Ấn Hà Lan."
+   },
+   {
+    "text": "Thực dân Anh xâm chiếm:",
+    "options": [
+     "Phi-líp-pin",
+     "Lào",
+     "Miến Điện và Ma-lai-xi-a",
+     "Việt Nam"
+    ],
+    "answer": 2,
+    "explain": "Anh mở rộng ở Đông Nam Á lục địa."
+   },
+   {
+    "text": "Công trình Ăng-co Vát là của:",
+    "options": [
+     "Cam-pu-chia",
+     "Việt Nam",
+     "Lào",
+     "Thái Lan"
+    ],
+    "answer": 0,
+    "explain": "Quần thể đền Khơ-me."
+   },
+   {
+    "text": "Nguyên nhân chủ yếu khiến phương Tây xâm chiếm Đông Nam Á là:",
+    "options": [
+     "truyền bá khoa học",
+     "tìm thị trường, nguyên liệu, thuộc địa",
+     "cứu trợ",
+     "du lịch"
+    ],
+    "answer": 1,
+    "explain": "Nhu cầu của chủ nghĩa tư bản."
+   },
+   {
+    "text": "Đông Nam Á có vị trí:",
+    "options": [
+     "giữa Đại Tây Dương",
+     "trong đất liền",
+     "ở Bắc Cực",
+     "ở giữa Ấn Độ Dương và Thái Bình Dương, nằm trên đường hàng hải quan trọng"
+    ],
+    "answer": 3,
+    "explain": "Nơi giao thương quan trọng."
+   }
+  ]
+ },
+ {
+  "id": 2205,
+  "subject": "Lịch sử",
+  "name": "Bài 5. Cuộc xung đột Nam – Bắc triều và Trịnh – Nguyễn",
+  "term": 1,
+  "desc": "Phần 2. Việt Nam từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Nhà Mạc lập ra năm:",
+    "options": [
+     "1527",
+     "1802",
+     "1428",
+     "1592"
+    ],
+    "answer": 0,
+    "explain": "Mạc Đăng Dung."
+   },
+   {
+    "text": "Nam triều do ai lập nên và lấy danh nghĩa vua Lê?",
+    "options": [
+     "Nguyễn Hoàng",
+     "Nguyễn Kim",
+     "Mạc Đăng Dung",
+     "Trịnh Kiểm"
+    ],
+    "answer": 1,
+    "explain": "Nguyễn Kim ở Thanh Hóa."
+   },
+   {
+    "text": "Nội chiến Nam – Bắc triều kết thúc năm:",
+    "options": [
+     "1592",
+     "1672",
+     "1527",
+     "1600"
+    ],
+    "answer": 0,
+    "explain": "Trịnh Tùng chiếm Thăng Long."
+   },
+   {
+    "text": "Người đứng đầu họ Nguyễn lập căn cứ ở Thuận Hóa là:",
+    "options": [
+     "Nguyễn Hoàng",
+     "Nguyễn Huệ",
+     "Nguyễn Phúc Ánh",
+     "Nguyễn Kim"
+    ],
+    "answer": 0,
+    "explain": "Năm 1558."
+   },
+   {
+    "text": "Sông Gianh là ranh giới giữa:",
+    "options": [
+     "Bắc và Nam Trung Quốc",
+     "Nam – Bắc triều",
+     "Việt Nam và Lào",
+     "Đàng Trong và Đàng Ngoài"
+    ],
+    "answer": 3,
+    "explain": "Chia cắt Đàng Ngoài và Đàng Trong."
+   },
+   {
+    "text": "Chiến tranh Trịnh – Nguyễn diễn ra khoảng:",
+    "options": [
+     "10 năm",
+     "45 năm",
+     "5 năm",
+     "100 năm"
+    ],
+    "answer": 1,
+    "explain": "1627–1672, khoảng 45 năm."
+   },
+   {
+    "text": "Kết quả chiến tranh Trịnh – Nguyễn:",
+    "options": [
+     "lấy sông Gianh làm giới tuyến chia cắt",
+     "nhà Mạc phục hồi",
+     "thống nhất đất nước",
+     "Trịnh thắng hẳn"
+    ],
+    "answer": 0,
+    "explain": "Hai bên đình chiến."
+   },
+   {
+    "text": "Hậu quả của các cuộc xung đột là:",
+    "options": [
+     "đất nước bị chia cắt, nhân dân khổ cực",
+     "kinh tế thịnh vượng",
+     "đất nước phát triển nhanh",
+     "thống nhất lãnh thổ"
+    ],
+    "answer": 0,
+    "explain": "Chiến tranh kéo dài."
+   }
+  ]
+ },
+ {
+  "id": 2206,
+  "subject": "Lịch sử",
+  "name": "Bài 6. Công cuộc khai phá vùng đất phía Nam từ thế kỉ XVI đến thế kỉ XVIII",
+  "term": 1,
+  "desc": "Phần 2. Việt Nam từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Chúa Nguyễn đẩy mạnh khai phá vùng đất:",
+    "options": [
+     "biển Đông",
+     "phía Bắc",
+     "Tây Nguyên chỉ",
+     "phía Nam"
+    ],
+    "answer": 3,
+    "explain": "Mở rộng lãnh thổ về phương Nam."
+   },
+   {
+    "text": "Nguyễn Hữu Cảnh vào kinh lược vùng:",
+    "options": [
+     "Phú Yên",
+     "Thanh Hóa",
+     "Nam Bộ (Đồng Nai – Gia Định)",
+     "Quảng Nam"
+    ],
+    "answer": 2,
+    "explain": "Năm 1698."
+   },
+   {
+    "text": "Mạc Cửu dâng đất Hà Tiên cho:",
+    "options": [
+     "chúa Trịnh",
+     "vua Lê",
+     "chúa Nguyễn",
+     "triều Mạc"
+    ],
+    "answer": 2,
+    "explain": "Hà Tiên thuộc Đàng Trong."
+   },
+   {
+    "text": "Cư dân tham gia khai phá vùng đất phía Nam gồm:",
+    "options": [
+     "người phương Tây",
+     "người Việt, người Khơ-me, người Chăm, người Hoa",
+     "chỉ người Việt",
+     "chỉ người Hoa"
+    ],
+    "answer": 1,
+    "explain": "Nhiều dân tộc cùng khai phá."
+   },
+   {
+    "text": "Hải đội Hoàng Sa do chúa Nguyễn lập có nhiệm vụ:",
+    "options": [
+     "buôn bán",
+     "đánh cá chỉ",
+     "khai thác sản vật, thực thi chủ quyền",
+     "xâm lược"
+    ],
+    "answer": 2,
+    "explain": "Khai thác và bảo vệ chủ quyền biển đảo."
+   },
+   {
+    "text": "Vùng đất Nam Bộ hoàn chỉnh lãnh thổ Việt Nam vào khoảng:",
+    "options": [
+     "thế kỉ XIV",
+     "giữa thế kỉ XVIII",
+     "đầu thế kỉ XVI",
+     "đầu thế kỉ XX"
+    ],
+    "answer": 1,
+    "explain": "Hoàn thành khoảng giữa thế kỉ XVIII."
+   },
+   {
+    "text": "Chúa Nguyễn thành lập phủ Gia Định năm:",
+    "options": [
+     "1858",
+     "1802",
+     "1620",
+     "1698"
+    ],
+    "answer": 3,
+    "explain": "Do Nguyễn Hữu Cảnh."
+   },
+   {
+    "text": "Kết quả công cuộc khai phá là:",
+    "options": [
+     "chia cắt đất nước",
+     "thu hẹp lãnh thổ",
+     "mất đất",
+     "mở rộng diện tích, phát triển kinh tế vùng Nam Bộ"
+    ],
+    "answer": 3,
+    "explain": "Đất mới trù phú."
+   }
+  ]
+ },
+ {
+  "id": 2207,
+  "subject": "Lịch sử",
+  "name": "Bài 7. Khởi nghĩa nông dân ở Đàng Ngoài thế kỉ XVIII",
+  "term": 1,
+  "desc": "Phần 2. Việt Nam từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Nguyên nhân bùng nổ khởi nghĩa nông dân thế kỉ XVIII:",
+    "options": [
+     "đời sống nhân dân cực khổ, chính quyền thối nát",
+     "mùa màng bội thu",
+     "thiên tai ít",
+     "vua anh minh"
+    ],
+    "answer": 0,
+    "explain": "Bóc lột, thiên tai."
+   },
+   {
+    "text": "Khởi nghĩa Nguyễn Danh Phương nổ ra ở:",
+    "options": [
+     "Thanh Hóa",
+     "Sơn Tây, Tuyên Quang, Vĩnh Phúc",
+     "Hải Dương",
+     "Nghệ An"
+    ],
+    "answer": 1,
+    "explain": "Vùng trung du miền núi."
+   },
+   {
+    "text": "Nguyễn Hữu Cầu còn có tên là:",
+    "options": [
+     "Hầu Phú",
+     "Quận He",
+     "Bố Chính",
+     "Quận Công"
+    ],
+    "answer": 1,
+    "explain": "Quận He."
+   },
+   {
+    "text": "Khởi nghĩa Hoàng Công Chất hoạt động ở:",
+    "options": [
+     "Gia Định",
+     "Sơn Nam, Thanh Hóa, Tây Bắc",
+     "Phú Yên",
+     "Quảng Ngãi"
+    ],
+    "answer": 1,
+    "explain": "Có căn cứ ở Tây Bắc."
+   },
+   {
+    "text": "Khởi nghĩa Lê Duy Mật ở:",
+    "options": [
+     "Sài Gòn",
+     "Hà Nội",
+     "Thanh Hóa – Nghệ An",
+     "Quảng Nam"
+    ],
+    "answer": 2,
+    "explain": "Vùng núi Thanh – Nghệ."
+   },
+   {
+    "text": "Phong trào nông dân thế kỉ XVIII có ý nghĩa:",
+    "options": [
+     "thống nhất",
+     "củng cố chính quyền",
+     "chấm dứt chiến tranh",
+     "làm lung lay chính quyền phong kiến Lê – Trịnh"
+    ],
+    "answer": 3,
+    "explain": "Giáng đòn vào chế độ."
+   },
+   {
+    "text": "Kết quả chung của các khởi nghĩa:",
+    "options": [
+     "chia đất cho dân",
+     "lật đổ nhà Lê",
+     "đều thất bại nhưng làm suy yếu chính quyền",
+     "thành công hoàn toàn"
+    ],
+    "answer": 2,
+    "explain": "Bị đàn áp."
+   },
+   {
+    "text": "Giai cấp lãnh đạo/lực lượng chính của khởi nghĩa là:",
+    "options": [
+     "nông dân",
+     "công nhân",
+     "quý tộc",
+     "tư sản"
+    ],
+    "answer": 0,
+    "explain": "Khởi nghĩa nông dân."
+   }
+  ]
+ },
+ {
+  "id": 2208,
+  "subject": "Lịch sử",
+  "name": "Bài 8. Phong trào Tây Sơn",
+  "term": 1,
+  "desc": "Phần 2. Việt Nam từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Khởi nghĩa Tây Sơn bùng nổ năm:",
+    "options": [
+     "1858",
+     "1802",
+     "1789",
+     "1771"
+    ],
+    "answer": 3,
+    "explain": "Ở Tây Sơn (Bình Định)."
+   },
+   {
+    "text": "Ba anh em lãnh đạo là:",
+    "options": [
+     "Nguyễn Kim, Hoàng, Lữ",
+     "Nguyễn Nhạc, Nguyễn Huệ, Nguyễn Lữ",
+     "Trịnh Tùng",
+     "Lê Lợi, Lê Lai, Lê Sát"
+    ],
+    "answer": 1,
+    "explain": "Anh em Tây Sơn."
+   },
+   {
+    "text": "Chiến thắng Rạch Gầm – Xoài Mút (1785) đánh bại quân:",
+    "options": [
+     "Xiêm",
+     "Pháp",
+     "Thanh",
+     "Nguyên"
+    ],
+    "answer": 0,
+    "explain": "Nguyễn Huệ đánh quân Xiêm."
+   },
+   {
+    "text": "Nguyễn Huệ lên ngôi hoàng đế, lấy niên hiệu:",
+    "options": [
+     "Quang Trung",
+     "Gia Long",
+     "Thái Tổ",
+     "Minh Mạng"
+    ],
+    "answer": 0,
+    "explain": "Năm 1788."
+   },
+   {
+    "text": "Chiến thắng Ngọc Hồi – Đống Đa (1789) đánh bại quân:",
+    "options": [
+     "Minh",
+     "Thanh",
+     "Xiêm",
+     "Nguyên – Mông"
+    ],
+    "answer": 1,
+    "explain": "Đại phá quân Thanh."
+   },
+   {
+    "text": "Chiến thắng quân Thanh diễn ra vào dịp:",
+    "options": [
+     "Tết Kỉ Dậu 1789",
+     "mùa thu",
+     "mùa hè",
+     "mùa đông 1788"
+    ],
+    "answer": 0,
+    "explain": "Tiến quân thần tốc."
+   },
+   {
+    "text": "Tây Sơn đã:",
+    "options": [
+     "chia đất nước",
+     "lật đổ chính quyền Trịnh, Nguyễn và bước đầu thống nhất đất nước",
+     "thua quân Thanh",
+     "đầu hàng"
+    ],
+    "answer": 1,
+    "explain": "Công lao lớn."
+   },
+   {
+    "text": "Một chính sách của vua Quang Trung là:",
+    "options": [
+     "bỏ ruộng đất",
+     "đóng cửa",
+     "chiếu Khuyến nông, dùng chữ Nôm",
+     "cấm buôn bán"
+    ],
+    "answer": 2,
+    "explain": "Phục hồi kinh tế, văn hóa."
+   }
+  ]
+ },
+ {
+  "id": 2209,
+  "subject": "Lịch sử",
+  "name": "Bài 9. Tình hình kinh tế, văn hóa, tôn giáo ở Đại Việt từ thế kỉ XVI đến thế kỉ XVIII",
+  "term": 1,
+  "desc": "Phần 2. Việt Nam từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Thương cảng nổi tiếng ở Đàng Trong là:",
+    "options": [
+     "Hội An",
+     "Phố Hiến",
+     "Thăng Long",
+     "Vân Đồn"
+    ],
+    "answer": 0,
+    "explain": "Hội An."
+   },
+   {
+    "text": "Thương cảng nổi tiếng ở Đàng Ngoài là:",
+    "options": [
+     "Cần Thơ",
+     "Phố Hiến",
+     "Hội An",
+     "Gia Định"
+    ],
+    "answer": 1,
+    "explain": "Phố Hiến (Hưng Yên)."
+   },
+   {
+    "text": "Chữ Quốc ngữ dùng chữ cái:",
+    "options": [
+     "Nôm",
+     "Chăm",
+     "Hán",
+     "Latinh"
+    ],
+    "answer": 3,
+    "explain": "Do giáo sĩ phương Tây sáng tạo."
+   },
+   {
+    "text": "Người có công lớn hoàn thiện chữ Quốc ngữ là:",
+    "options": [
+     "Ngô Thì Nhậm",
+     "Lê Quý Đôn",
+     "Nguyễn Du",
+     "Đắc Lộ (A-lếch-xan-đơ Đơ Rốt)"
+    ],
+    "answer": 3,
+    "explain": "Từ điển Việt – Bồ – La."
+   },
+   {
+    "text": "Tôn giáo mới du nhập thời kì này là:",
+    "options": [
+     "Nho giáo",
+     "Phật giáo",
+     "Đạo giáo",
+     "Thiên Chúa giáo"
+    ],
+    "answer": 3,
+    "explain": "Du nhập qua giáo sĩ."
+   },
+   {
+    "text": "Ngành kinh tế thủ công phát triển với làng nghề như:",
+    "options": [
+     "Bát Tràng, Phù Lãng",
+     "chỉ ngư nghiệp",
+     "không có",
+     "chỉ nông nghiệp"
+    ],
+    "answer": 0,
+    "explain": "Gốm, dệt."
+   },
+   {
+    "text": "Nhà bác học nổi tiếng thế kỉ XVIII là:",
+    "options": [
+     "Lương Thế Vinh",
+     "Chu Văn An",
+     "Nguyễn Trãi",
+     "Lê Quý Đôn"
+    ],
+    "answer": 3,
+    "explain": "Tác phẩm Vân đài loại ngữ."
+   },
+   {
+    "text": "Chữ Nôm phát triển mạnh, ví dụ tác phẩm:",
+    "options": [
+     "Truyện Kiều",
+     "Bình Ngô đại cáo",
+     "Đại Việt sử kí",
+     "Hịch tướng sĩ"
+    ],
+    "answer": 0,
+    "explain": "Truyện Kiều của Nguyễn Du (thế kỉ XIX)."
+   }
+  ]
+ },
+ {
+  "id": 2210,
+  "subject": "Lịch sử",
+  "name": "Bài 10. Sự hình thành chủ nghĩa đế quốc",
+  "term": 2,
+  "desc": "Phần 1. Thế giới từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Chủ nghĩa đế quốc hình thành vào:",
+    "options": [
+     "thế kỉ XXI",
+     "giữa thế kỉ XVIII",
+     "cuối thế kỉ XIX – đầu thế kỉ XX",
+     "thế kỉ XVI"
+    ],
+    "answer": 2,
+    "explain": "Giai đoạn độc quyền."
+   },
+   {
+    "text": "Đặc trưng của chủ nghĩa đế quốc là:",
+    "options": [
+     "phong kiến",
+     "cạnh tranh tự do tuyệt đối",
+     "các tổ chức độc quyền chi phối",
+     "công xã"
+    ],
+    "answer": 2,
+    "explain": "Tư bản độc quyền."
+   },
+   {
+    "text": "Nước nào được gọi là 'đế quốc thực dân' với nhiều thuộc địa nhất?",
+    "options": [
+     "Anh",
+     "Mỹ",
+     "Đức",
+     "Nhật"
+    ],
+    "answer": 0,
+    "explain": "Đế quốc Anh."
+   },
+   {
+    "text": "Đế quốc Mỹ nổi bật với:",
+    "options": [
+     "các tơ-rớt",
+     "đế quốc phong kiến quân phiệt",
+     "đế quốc cho vay lãi",
+     "thuộc địa lớn nhất"
+    ],
+    "answer": 0,
+    "explain": "Các tơ-rớt khổng lồ."
+   },
+   {
+    "text": "Đế quốc Pháp được gọi là:",
+    "options": [
+     "đế quốc quân phiệt",
+     "đế quốc thực dân",
+     "đế quốc cho vay lãi",
+     "đế quốc phong kiến"
+    ],
+    "answer": 2,
+    "explain": "Xuất khẩu tư bản cho vay."
+   },
+   {
+    "text": "Nguyên nhân dẫn đến sự hình thành chủ nghĩa đế quốc là:",
+    "options": [
+     "sự phát triển của sản xuất và tập trung tư bản",
+     "thiên tai",
+     "chiến tranh tôn giáo",
+     "phát hiện châu Mỹ"
+    ],
+    "answer": 0,
+    "explain": "Tích tụ và tập trung."
+   },
+   {
+    "text": "Hệ quả là các nước đế quốc:",
+    "options": [
+     "hợp tác hoàn toàn",
+     "từ bỏ thuộc địa",
+     "chia nhau thế giới, tranh giành thuộc địa",
+     "không mở rộng"
+    ],
+    "answer": 2,
+    "explain": "Mâu thuẫn dẫn đến chiến tranh."
+   },
+   {
+    "text": "Chủ nghĩa đế quốc dẫn đến cuộc chiến tranh thế giới nào?",
+    "options": [
+     "Chiến tranh Triều Tiên",
+     "Chiến tranh Lạnh",
+     "Chiến tranh Pháp – Phổ",
+     "Chiến tranh thế giới thứ nhất"
+    ],
+    "answer": 3,
+    "explain": "Năm 1914."
+   }
+  ]
+ },
+ {
+  "id": 2211,
+  "subject": "Lịch sử",
+  "name": "Bài 11. Phong trào công nhân và sự ra đời của chủ nghĩa xã hội khoa học",
+  "term": 2,
+  "desc": "Phần 1. Thế giới từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Tác giả của chủ nghĩa xã hội khoa học là:",
+    "options": [
+     "Mác và Ăng-ghen",
+     "Lê-nin",
+     "Xanh Xi-mông",
+     "Phu-ri-ê"
+    ],
+    "answer": 0,
+    "explain": "Karl Marx và Friedrich Engels."
+   },
+   {
+    "text": "Tuyên ngôn của Đảng Cộng sản công bố năm:",
+    "options": [
+     "1789",
+     "1917",
+     "1871",
+     "1848"
+    ],
+    "answer": 3,
+    "explain": "Tháng 2/1848."
+   },
+   {
+    "text": "Công xã Pa-ri là chính quyền vô sản đầu tiên, ra đời năm:",
+    "options": [
+     "1871",
+     "1789",
+     "1917",
+     "1848"
+    ],
+    "answer": 0,
+    "explain": "Tồn tại 72 ngày."
+   },
+   {
+    "text": "Khẩu hiệu cuối Tuyên ngôn: 'Vô sản tất cả các nước,':",
+    "options": [
+     "đoàn kết lại!",
+     "hãy nghỉ ngơi",
+     "hãy tiến lên",
+     "hãy đứng dậy"
+    ],
+    "answer": 0,
+    "explain": "Đoàn kết lại."
+   },
+   {
+    "text": "Phong trào Hiến chương ở Anh là phong trào của:",
+    "options": [
+     "tư sản",
+     "quý tộc",
+     "công nhân",
+     "nông dân"
+    ],
+    "answer": 2,
+    "explain": "Đòi quyền bầu cử."
+   },
+   {
+    "text": "Quốc tế thứ nhất thành lập năm:",
+    "options": [
+     "1864",
+     "1919",
+     "1889",
+     "1848"
+    ],
+    "answer": 0,
+    "explain": "Do Mác sáng lập."
+   },
+   {
+    "text": "Giai cấp lãnh đạo cách mạng xã hội chủ nghĩa là:",
+    "options": [
+     "địa chủ",
+     "nông dân",
+     "tư sản",
+     "công nhân"
+    ],
+    "answer": 3,
+    "explain": "Giai cấp vô sản."
+   },
+   {
+    "text": "Nguyên nhân phong trào công nhân bùng nổ:",
+    "options": [
+     "bị bóc lột nặng nề",
+     "được chia đất",
+     "lương cao",
+     "giờ làm ít"
+    ],
+    "answer": 0,
+    "explain": "Điều kiện sống cực khổ."
+   }
+  ]
+ },
+ {
+  "id": 2212,
+  "subject": "Lịch sử",
+  "name": "Bài 12. Chiến tranh thế giới thứ nhất (1914–1918) và Cách mạng tháng Mười Nga (1917)",
+  "term": 2,
+  "desc": "Phần 1. Thế giới từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Chiến tranh thế giới thứ nhất bùng nổ năm:",
+    "options": [
+     "1914",
+     "1945",
+     "1917",
+     "1939"
+    ],
+    "answer": 0,
+    "explain": "Tháng 7/1914."
+   },
+   {
+    "text": "Sự kiện trực tiếp châm ngòi chiến tranh là:",
+    "options": [
+     "vụ ám sát Thái tử Áo – Hung ở Xa-ra-gie-vô",
+     "Cách mạng Nga",
+     "hiệp ước Véc-xai",
+     "Tuyên ngôn Độc lập"
+    ],
+    "answer": 0,
+    "explain": "Ngày 28/6/1914."
+   },
+   {
+    "text": "Hai khối quân sự đối đầu là:",
+    "options": [
+     "Đồng minh và Hiệp ước (Liên minh)",
+     "Phát xít",
+     "NATO và Vác-sa-va",
+     "Chỉ Mỹ và Nga"
+    ],
+    "answer": 0,
+    "explain": "Phe Hiệp ước và phe Liên minh."
+   },
+   {
+    "text": "Cách mạng tháng Mười Nga thắng lợi năm:",
+    "options": [
+     "1917",
+     "1945",
+     "1905",
+     "1914"
+    ],
+    "answer": 0,
+    "explain": "Ngày 7/11/1917."
+   },
+   {
+    "text": "Lãnh tụ Cách mạng tháng Mười Nga là:",
+    "options": [
+     "Ăng-ghen",
+     "Lê-nin",
+     "Mác",
+     "Xta-lin"
+    ],
+    "answer": 1,
+    "explain": "V. I. Lê-nin."
+   },
+   {
+    "text": "Nhà nước đầu tiên của công nhân và nông dân là:",
+    "options": [
+     "Mỹ",
+     "Nước Nga Xô viết",
+     "Pháp",
+     "Anh"
+    ],
+    "answer": 1,
+    "explain": "Nhà nước xã hội chủ nghĩa đầu tiên."
+   },
+   {
+    "text": "Chiến tranh thế giới thứ nhất kết thúc năm:",
+    "options": [
+     "1914",
+     "1939",
+     "1918",
+     "1920"
+    ],
+    "answer": 2,
+    "explain": "Ngày 11/11/1918."
+   },
+   {
+    "text": "Hệ quả của chiến tranh thế giới thứ nhất là:",
+    "options": [
+     "không có hệ quả",
+     "hòa bình vĩnh viễn",
+     "không thiệt hại",
+     "hàng chục triệu người chết và bị thương, thế giới thay đổi"
+    ],
+    "answer": 3,
+    "explain": "Thiệt hại nặng nề."
+   }
+  ]
+ },
+ {
+  "id": 2213,
+  "subject": "Lịch sử",
+  "name": "Bài 13. Sự phát triển của khoa học, kĩ thuật, văn học, nghệ thuật trong các thế kỉ XVIII – XIX",
+  "term": 2,
+  "desc": "Phần 1. Thế giới từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Nhà bác học phát minh ra định luật vạn vật hấp dẫn là:",
+    "options": [
+     "Đác-uyn",
+     "Niu-tơn",
+     "Ê-đi-xơn",
+     "Pa-xtơ"
+    ],
+    "answer": 1,
+    "explain": "Isaac Newton."
+   },
+   {
+    "text": "Thuyết tiến hóa do ai đề xuất?",
+    "options": [
+     "Pa-xtơ",
+     "Mác",
+     "Niu-tơn",
+     "Đác-uyn"
+    ],
+    "answer": 3,
+    "explain": "Charles Darwin."
+   },
+   {
+    "text": "Người phát minh ra phương pháp tiêm vắc-xin phòng bệnh dại là:",
+    "options": [
+     "Anh-xtanh",
+     "Đác-uyn",
+     "Pa-xtơ",
+     "Ê-đi-xơn"
+    ],
+    "answer": 2,
+    "explain": "Louis Pasteur."
+   },
+   {
+    "text": "Tác giả 'Những người khốn khổ' là:",
+    "options": [
+     "Sếch-xpia",
+     "Vích-to Huy-gô",
+     "Lép Tôn-xtôi",
+     "Đích-ken"
+    ],
+    "answer": 1,
+    "explain": "Victor Hugo."
+   },
+   {
+    "text": "Nhà soạn nhạc Bét-tô-ven là người nước:",
+    "options": [
+     "Mỹ",
+     "Đức",
+     "Pháp",
+     "Anh"
+    ],
+    "answer": 1,
+    "explain": "Ludwig van Beethoven."
+   },
+   {
+    "text": "Ê-đi-xơn nổi tiếng với phát minh:",
+    "options": [
+     "kính viễn vọng",
+     "máy hơi nước",
+     "bóng đèn điện",
+     "điện thoại"
+    ],
+    "answer": 2,
+    "explain": "Đèn sợi đốt."
+   },
+   {
+    "text": "Ai phát minh ra điện thoại?",
+    "options": [
+     "Bell",
+     "Edison",
+     "Nobel",
+     "Marconi"
+    ],
+    "answer": 0,
+    "explain": "Graham Bell."
+   },
+   {
+    "text": "Danh họa Van Gốc là người nước:",
+    "options": [
+     "Pháp",
+     "Hà Lan",
+     "Tây Ban Nha",
+     "Ý"
+    ],
+    "answer": 1,
+    "explain": "Vincent van Gogh."
+   }
+  ]
+ },
+ {
+  "id": 2214,
+  "subject": "Lịch sử",
+  "name": "Bài 14. Trung Quốc và Nhật Bản từ nửa sau thế kỉ XIX đến đầu thế kỉ XX",
+  "term": 2,
+  "desc": "Phần 1. Thế giới từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Chiến tranh Nha phiến (1840–1842) khiến Trung Quốc:",
+    "options": [
+     "thống nhất",
+     "trở thành đế quốc",
+     "độc lập",
+     "thành nước nửa thuộc địa nửa phong kiến"
+    ],
+    "answer": 3,
+    "explain": "Kí hiệp ước Nam Kinh."
+   },
+   {
+    "text": "Cách mạng Tân Hợi (1911) lật đổ:",
+    "options": [
+     "triều Thanh",
+     "triều Minh",
+     "triều Hán",
+     "triều Nguyên"
+    ],
+    "answer": 0,
+    "explain": "Chấm dứt chế độ quân chủ."
+   },
+   {
+    "text": "Lãnh tụ Cách mạng Tân Hợi là:",
+    "options": [
+     "Tôn Trung Sơn",
+     "Mao Trạch Đông",
+     "Lương Khải Siêu",
+     "Tưởng Giới Thạch"
+    ],
+    "answer": 0,
+    "explain": "Tôn Văn."
+   },
+   {
+    "text": "Cải cách Minh Trị ở Nhật Bản diễn ra năm:",
+    "options": [
+     "1911",
+     "1868",
+     "1917",
+     "1945"
+    ],
+    "answer": 1,
+    "explain": "Thiên hoàng Minh Trị."
+   },
+   {
+    "text": "Kết quả cải cách Minh Trị:",
+    "options": [
+     "chia cắt",
+     "Nhật mất độc lập",
+     "Nhật trở thành nước tư bản phát triển, thoát khỏi phụ thuộc",
+     "Nhật thua"
+    ],
+    "answer": 2,
+    "explain": "Hiện đại hóa."
+   },
+   {
+    "text": "Cuối thế kỉ XIX, Nhật Bản chuyển sang:",
+    "options": [
+     "công xã",
+     "chủ nghĩa đế quốc",
+     "phong kiến",
+     "chủ nghĩa xã hội"
+    ],
+    "answer": 1,
+    "explain": "Đế quốc phong kiến quân phiệt."
+   },
+   {
+    "text": "Chiến tranh Nga – Nhật (1904–1905) kết thúc với thắng lợi của:",
+    "options": [
+     "Trung Quốc",
+     "Nga",
+     "Nhật Bản",
+     "Pháp"
+    ],
+    "answer": 2,
+    "explain": "Nhật thắng Nga."
+   },
+   {
+    "text": "Phong trào Nghĩa Hòa đoàn chống:",
+    "options": [
+     "Nhật",
+     "đế quốc xâm lược",
+     "Hoa kiều",
+     "nhà Thanh phong kiến duy nhất"
+    ],
+    "answer": 1,
+    "explain": "Cuối thế kỉ XIX."
+   }
+  ]
+ },
+ {
+  "id": 2215,
+  "subject": "Lịch sử",
+  "name": "Bài 15. Ấn Độ và Đông Nam Á từ nửa sau thế kỉ XIX đến đầu thế kỉ XX",
+  "term": 2,
+  "desc": "Phần 1. Thế giới từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Thực dân nào thống trị Ấn Độ?",
+    "options": [
+     "Hà Lan",
+     "Anh",
+     "Bồ Đào Nha",
+     "Pháp"
+    ],
+    "answer": 1,
+    "explain": "Anh."
+   },
+   {
+    "text": "Khởi nghĩa Xi-pay (1857–1859) nổ ra ở:",
+    "options": [
+     "Nhật",
+     "In-đô-nê-xi-a",
+     "Ấn Độ",
+     "Trung Quốc"
+    ],
+    "answer": 2,
+    "explain": "Lính Ấn trong quân đội Anh."
+   },
+   {
+    "text": "Đảng Quốc đại thành lập năm:",
+    "options": [
+     "1917",
+     "1857",
+     "1885",
+     "1905"
+    ],
+    "answer": 2,
+    "explain": "Đại diện giai cấp tư sản Ấn Độ."
+   },
+   {
+    "text": "Lãnh tụ phong trào đấu tranh bất bạo động của Ấn Độ sau này là:",
+    "options": [
+     "Gan-đi",
+     "Nê-ru",
+     "Rô-bơ-xpie",
+     "Ti-lắc"
+    ],
+    "answer": 0,
+    "explain": "Mahatma Gandhi."
+   },
+   {
+    "text": "Cuộc cách mạng Philippines (1896) chống:",
+    "options": [
+     "Pháp",
+     "Tây Ban Nha",
+     "Anh",
+     "Mỹ"
+    ],
+    "answer": 1,
+    "explain": "Chống thực dân Tây Ban Nha."
+   },
+   {
+    "text": "Anh hùng dân tộc Phi-líp-pin là:",
+    "options": [
+     "Bô-ni-pha-xi-ô",
+     "Hô-xê Ri-dan",
+     "Ma-gien-lăng",
+     "Xu-các-nô"
+    ],
+    "answer": 1,
+    "explain": "José Rizal."
+   },
+   {
+    "text": "Thực dân Pháp xâm chiếm:",
+    "options": [
+     "Phi-líp-pin",
+     "Miến Điện",
+     "In-đô-nê-xi-a",
+     "Việt Nam, Lào, Cam-pu-chia"
+    ],
+    "answer": 3,
+    "explain": "Đông Dương."
+   },
+   {
+    "text": "Xiêm trong thời kì này:",
+    "options": [
+     "bị Anh đô hộ",
+     "bị Pháp đô hộ",
+     "giữ được độc lập tương đối nhờ cải cách và ngoại giao",
+     "bị Nhật đô hộ"
+    ],
+    "answer": 2,
+    "explain": "Vua Ra-ma V cải cách."
+   }
+  ]
+ },
+ {
+  "id": 2216,
+  "subject": "Lịch sử",
+  "name": "Bài 16. Việt Nam dưới thời Nguyễn (nửa đầu thế kỉ XIX)",
+  "term": 2,
+  "desc": "Phần 2. Việt Nam từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Nhà Nguyễn thành lập năm:",
+    "options": [
+     "1884",
+     "1858",
+     "1789",
+     "1802"
+    ],
+    "answer": 3,
+    "explain": "Nguyễn Ánh lên ngôi."
+   },
+   {
+    "text": "Vị vua đầu tiên của nhà Nguyễn là:",
+    "options": [
+     "Thiệu Trị",
+     "Gia Long",
+     "Minh Mạng",
+     "Tự Đức"
+    ],
+    "answer": 1,
+    "explain": "Nguyễn Phúc Ánh."
+   },
+   {
+    "text": "Kinh đô nhà Nguyễn đặt ở:",
+    "options": [
+     "Hội An",
+     "Gia Định",
+     "Hà Nội",
+     "Huế"
+    ],
+    "answer": 3,
+    "explain": "Phú Xuân – Huế."
+   },
+   {
+    "text": "Vua Minh Mạng đổi tên nước là:",
+    "options": [
+     "Đại Ngu",
+     "Đại Nam",
+     "Việt Nam",
+     "Đại Việt"
+    ],
+    "answer": 1,
+    "explain": "Năm 1838."
+   },
+   {
+    "text": "Minh Mạng chia cả nước thành:",
+    "options": [
+     "các lộ",
+     "các tỉnh",
+     "các đạo",
+     "các trấn"
+    ],
+    "answer": 1,
+    "explain": "Cải cách hành chính 1831–1832."
+   },
+   {
+    "text": "Chính sách đối ngoại của nhà Nguyễn là:",
+    "options": [
+     "hợp tác Nhật",
+     "đóng cửa, hạn chế giao lưu",
+     "mở cửa hoàn toàn",
+     "liên minh phương Tây"
+    ],
+    "answer": 1,
+    "explain": "Cấm đạo, hạn chế ngoại thương."
+   },
+   {
+    "text": "Kinh tế nhà Nguyễn chủ yếu dựa vào:",
+    "options": [
+     "nông nghiệp",
+     "công nghiệp",
+     "thương mại biển",
+     "khai khoáng hiện đại"
+    ],
+    "answer": 0,
+    "explain": "Nông nghiệp tự cấp."
+   },
+   {
+    "text": "Tác phẩm tiêu biểu thời Nguyễn là:",
+    "options": [
+     "Hịch tướng sĩ",
+     "Truyện Kiều",
+     "Nam quốc sơn hà",
+     "Bình Ngô đại cáo"
+    ],
+    "answer": 1,
+    "explain": "Của Nguyễn Du."
+   }
+  ]
+ },
+ {
+  "id": 2217,
+  "subject": "Lịch sử",
+  "name": "Bài 17. Cuộc kháng chiến chống thực dân Pháp từ năm 1858 đến trước năm 1884",
+  "term": 2,
+  "desc": "Phần 2. Việt Nam từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Pháp nổ súng xâm lược Việt Nam năm:",
+    "options": [
+     "1802",
+     "1884",
+     "1858",
+     "1885"
+    ],
+    "answer": 2,
+    "explain": "Tấn công Đà Nẵng."
+   },
+   {
+    "text": "Pháp tấn công đầu tiên ở:",
+    "options": [
+     "Gia Định",
+     "Hà Nội",
+     "Đà Nẵng",
+     "Huế"
+    ],
+    "answer": 2,
+    "explain": "Ngày 1/9/1858."
+   },
+   {
+    "text": "Kế hoạch 'đánh nhanh thắng nhanh' của Pháp thất bại vì:",
+    "options": [
+     "thiên tai",
+     "nhà Nguyễn thắng",
+     "quân dân ta kháng chiến",
+     "Pháp rút lui"
+    ],
+    "answer": 2,
+    "explain": "Phải chuyển vào Gia Định."
+   },
+   {
+    "text": "Người lãnh đạo kháng chiến ở Nam Kì là:",
+    "options": [
+     "Hoàng Hoa Thám",
+     "Phan Bội Châu",
+     "Nguyễn Trung Trực, Trương Định",
+     "Phan Đình Phùng"
+    ],
+    "answer": 2,
+    "explain": "Hoả hồng Nhật Tảo."
+   },
+   {
+    "text": "Hiệp ước Nhâm Tuất (1862) cắt cho Pháp:",
+    "options": [
+     "Trung Kì",
+     "ba tỉnh miền Đông Nam Kì",
+     "Bắc Kì",
+     "cả Nam Kì"
+    ],
+    "answer": 1,
+    "explain": "Biên Hòa, Gia Định, Định Tường."
+   },
+   {
+    "text": "Pháp chiếm ba tỉnh miền Tây Nam Kì năm:",
+    "options": [
+     "1873",
+     "1862",
+     "1884",
+     "1867"
+    ],
+    "answer": 3,
+    "explain": "Vĩnh Long, An Giang, Hà Tiên."
+   },
+   {
+    "text": "Chiến thắng Cầu Giấy lần thứ nhất (1873) giết:",
+    "options": [
+     "Cuốc-bê",
+     "Đuy-puy",
+     "Gác-ni-ê",
+     "Ri-vi-e"
+    ],
+    "answer": 2,
+    "explain": "Francis Garnier."
+   },
+   {
+    "text": "Hiệp ước Hác-măng (1883) biến Việt Nam thành:",
+    "options": [
+     "thuộc Nhật",
+     "thuộc địa Anh",
+     "xứ bảo hộ của Pháp",
+     "nước độc lập"
+    ],
+    "answer": 2,
+    "explain": "Mất quyền độc lập."
+   }
+  ]
+ },
+ {
+  "id": 2218,
+  "subject": "Lịch sử",
+  "name": "Bài 18. Phong trào chống Pháp trong những năm 1885 – 1896",
+  "term": 2,
+  "desc": "Phần 2. Việt Nam từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Phong trào Cần Vương bùng nổ năm:",
+    "options": [
+     "1885",
+     "1858",
+     "1884",
+     "1900"
+    ],
+    "answer": 0,
+    "explain": "Sau cuộc phản công ở Huế."
+   },
+   {
+    "text": "Vua Hàm Nghi ra chiếu:",
+    "options": [
+     "Khuyến nông",
+     "Cần Vương",
+     "Cải cách",
+     "Dời đô"
+    ],
+    "answer": 1,
+    "explain": "Kêu gọi giúp vua cứu nước."
+   },
+   {
+    "text": "Lãnh tụ khởi nghĩa Hương Khê là:",
+    "options": [
+     "Tôn Thất Thuyết",
+     "Đinh Công Tráng",
+     "Nguyễn Thiện Thuật",
+     "Phan Đình Phùng"
+    ],
+    "answer": 3,
+    "explain": "Hoạt động 1885–1896."
+   },
+   {
+    "text": "Khởi nghĩa Bãi Sậy do ai lãnh đạo?",
+    "options": [
+     "Nguyễn Thiện Thuật",
+     "Hoàng Hoa Thám",
+     "Phan Đình Phùng",
+     "Đinh Công Tráng"
+    ],
+    "answer": 0,
+    "explain": "Ở vùng Hưng Yên."
+   },
+   {
+    "text": "Khởi nghĩa Ba Đình diễn ra ở:",
+    "options": [
+     "Hà Tĩnh",
+     "Thanh Hóa",
+     "Nghệ An",
+     "Quảng Nam"
+    ],
+    "answer": 1,
+    "explain": "Làng Ba Đình."
+   },
+   {
+    "text": "Người chỉ huy phong trào Cần Vương phải rút ra Tân Sở là:",
+    "options": [
+     "Nguyễn Du",
+     "Phan Bội Châu",
+     "Trương Định",
+     "Tôn Thất Thuyết"
+    ],
+    "answer": 3,
+    "explain": "Phụ chính đại thần."
+   },
+   {
+    "text": "Phong trào Cần Vương thất bại vì:",
+    "options": [
+     "chênh lệch lực lượng, thiếu đường lối đúng đắn",
+     "nhân dân không ủng hộ",
+     "vua quay về",
+     "Pháp rút"
+    ],
+    "answer": 0,
+    "explain": "Ý thức hệ phong kiến."
+   },
+   {
+    "text": "Phong trào Cần Vương thuộc ý thức hệ:",
+    "options": [
+     "phong kiến",
+     "vô sản",
+     "tôn giáo",
+     "tư sản"
+    ],
+    "answer": 0,
+    "explain": "Nội dung giúp vua."
+   }
+  ]
+ },
+ {
+  "id": 2219,
+  "subject": "Lịch sử",
+  "name": "Bài 19. Phong trào yêu nước chống Pháp từ đầu thế kỉ XX đến năm 1917",
+  "term": 2,
+  "desc": "Phần 2. Việt Nam từ thế kỉ XVI đến XIX",
+  "questions": [
+   {
+    "text": "Phan Bội Châu lãnh đạo phong trào:",
+    "options": [
+     "Duy Tân",
+     "Đông Du",
+     "Cần Vương",
+     "Đông Kinh Nghĩa Thục"
+    ],
+    "answer": 1,
+    "explain": "Đưa thanh niên sang Nhật."
+   },
+   {
+    "text": "Phan Châu Trinh chủ trương:",
+    "options": [
+     "liên minh Nhật",
+     "cải cách, dựa vào Pháp để canh tân",
+     "bạo động vũ trang",
+     "Cần Vương"
+    ],
+    "answer": 1,
+    "explain": "Duy Tân, dân chủ."
+   },
+   {
+    "text": "Đông Kinh Nghĩa Thục mở ở:",
+    "options": [
+     "Hải Phòng",
+     "Hà Nội",
+     "Sài Gòn",
+     "Huế"
+    ],
+    "answer": 1,
+    "explain": "Năm 1907."
+   },
+   {
+    "text": "Phan Bội Châu lập Việt Nam Quang phục hội năm:",
+    "options": [
+     "1905",
+     "1925",
+     "1912",
+     "1930"
+    ],
+    "answer": 2,
+    "explain": "Ở Quảng Châu."
+   },
+   {
+    "text": "Khởi nghĩa Yên Thế do ai lãnh đạo?",
+    "options": [
+     "Hoàng Hoa Thám",
+     "Trương Định",
+     "Phan Đình Phùng",
+     "Nguyễn Thiện Thuật"
+    ],
+    "answer": 0,
+    "explain": "Đề Thám."
+   },
+   {
+    "text": "Vụ đầu độc binh lính Pháp ở Hà Nội năm:",
+    "options": [
+     "1930",
+     "1908",
+     "1912",
+     "1884"
+    ],
+    "answer": 1,
+    "explain": "Phong trào 'Hà Thành đầu độc'."
+   },
+   {
+    "text": "Phong trào chống thuế Trung Kì năm:",
+    "options": [
+     "1908",
+     "1858",
+     "1945",
+     "1930"
+    ],
+    "answer": 0,
+    "explain": "Chống sưu thuế."
+   },
+   {
+    "text": "Người ra đi tìm đường cứu nước năm 1911 là:",
+    "options": [
+     "Nguyễn Tất Thành",
+     "Phan Bội Châu",
+     "Lương Văn Can",
+     "Phan Châu Trinh"
+    ],
+    "answer": 0,
+    "explain": "Bến Nhà Rồng."
+   }
+  ]
+ }
+]
