@@ -1,0 +1,1942 @@
+[
+ {
+  "id": 2601,
+  "subject": "Tin học",
+  "name": "Bài 1. Lược sử công cụ tính toán",
+  "term": 1,
+  "desc": "Chủ đề 1. Máy tính và cộng đồng",
+  "questions": [
+   {
+    "text": "Công cụ tính toán cổ xưa dùng que tính, bàn tính là:",
+    "options": [
+     "máy tính bỏ túi",
+     "máy tính điện tử",
+     "bàn tính gảy (abacus)",
+     "siêu máy tính"
+    ],
+    "answer": 2,
+    "explain": "Công cụ thủ công."
+   },
+   {
+    "text": "Người chế tạo máy tính cơ học Pascaline là:",
+    "options": [
+     "Blaise Pascal",
+     "Bill Gates",
+     "Alan Turing",
+     "Charles Babbage"
+    ],
+    "answer": 0,
+    "explain": "Thế kỉ XVII."
+   },
+   {
+    "text": "Máy tính điện tử đầu tiên có tên là:",
+    "options": [
+     "ENIAC",
+     "Pascaline",
+     "iPhone",
+     "Abacus"
+    ],
+    "answer": 0,
+    "explain": "1946."
+   },
+   {
+    "text": "Charles Babbage được gọi là:",
+    "options": [
+     "nhà toán học Hy Lạp",
+     "cha đẻ Internet",
+     "nhà bác học vật lí",
+     "cha đẻ của máy tính"
+    ],
+    "answer": 3,
+    "explain": "Máy phân tích."
+   },
+   {
+    "text": "Thế hệ máy tính dùng bóng đèn điện tử là:",
+    "options": [
+     "không có",
+     "thế hệ thứ nhất",
+     "thế hệ thứ ba",
+     "thế hệ thứ năm"
+    ],
+    "answer": 1,
+    "explain": "Cồng kềnh."
+   },
+   {
+    "text": "Bóng bán dẫn (transistor) xuất hiện ở:",
+    "options": [
+     "thế hệ thứ nhất",
+     "thế hệ máy tính thứ hai",
+     "thế kỉ XVII",
+     "thời cổ đại"
+    ],
+    "answer": 1,
+    "explain": "Nhỏ gọn hơn."
+   },
+   {
+    "text": "Máy tính ngày nay có đặc điểm:",
+    "options": [
+     "to lớn",
+     "chạy bằng hơi nước",
+     "chỉ dùng trong quân sự",
+     "nhỏ gọn, mạnh, phổ biến"
+    ],
+    "answer": 3,
+    "explain": "Phát triển."
+   },
+   {
+    "text": "Sự phát triển của công cụ tính toán giúp con người:",
+    "options": [
+     "xử lí thông tin nhanh và chính xác",
+     "mất việc hoàn toàn",
+     "không cần học",
+     "lười suy nghĩ"
+    ],
+    "answer": 0,
+    "explain": "Ý nghĩa."
+   }
+  ]
+ },
+ {
+  "id": 2602,
+  "subject": "Tin học",
+  "name": "Bài 2. Thông tin trong môi trường số",
+  "term": 1,
+  "desc": "Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+  "questions": [
+   {
+    "text": "Thông tin số là thông tin:",
+    "options": [
+     "chỉ in trên giấy",
+     "chỉ nói miệng",
+     "chỉ vẽ tay",
+     "được biểu diễn dưới dạng dữ liệu số"
+    ],
+    "answer": 3,
+    "explain": "Máy tính xử lí."
+   },
+   {
+    "text": "Ưu điểm của thông tin số là:",
+    "options": [
+     "chỉ một bản",
+     "khó lưu",
+     "khó chia sẻ",
+     "dễ lưu trữ, sao chép, chia sẻ"
+    ],
+    "answer": 3,
+    "explain": "Tiện lợi."
+   },
+   {
+    "text": "Thông tin đáng tin cậy cần:",
+    "options": [
+     "có nguồn gốc rõ ràng",
+     "viết hoa",
+     "chỉ có hình ảnh",
+     "không rõ tác giả"
+    ],
+    "answer": 0,
+    "explain": "Đánh giá nguồn."
+   },
+   {
+    "text": "Tìm thông tin trên Internet thường dùng:",
+    "options": [
+     "máy tìm kiếm",
+     "máy quét",
+     "loa",
+     "máy in"
+    ],
+    "answer": 0,
+    "explain": "Google."
+   },
+   {
+    "text": "Từ khóa tìm kiếm tốt cần:",
+    "options": [
+     "viết tắt tùy ý",
+     "ngắn gọn, chính xác",
+     "không liên quan",
+     "dài dòng"
+    ],
+    "answer": 1,
+    "explain": "Từ khóa."
+   },
+   {
+    "text": "Tin giả (fake news) là:",
+    "options": [
+     "tin khoa học",
+     "thông tin đúng",
+     "tin thể thao",
+     "thông tin sai sự thật"
+    ],
+    "answer": 3,
+    "explain": "Cần kiểm chứng."
+   },
+   {
+    "text": "Đuôi tên miền .edu thường là:",
+    "options": [
+     "cơ quan chính phủ",
+     "tổ chức giáo dục",
+     "cá nhân",
+     "thương mại"
+    ],
+    "answer": 1,
+    "explain": "Education."
+   },
+   {
+    "text": "Để kiểm chứng thông tin nên:",
+    "options": [
+     "đối chiếu nhiều nguồn",
+     "chia sẻ ngay",
+     "bỏ qua",
+     "tin ngay"
+    ],
+    "answer": 0,
+    "explain": "Kĩ năng."
+   }
+  ]
+ },
+ {
+  "id": 2603,
+  "subject": "Tin học",
+  "name": "Bài 3. Thực hành: Khai thác thông tin số",
+  "term": 1,
+  "desc": "Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+  "questions": [
+   {
+    "text": "Để tìm ảnh minh họa cần dùng chức năng:",
+    "options": [
+     "tìm tin tức",
+     "tìm video",
+     "tìm kiếm bản đồ",
+     "tìm kiếm hình ảnh"
+    ],
+    "answer": 3,
+    "explain": "Tìm theo ảnh."
+   },
+   {
+    "text": "Cụm từ trong dấu ngoặc kép khi tìm kiếm có nghĩa:",
+    "options": [
+     "loại trừ",
+     "sắp xếp",
+     "tìm đúng cụm từ",
+     "thay thế"
+    ],
+    "answer": 2,
+    "explain": "Chính xác."
+   },
+   {
+    "text": "Dấu trừ (-) trước từ khóa dùng để:",
+    "options": [
+     "loại trừ từ đó",
+     "in đậm",
+     "sao chép",
+     "thêm từ"
+    ],
+    "answer": 0,
+    "explain": "Bộ lọc."
+   },
+   {
+    "text": "Lưu trang web để xem lại dùng:",
+    "options": [
+     "in màn hình",
+     "dấu trang (bookmark)",
+     "tắt máy",
+     "xóa lịch sử"
+    ],
+    "answer": 1,
+    "explain": "Đánh dấu."
+   },
+   {
+    "text": "Khi sử dụng thông tin của người khác cần:",
+    "options": [
+     "chép hết",
+     "ghi nguồn",
+     "nhận của mình",
+     "không ghi"
+    ],
+    "answer": 1,
+    "explain": "Bản quyền."
+   },
+   {
+    "text": "Tệp tải về nên:",
+    "options": [
+     "mở ngay",
+     "kiểm tra an toàn trước khi mở",
+     "xóa",
+     "chia sẻ ngay"
+    ],
+    "answer": 1,
+    "explain": "Virus."
+   },
+   {
+    "text": "Trình duyệt web là:",
+    "options": [
+     "loa",
+     "máy in",
+     "bàn phím",
+     "phần mềm để truy cập trang web"
+    ],
+    "answer": 3,
+    "explain": "Chrome, Edge."
+   },
+   {
+    "text": "Địa chỉ trang web gọi là:",
+    "options": [
+     "USB",
+     "RAM",
+     "URL",
+     "CPU"
+    ],
+    "answer": 2,
+    "explain": "Uniform Resource Locator."
+   }
+  ]
+ },
+ {
+  "id": 2604,
+  "subject": "Tin học",
+  "name": "Bài 4. Đạo đức và văn hóa trong sử dụng công nghệ kĩ thuật số",
+  "term": 1,
+  "desc": "Chủ đề 3. Đạo đức, pháp luật và văn hóa trong môi trường số",
+  "questions": [
+   {
+    "text": "Khi tham gia mạng xã hội cần:",
+    "options": [
+     "nói xấu",
+     "chia sẻ tin giả",
+     "tôn trọng người khác",
+     "bắt nạt"
+    ],
+    "answer": 2,
+    "explain": "Văn hóa."
+   },
+   {
+    "text": "Bắt nạt trên mạng là:",
+    "options": [
+     "được phép",
+     "trò đùa vui",
+     "tốt",
+     "hành vi xấu, cần tránh và tố cáo"
+    ],
+    "answer": 3,
+    "explain": "Cyberbullying."
+   },
+   {
+    "text": "Thông tin cá nhân nên:",
+    "options": [
+     "chia sẻ người lạ",
+     "đăng tùy ý",
+     "gửi qua thư rác",
+     "bảo mật"
+    ],
+    "answer": 3,
+    "explain": "An toàn."
+   },
+   {
+    "text": "Vi phạm bản quyền là:",
+    "options": [
+     "sao chép sản phẩm của người khác trái phép",
+     "mua bản quyền",
+     "học tập",
+     "sáng tạo"
+    ],
+    "answer": 0,
+    "explain": "Vi phạm pháp luật."
+   },
+   {
+    "text": "Mật khẩu mạnh nên:",
+    "options": [
+     "dài, kết hợp chữ, số, kí tự",
+     "là ngày sinh",
+     "là 123456",
+     "dùng chung"
+    ],
+    "answer": 0,
+    "explain": "An toàn."
+   },
+   {
+    "text": "Khi gặp nội dung xấu trên mạng nên:",
+    "options": [
+     "chia sẻ",
+     "lưu lại",
+     "báo cáo, không chia sẻ",
+     "bình luận ác"
+    ],
+    "answer": 2,
+    "explain": "Ứng xử."
+   },
+   {
+    "text": "Luật An ninh mạng nhằm:",
+    "options": [
+     "bảo vệ an ninh, trật tự trên không gian mạng",
+     "tăng giá",
+     "không có tác dụng",
+     "cấm Internet"
+    ],
+    "answer": 0,
+    "explain": "Pháp luật."
+   },
+   {
+    "text": "Thời gian dùng thiết bị số nên:",
+    "options": [
+     "cả ngày",
+     "ban đêm",
+     "không dùng",
+     "hợp lí, cân bằng"
+    ],
+    "answer": 3,
+    "explain": "Sức khỏe."
+   }
+  ]
+ },
+ {
+  "id": 2605,
+  "subject": "Tin học",
+  "name": "Bài 5. Sử dụng bảng tính giải quyết bài toán thực tế",
+  "term": 1,
+  "desc": "Chủ đề 4. Ứng dụng tin học",
+  "questions": [
+   {
+    "text": "Phần mềm bảng tính phổ biến là:",
+    "options": [
+     "PowerPoint",
+     "Paint",
+     "Notepad",
+     "Excel"
+    ],
+    "answer": 3,
+    "explain": "Microsoft Excel."
+   },
+   {
+    "text": "Công thức trong bảng tính bắt đầu bằng:",
+    "options": [
+     "dấu #",
+     "dấu +",
+     "dấu ?",
+     "dấu ="
+    ],
+    "answer": 3,
+    "explain": "Kí tự bắt đầu."
+   },
+   {
+    "text": "Địa chỉ ô nằm ở cột B hàng 3 là:",
+    "options": [
+     "3B",
+     "B-3",
+     "C2",
+     "B3"
+    ],
+    "answer": 3,
+    "explain": "Cột rồi hàng."
+   },
+   {
+    "text": "Hàm tính tổng là:",
+    "options": [
+     "MAX",
+     "MIN",
+     "AVERAGE",
+     "SUM"
+    ],
+    "answer": 3,
+    "explain": "SUM."
+   },
+   {
+    "text": "Hàm tính trung bình cộng là:",
+    "options": [
+     "COUNT",
+     "SUM",
+     "AVERAGE",
+     "IF"
+    ],
+    "answer": 2,
+    "explain": "AVERAGE."
+   },
+   {
+    "text": "Địa chỉ khối ô từ A1 đến A5 viết là:",
+    "options": [
+     "A1-A5",
+     "A1:A5",
+     "A1;A5",
+     "A1,A5"
+    ],
+    "answer": 1,
+    "explain": "Dấu hai chấm."
+   },
+   {
+    "text": "Hàm tìm giá trị lớn nhất là:",
+    "options": [
+     "SUM",
+     "MAX",
+     "MIN",
+     "COUNT"
+    ],
+    "answer": 1,
+    "explain": "MAX."
+   },
+   {
+    "text": "Khi sao chép công thức, địa chỉ tương đối sẽ:",
+    "options": [
+     "giữ nguyên",
+     "báo lỗi",
+     "thay đổi theo vị trí",
+     "xóa"
+    ],
+    "answer": 2,
+    "explain": "Relative."
+   }
+  ]
+ },
+ {
+  "id": 2606,
+  "subject": "Tin học",
+  "name": "Bài 6. Sắp xếp và lọc dữ liệu",
+  "term": 1,
+  "desc": "Chủ đề 4. Ứng dụng tin học",
+  "questions": [
+   {
+    "text": "Sắp xếp dữ liệu giúp:",
+    "options": [
+     "dễ tìm kiếm, so sánh",
+     "làm mất dữ liệu",
+     "in ra",
+     "tăng dung lượng"
+    ],
+    "answer": 0,
+    "explain": "Tổ chức."
+   },
+   {
+    "text": "Sắp xếp tăng dần theo điểm là:",
+    "options": [
+     "theo chữ cái",
+     "ngẫu nhiên",
+     "từ cao đến thấp",
+     "từ thấp đến cao"
+    ],
+    "answer": 3,
+    "explain": "Ascending."
+   },
+   {
+    "text": "Lọc dữ liệu dùng để:",
+    "options": [
+     "đổi màu",
+     "hiển thị các hàng thỏa điều kiện",
+     "xóa dữ liệu",
+     "thêm cột"
+    ],
+    "answer": 1,
+    "explain": "Filter."
+   },
+   {
+    "text": "Lệnh lọc trong Excel là:",
+    "options": [
+     "Sort",
+     "Filter",
+     "Insert",
+     "Merge"
+    ],
+    "answer": 1,
+    "explain": "Tab Data."
+   },
+   {
+    "text": "Sắp xếp theo thứ tự chữ cái A–Z là:",
+    "options": [
+     "giảm dần",
+     "ngẫu nhiên",
+     "tăng dần",
+     "cố định"
+    ],
+    "answer": 2,
+    "explain": "Ascending."
+   },
+   {
+    "text": "Sau khi lọc, các hàng không thỏa điều kiện:",
+    "options": [
+     "biến thành số",
+     "đổi màu",
+     "bị ẩn đi",
+     "bị xóa vĩnh viễn"
+    ],
+    "answer": 2,
+    "explain": "Không mất."
+   },
+   {
+    "text": "Trước khi sắp xếp cần:",
+    "options": [
+     "in",
+     "chọn vùng dữ liệu",
+     "xóa tiêu đề",
+     "tắt máy"
+    ],
+    "answer": 1,
+    "explain": "Quan trọng."
+   },
+   {
+    "text": "Lọc học sinh có điểm ≥ 8 là ví dụ về:",
+    "options": [
+     "lọc theo điều kiện số",
+     "sắp xếp chữ",
+     "chèn ảnh",
+     "vẽ biểu đồ"
+    ],
+    "answer": 0,
+    "explain": "Number filter."
+   }
+  ]
+ },
+ {
+  "id": 2607,
+  "subject": "Tin học",
+  "name": "Bài 7. Trình bày dữ liệu bằng biểu đồ",
+  "term": 1,
+  "desc": "Chủ đề 4. Ứng dụng tin học",
+  "questions": [
+   {
+    "text": "Biểu đồ cột dùng để:",
+    "options": [
+     "chèn ảnh",
+     "so sánh các giá trị",
+     "viết chữ",
+     "thể hiện tỉ lệ phần trăm duy nhất"
+    ],
+    "answer": 1,
+    "explain": "Column chart."
+   },
+   {
+    "text": "Biểu đồ tròn thể hiện:",
+    "options": [
+     "tỉ lệ các phần trong tổng thể",
+     "xu hướng theo thời gian",
+     "so sánh nhiều nhóm",
+     "bản đồ"
+    ],
+    "answer": 0,
+    "explain": "Pie chart."
+   },
+   {
+    "text": "Biểu đồ đường thể hiện:",
+    "options": [
+     "hình ảnh",
+     "bản đồ",
+     "sự thay đổi theo thời gian",
+     "tỉ lệ"
+    ],
+    "answer": 2,
+    "explain": "Line chart."
+   },
+   {
+    "text": "Muốn tạo biểu đồ cần:",
+    "options": [
+     "xóa dữ liệu",
+     "tắt máy",
+     "chọn dữ liệu rồi chèn biểu đồ",
+     "in"
+    ],
+    "answer": 2,
+    "explain": "Quy trình."
+   },
+   {
+    "text": "Tiêu đề biểu đồ cho biết:",
+    "options": [
+     "cỡ chữ",
+     "màu",
+     "nội dung biểu đồ",
+     "tên máy"
+    ],
+    "answer": 2,
+    "explain": "Chart title."
+   },
+   {
+    "text": "Chú giải (legend) giúp:",
+    "options": [
+     "phân biệt các chuỗi dữ liệu",
+     "sao chép",
+     "in",
+     "tắt"
+    ],
+    "answer": 0,
+    "explain": "Legend."
+   },
+   {
+    "text": "Biểu đồ giúp dữ liệu:",
+    "options": [
+     "khó hiểu",
+     "dài",
+     "trực quan, dễ hiểu",
+     "mất"
+    ],
+    "answer": 2,
+    "explain": "Mục đích."
+   },
+   {
+    "text": "Khi dữ liệu thay đổi, biểu đồ:",
+    "options": [
+     "tự cập nhật",
+     "biến mất",
+     "không đổi",
+     "báo lỗi"
+    ],
+    "answer": 0,
+    "explain": "Liên kết dữ liệu."
+   }
+  ]
+ },
+ {
+  "id": 2608,
+  "subject": "Tin học",
+  "name": "Bài 8. Làm việc với danh sách dạng liệt kê và hình ảnh trong văn bản",
+  "term": 2,
+  "desc": "Chủ đề a. Soạn thảo văn bản và trình chiếu nâng cao",
+  "questions": [
+   {
+    "text": "Danh sách có thứ tự dùng:",
+    "options": [
+     "dấu chấm tròn (bullets)",
+     "đánh số (numbering)",
+     "đường kẻ",
+     "màu"
+    ],
+    "answer": 1,
+    "explain": "Numbering."
+   },
+   {
+    "text": "Danh sách không thứ tự dùng:",
+    "options": [
+     "chân trang",
+     "tiêu đề",
+     "bullets",
+     "numbering"
+    ],
+    "answer": 2,
+    "explain": "Bullet."
+   },
+   {
+    "text": "Chèn ảnh vào văn bản dùng lệnh:",
+    "options": [
+     "Home > Font",
+     "File > Close",
+     "View > Zoom",
+     "Insert > Pictures"
+    ],
+    "answer": 3,
+    "explain": "Tab Insert."
+   },
+   {
+    "text": "Thay đổi kích thước ảnh bằng cách:",
+    "options": [
+     "kéo các nút điều khiển ở góc",
+     "xóa ảnh",
+     "gõ chữ",
+     "in"
+    ],
+    "answer": 0,
+    "explain": "Resize."
+   },
+   {
+    "text": "Ảnh nằm cùng dòng với chữ gọi là kiểu:",
+    "options": [
+     "In line with text",
+     "Tight",
+     "Behind text",
+     "Square"
+    ],
+    "answer": 0,
+    "explain": "Wrap text."
+   },
+   {
+    "text": "Cách ngắt dòng quanh ảnh gọi là:",
+    "options": [
+     "Fill",
+     "Border",
+     "Shadow",
+     "Wrap Text"
+    ],
+    "answer": 3,
+    "explain": "Quanh ảnh."
+   },
+   {
+    "text": "Mục đích dùng danh sách liệt kê:",
+    "options": [
+     "trình bày ý rõ ràng",
+     "giảm tốc độ",
+     "tăng dung lượng",
+     "thêm lỗi"
+    ],
+    "answer": 0,
+    "explain": "Rõ ràng."
+   },
+   {
+    "text": "Để xóa ảnh, ta:",
+    "options": [
+     "nhấn Enter",
+     "đóng chương trình",
+     "tắt máy",
+     "chọn ảnh và nhấn Delete"
+    ],
+    "answer": 3,
+    "explain": "Thao tác."
+   }
+  ]
+ },
+ {
+  "id": 2609,
+  "subject": "Tin học",
+  "name": "Bài 9. Tạo đầu trang, chân trang cho văn bản",
+  "term": 2,
+  "desc": "Chủ đề a. Soạn thảo văn bản và trình chiếu nâng cao",
+  "questions": [
+   {
+    "text": "Đầu trang (Header) nằm ở:",
+    "options": [
+     "phần dưới",
+     "ngoài trang",
+     "giữa trang",
+     "phần trên của trang"
+    ],
+    "answer": 3,
+    "explain": "Header."
+   },
+   {
+    "text": "Chân trang (Footer) nằm ở:",
+    "options": [
+     "giữa",
+     "phần dưới của trang",
+     "bên trái",
+     "phần trên"
+    ],
+    "answer": 1,
+    "explain": "Footer."
+   },
+   {
+    "text": "Chèn số trang dùng:",
+    "options": [
+     "View > Ruler",
+     "Review > Spelling",
+     "Home > Bold",
+     "Insert > Page Number"
+    ],
+    "answer": 3,
+    "explain": "Đánh số trang."
+   },
+   {
+    "text": "Header thường chứa:",
+    "options": [
+     "ảnh nền",
+     "tên văn bản, tên tác giả",
+     "video",
+     "nội dung chính"
+    ],
+    "answer": 1,
+    "explain": "Thông tin chung."
+   },
+   {
+    "text": "Có thể khác nhau giữa trang đầu và các trang còn lại bằng:",
+    "options": [
+     "Italic",
+     "Different First Page",
+     "Zoom",
+     "Bold"
+    ],
+    "answer": 1,
+    "explain": "Tùy chọn."
+   },
+   {
+    "text": "Thoát khỏi vùng soạn Header bằng:",
+    "options": [
+     "xóa",
+     "tắt máy",
+     "nhấn Esc nhiều lần",
+     "nhấn đúp vào nội dung chính"
+    ],
+    "answer": 3,
+    "explain": "Close Header."
+   },
+   {
+    "text": "Tác dụng của header, footer:",
+    "options": [
+     "không có",
+     "tăng lỗi",
+     "làm chậm",
+     "giúp văn bản chuyên nghiệp, dễ theo dõi"
+    ],
+    "answer": 3,
+    "explain": "Lợi ích."
+   },
+   {
+    "text": "Số trang thường đặt ở:",
+    "options": [
+     "lề trái",
+     "chân trang",
+     "đầu dòng",
+     "giữa nội dung"
+    ],
+    "answer": 1,
+    "explain": "Phổ biến."
+   }
+  ]
+ },
+ {
+  "id": 2610,
+  "subject": "Tin học",
+  "name": "Bài 10. Định dạng nâng cao cho trang chiếu",
+  "term": 2,
+  "desc": "Chủ đề a. Soạn thảo văn bản và trình chiếu nâng cao",
+  "questions": [
+   {
+    "text": "Hiệu ứng chuyển trang chiếu gọi là:",
+    "options": [
+     "Themes",
+     "Design",
+     "Transitions",
+     "Animations"
+    ],
+    "answer": 2,
+    "explain": "Tab Transitions."
+   },
+   {
+    "text": "Hiệu ứng cho đối tượng trên trang chiếu gọi là:",
+    "options": [
+     "Review",
+     "Animations",
+     "Slide Show",
+     "Transitions"
+    ],
+    "answer": 1,
+    "explain": "Animations."
+   },
+   {
+    "text": "Trang chiếu cái (Slide Master) dùng để:",
+    "options": [
+     "chèn ảnh",
+     "xóa",
+     "in",
+     "định dạng chung cho toàn bộ bài trình chiếu"
+    ],
+    "answer": 3,
+    "explain": "Thống nhất."
+   },
+   {
+    "text": "Chủ đề (Theme) giúp:",
+    "options": [
+     "xóa slide",
+     "tắt máy",
+     "đổi nhanh màu sắc, kiểu chữ",
+     "đổi tên"
+    ],
+    "answer": 2,
+    "explain": "Giao diện."
+   },
+   {
+    "text": "Nên dùng hiệu ứng:",
+    "options": [
+     "gây chói mắt",
+     "không bao giờ",
+     "vừa phải, phù hợp",
+     "thật nhiều"
+    ],
+    "answer": 2,
+    "explain": "Tránh lạm dụng."
+   },
+   {
+    "text": "Để chạy trình chiếu từ đầu nhấn:",
+    "options": [
+     "F5",
+     "Esc",
+     "F1",
+     "F12"
+    ],
+    "answer": 0,
+    "explain": "Slide Show."
+   },
+   {
+    "text": "Chèn siêu liên kết (Hyperlink) để:",
+    "options": [
+     "in",
+     "xóa",
+     "đổi màu",
+     "chuyển đến trang hoặc tệp khác"
+    ],
+    "answer": 3,
+    "explain": "Liên kết."
+   },
+   {
+    "text": "Nội dung slide nên:",
+    "options": [
+     "rất dài",
+     "không có",
+     "chỉ chữ nhỏ",
+     "ngắn gọn, rõ ràng"
+    ],
+    "answer": 3,
+    "explain": "Trình bày."
+   }
+  ]
+ },
+ {
+  "id": 2611,
+  "subject": "Tin học",
+  "name": "Bài 11. Sử dụng bản mẫu tạo bài trình chiếu",
+  "term": 2,
+  "desc": "Chủ đề a. Soạn thảo văn bản và trình chiếu nâng cao",
+  "questions": [
+   {
+    "text": "Bản mẫu (template) là:",
+    "options": [
+     "văn bản trắng",
+     "video",
+     "ảnh",
+     "mẫu có sẵn bố cục, màu sắc"
+    ],
+    "answer": 3,
+    "explain": "Mẫu."
+   },
+   {
+    "text": "Dùng bản mẫu giúp:",
+    "options": [
+     "mất thời gian",
+     "tăng dung lượng",
+     "tăng lỗi",
+     "tiết kiệm thời gian"
+    ],
+    "answer": 3,
+    "explain": "Lợi ích."
+   },
+   {
+    "text": "Tạo bài từ bản mẫu dùng: File >",
+    "options": [
+     "Exit",
+     "Print",
+     "Close",
+     "New"
+    ],
+    "answer": 3,
+    "explain": "New."
+   },
+   {
+    "text": "Có thể chỉnh sửa nội dung bản mẫu:",
+    "options": [
+     "chỉ in",
+     "chỉ xóa",
+     "có",
+     "không"
+    ],
+    "answer": 2,
+    "explain": "Tùy chỉnh."
+   },
+   {
+    "text": "Bài trình chiếu tốt cần:",
+    "options": [
+     "quá nhiều chữ",
+     "màu lộn xộn",
+     "không hình",
+     "bố cục nhất quán"
+    ],
+    "answer": 3,
+    "explain": "Thiết kế."
+   },
+   {
+    "text": "Bản mẫu thường lấy từ:",
+    "options": [
+     "máy in",
+     "bàn phím",
+     "thư viện của phần mềm hoặc Internet",
+     "loa"
+    ],
+    "answer": 2,
+    "explain": "Nguồn."
+   },
+   {
+    "text": "Sau khi chọn bản mẫu, bước tiếp theo là:",
+    "options": [
+     "tắt máy",
+     "in",
+     "xóa hết",
+     "nhập nội dung"
+    ],
+    "answer": 3,
+    "explain": "Quy trình."
+   },
+   {
+    "text": "Tệp trình chiếu PowerPoint có đuôi:",
+    "options": [
+     ".xlsx",
+     ".pptx",
+     ".docx",
+     ".jpg"
+    ],
+    "answer": 1,
+    "explain": "Đuôi tệp."
+   }
+  ]
+ },
+ {
+  "id": 2612,
+  "subject": "Tin học",
+  "name": "Bài 12. Phần mềm chỉnh sửa ảnh",
+  "term": 2,
+  "desc": "Chủ đề b. Phần mềm chỉnh sửa ảnh",
+  "questions": [
+   {
+    "text": "Phần mềm chỉnh sửa ảnh là:",
+    "options": [
+     "GIMP, Photoshop",
+     "Word",
+     "Excel",
+     "Notepad"
+    ],
+    "answer": 0,
+    "explain": "Ví dụ."
+   },
+   {
+    "text": "Ảnh số được tạo bởi:",
+    "options": [
+     "các nét vẽ",
+     "các chữ",
+     "các điểm ảnh (pixel)",
+     "các số"
+    ],
+    "answer": 2,
+    "explain": "Pixel."
+   },
+   {
+    "text": "Công cụ cắt ảnh gọi là:",
+    "options": [
+     "Zoom",
+     "Blur",
+     "Fill",
+     "Crop"
+    ],
+    "answer": 3,
+    "explain": "Cắt."
+   },
+   {
+    "text": "Định dạng ảnh phổ biến là:",
+    "options": [
+     "XLSX",
+     "JPG, PNG",
+     "DOCX",
+     "MP3"
+    ],
+    "answer": 1,
+    "explain": "Ảnh."
+   },
+   {
+    "text": "Lớp (layer) giúp:",
+    "options": [
+     "chỉnh sửa từng phần độc lập",
+     "xóa",
+     "in",
+     "tăng dung lượng"
+    ],
+    "answer": 0,
+    "explain": "Layers."
+   },
+   {
+    "text": "Lệnh hoàn tác là:",
+    "options": [
+     "Ctrl + C",
+     "Ctrl + P",
+     "Ctrl + V",
+     "Ctrl + Z"
+    ],
+    "answer": 3,
+    "explain": "Undo."
+   },
+   {
+    "text": "Lưu ảnh chỉnh sửa nên:",
+    "options": [
+     "xóa",
+     "ghi đè bản gốc luôn",
+     "không lưu",
+     "lưu ra tệp mới"
+    ],
+    "answer": 3,
+    "explain": "An toàn."
+   },
+   {
+    "text": "Mục đích chỉnh sửa ảnh:",
+    "options": [
+     "xóa tệp",
+     "tắt máy",
+     "làm đẹp, thay đổi, tạo sản phẩm",
+     "in"
+    ],
+    "answer": 2,
+    "explain": "Ứng dụng."
+   }
+  ]
+ },
+ {
+  "id": 2613,
+  "subject": "Tin học",
+  "name": "Bài 13. Thay đổi khung hình, kích thước ảnh",
+  "term": 2,
+  "desc": "Chủ đề b. Phần mềm chỉnh sửa ảnh",
+  "questions": [
+   {
+    "text": "Thay đổi kích thước ảnh gọi là:",
+    "options": [
+     "Rotate",
+     "Resize / Scale",
+     "Flip",
+     "Crop"
+    ],
+    "answer": 1,
+    "explain": "Đổi kích thước."
+   },
+   {
+    "text": "Xoay ảnh dùng lệnh:",
+    "options": [
+     "Rotate",
+     "Crop",
+     "Blur",
+     "Fill"
+    ],
+    "answer": 0,
+    "explain": "Rotate."
+   },
+   {
+    "text": "Lật ảnh dùng lệnh:",
+    "options": [
+     "Resize",
+     "Crop",
+     "Save",
+     "Flip"
+    ],
+    "answer": 3,
+    "explain": "Flip."
+   },
+   {
+    "text": "Tỉ lệ khung hình 16:9 thường dùng cho:",
+    "options": [
+     "màn hình ngang, video",
+     "bản đồ",
+     "in giấy A4",
+     "ảnh thẻ"
+    ],
+    "answer": 0,
+    "explain": "Aspect ratio."
+   },
+   {
+    "text": "Giữ nguyên tỉ lệ khi đổi kích thước để:",
+    "options": [
+     "xóa nền",
+     "ảnh không bị méo",
+     "ảnh mờ",
+     "ảnh to lên"
+    ],
+    "answer": 1,
+    "explain": "Constrain."
+   },
+   {
+    "text": "Cắt bỏ phần thừa của ảnh dùng:",
+    "options": [
+     "Zoom",
+     "Undo",
+     "Brush",
+     "Crop"
+    ],
+    "answer": 3,
+    "explain": "Crop."
+   },
+   {
+    "text": "Ảnh có độ phân giải cao thì:",
+    "options": [
+     "nhẹ hơn",
+     "mờ hơn",
+     "nét hơn",
+     "luôn nhỏ"
+    ],
+    "answer": 2,
+    "explain": "Resolution."
+   },
+   {
+    "text": "Ảnh thẻ thường có kích thước:",
+    "options": [
+     "1×1 mm",
+     "3×4 cm",
+     "50×50 m",
+     "100×100 cm"
+    ],
+    "answer": 1,
+    "explain": "Ví dụ."
+   }
+  ]
+ },
+ {
+  "id": 2614,
+  "subject": "Tin học",
+  "name": "Bài 14. Thêm văn bản, tạo hiệu ứng cho ảnh",
+  "term": 2,
+  "desc": "Chủ đề b. Phần mềm chỉnh sửa ảnh",
+  "questions": [
+   {
+    "text": "Công cụ thêm chữ vào ảnh là:",
+    "options": [
+     "Text",
+     "Zoom",
+     "Crop",
+     "Eraser"
+    ],
+    "answer": 0,
+    "explain": "Text tool."
+   },
+   {
+    "text": "Hiệu ứng làm mờ ảnh là:",
+    "options": [
+     "Blur",
+     "Crop",
+     "Rotate",
+     "Sharpen"
+    ],
+    "answer": 0,
+    "explain": "Làm mờ."
+   },
+   {
+    "text": "Hiệu ứng làm nét ảnh là:",
+    "options": [
+     "Blur",
+     "Fill",
+     "Sharpen",
+     "Flip"
+    ],
+    "answer": 2,
+    "explain": "Làm nét."
+   },
+   {
+    "text": "Điều chỉnh độ sáng dùng:",
+    "options": [
+     "Rotate",
+     "Crop",
+     "Resize",
+     "Brightness"
+    ],
+    "answer": 3,
+    "explain": "Độ sáng."
+   },
+   {
+    "text": "Chữ trên ảnh nên:",
+    "options": [
+     "dễ đọc, tương phản với nền",
+     "mờ",
+     "trùng màu nền",
+     "nhỏ khó đọc"
+    ],
+    "answer": 0,
+    "explain": "Thiết kế."
+   },
+   {
+    "text": "Lớp văn bản có thể:",
+    "options": [
+     "không in",
+     "không xóa",
+     "không đổi",
+     "di chuyển, chỉnh sửa"
+    ],
+    "answer": 3,
+    "explain": "Text layer."
+   },
+   {
+    "text": "Bộ lọc (filter) tạo ra:",
+    "options": [
+     "tệp mới",
+     "lỗi",
+     "hiệu ứng màu sắc, nghệ thuật",
+     "virus"
+    ],
+    "answer": 2,
+    "explain": "Filter."
+   },
+   {
+    "text": "Xuất ảnh để đăng web thường chọn:",
+    "options": [
+     "JPG hoặc PNG",
+     "DOCX",
+     "PDF luôn",
+     "MP4"
+    ],
+    "answer": 0,
+    "explain": "Định dạng."
+   }
+  ]
+ },
+ {
+  "id": 2615,
+  "subject": "Tin học",
+  "name": "Bài 15. Thực hành tổng hợp chỉnh sửa ảnh",
+  "term": 2,
+  "desc": "Chủ đề b. Phần mềm chỉnh sửa ảnh",
+  "questions": [
+   {
+    "text": "Bước đầu khi chỉnh ảnh là:",
+    "options": [
+     "mở ảnh gốc",
+     "xóa ảnh",
+     "in ảnh",
+     "tắt máy"
+    ],
+    "answer": 0,
+    "explain": "Quy trình."
+   },
+   {
+    "text": "Nên sao lưu ảnh gốc để:",
+    "options": [
+     "tăng dung lượng",
+     "tránh mất ảnh gốc",
+     "không cần",
+     "chậm máy"
+    ],
+    "answer": 1,
+    "explain": "An toàn."
+   },
+   {
+    "text": "Ghép hai ảnh thành một cần dùng:",
+    "options": [
+     "hộp thoại",
+     "các lớp (layer)",
+     "bảng tính",
+     "trình chiếu"
+    ],
+    "answer": 1,
+    "explain": "Layer."
+   },
+   {
+    "text": "Xóa phần thừa dùng:",
+    "options": [
+     "Eraser/Crop",
+     "Bold",
+     "Print",
+     "Italic"
+    ],
+    "answer": 0,
+    "explain": "Tẩy, cắt."
+   },
+   {
+    "text": "Sản phẩm sau chỉnh sửa gồm:",
+    "options": [
+     "file lỗi",
+     "ảnh đã chỉnh, có chữ và hiệu ứng",
+     "tệp rỗng",
+     "nhạc"
+    ],
+    "answer": 1,
+    "explain": "Sản phẩm."
+   },
+   {
+    "text": "Cần tôn trọng khi dùng ảnh người khác:",
+    "options": [
+     "màu",
+     "kích thước",
+     "bản quyền",
+     "nhãn hiệu cũ"
+    ],
+    "answer": 2,
+    "explain": "Đạo đức."
+   },
+   {
+    "text": "Ảnh sau khi xong nên:",
+    "options": [
+     "bỏ",
+     "xóa",
+     "lưu và xuất ra định dạng phù hợp",
+     "để mở"
+    ],
+    "answer": 2,
+    "explain": "Kết thúc."
+   },
+   {
+    "text": "Công cụ phóng to xem chi tiết là:",
+    "options": [
+     "Fill",
+     "Text",
+     "Zoom",
+     "Crop"
+    ],
+    "answer": 2,
+    "explain": "Zoom."
+   }
+  ]
+ },
+ {
+  "id": 2616,
+  "subject": "Tin học",
+  "name": "Bài 16. Từ thuật toán đến chương trình",
+  "term": 2,
+  "desc": "Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính",
+  "questions": [
+   {
+    "text": "Thuật toán là:",
+    "options": [
+     "một máy",
+     "một chương trình",
+     "dãy hữu hạn các bước để giải bài toán",
+     "một dữ liệu"
+    ],
+    "answer": 2,
+    "explain": "Định nghĩa."
+   },
+   {
+    "text": "Cách biểu diễn thuật toán phổ biến:",
+    "options": [
+     "video",
+     "nhạc",
+     "sơ đồ khối, liệt kê",
+     "ảnh"
+    ],
+    "answer": 2,
+    "explain": "Biểu diễn."
+   },
+   {
+    "text": "Chương trình máy tính là:",
+    "options": [
+     "một trò chơi",
+     "một tệp ảnh",
+     "một phần cứng",
+     "dãy lệnh viết bằng ngôn ngữ lập trình"
+    ],
+    "answer": 3,
+    "explain": "Program."
+   },
+   {
+    "text": "Ngôn ngữ lập trình ví dụ:",
+    "options": [
+     "Paint",
+     "Python, Scratch",
+     "Excel",
+     "Word"
+    ],
+    "answer": 1,
+    "explain": "Languages."
+   },
+   {
+    "text": "Đầu vào (Input) của thuật toán là:",
+    "options": [
+     "dữ liệu ban đầu",
+     "lỗi",
+     "kết quả",
+     "máy in"
+    ],
+    "answer": 0,
+    "explain": "Input."
+   },
+   {
+    "text": "Đầu ra (Output) là:",
+    "options": [
+     "dữ liệu ban đầu",
+     "lỗi",
+     "thiết bị",
+     "kết quả thu được"
+    ],
+    "answer": 3,
+    "explain": "Output."
+   },
+   {
+    "text": "Thuật toán cần:",
+    "options": [
+     "rõ ràng, đúng, hữu hạn",
+     "mơ hồ",
+     "sai",
+     "vô hạn"
+    ],
+    "answer": 0,
+    "explain": "Tính chất."
+   },
+   {
+    "text": "Chuyển thuật toán thành chương trình gọi là:",
+    "options": [
+     "sao chép",
+     "in",
+     "xóa",
+     "lập trình (viết mã)"
+    ],
+    "answer": 3,
+    "explain": "Coding."
+   }
+  ]
+ },
+ {
+  "id": 2617,
+  "subject": "Tin học",
+  "name": "Bài 17. Biểu diễn dữ liệu",
+  "term": 2,
+  "desc": "Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính",
+  "questions": [
+   {
+    "text": "Biến trong chương trình dùng để:",
+    "options": [
+     "vẽ",
+     "in",
+     "lưu trữ dữ liệu",
+     "tắt máy"
+    ],
+    "answer": 2,
+    "explain": "Variable."
+   },
+   {
+    "text": "Kiểu dữ liệu số nguyên là:",
+    "options": [
+     "bool",
+     "int",
+     "char",
+     "string"
+    ],
+    "answer": 1,
+    "explain": "Integer."
+   },
+   {
+    "text": "Kiểu dữ liệu chuỗi kí tự là:",
+    "options": [
+     "string",
+     "float",
+     "int",
+     "bool"
+    ],
+    "answer": 0,
+    "explain": "String."
+   },
+   {
+    "text": "Kiểu logic (Boolean) có giá trị:",
+    "options": [
+     "0 đến 9",
+     "chữ cái",
+     "True hoặc False",
+     "màu"
+    ],
+    "answer": 2,
+    "explain": "Boolean."
+   },
+   {
+    "text": "Phép gán dùng để:",
+    "options": [
+     "tắt",
+     "in",
+     "đặt giá trị cho biến",
+     "xóa"
+    ],
+    "answer": 2,
+    "explain": "Assignment."
+   },
+   {
+    "text": "Biến nên đặt tên:",
+    "options": [
+     "tùy ý",
+     "có ý nghĩa, dễ nhớ",
+     "trùng lệnh",
+     "kí tự lạ"
+    ],
+    "answer": 1,
+    "explain": "Naming."
+   },
+   {
+    "text": "Kiểu số thực là:",
+    "options": [
+     "float",
+     "int",
+     "char",
+     "bool"
+    ],
+    "answer": 0,
+    "explain": "Float."
+   },
+   {
+    "text": "Danh sách (list) lưu:",
+    "options": [
+     "một giá trị",
+     "âm thanh",
+     "ảnh",
+     "nhiều giá trị"
+    ],
+    "answer": 3,
+    "explain": "List."
+   }
+  ]
+ },
+ {
+  "id": 2618,
+  "subject": "Tin học",
+  "name": "Bài 18. Cấu trúc điều khiển",
+  "term": 2,
+  "desc": "Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính",
+  "questions": [
+   {
+    "text": "Cấu trúc tuần tự là:",
+    "options": [
+     "không có",
+     "các lệnh thực hiện lần lượt",
+     "rẽ nhánh",
+     "lặp"
+    ],
+    "answer": 1,
+    "explain": "Sequence."
+   },
+   {
+    "text": "Cấu trúc rẽ nhánh dùng lệnh:",
+    "options": [
+     "if ... else",
+     "input",
+     "for",
+     "print"
+    ],
+    "answer": 0,
+    "explain": "Selection."
+   },
+   {
+    "text": "Cấu trúc lặp dùng lệnh:",
+    "options": [
+     "if",
+     "for, while",
+     "else",
+     "print"
+    ],
+    "answer": 1,
+    "explain": "Iteration."
+   },
+   {
+    "text": "Lặp với số lần biết trước dùng:",
+    "options": [
+     "if",
+     "while true",
+     "else",
+     "for"
+    ],
+    "answer": 3,
+    "explain": "For."
+   },
+   {
+    "text": "Lặp theo điều kiện dùng:",
+    "options": [
+     "if",
+     "while",
+     "return",
+     "for"
+    ],
+    "answer": 1,
+    "explain": "While."
+   },
+   {
+    "text": "Điều kiện trong if trả về:",
+    "options": [
+     "số",
+     "ảnh",
+     "chữ",
+     "True hoặc False"
+    ],
+    "answer": 3,
+    "explain": "Boolean."
+   },
+   {
+    "text": "Cấu trúc điều khiển giúp chương trình:",
+    "options": [
+     "lỗi",
+     "chậm",
+     "linh hoạt, giải quyết bài toán phức tạp",
+     "ngắn hơn luôn"
+    ],
+    "answer": 2,
+    "explain": "Lợi ích."
+   },
+   {
+    "text": "Phép so sánh bằng trong Python là:",
+    "options": [
+     "!=",
+     "=>",
+     "=",
+     "=="
+    ],
+    "answer": 3,
+    "explain": "So sánh."
+   }
+  ]
+ },
+ {
+  "id": 2619,
+  "subject": "Tin học",
+  "name": "Bài 19. Gỡ lỗi",
+  "term": 2,
+  "desc": "Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính",
+  "questions": [
+   {
+    "text": "Lỗi cú pháp là lỗi do:",
+    "options": [
+     "mạng chậm",
+     "máy hỏng",
+     "viết sai quy tắc ngôn ngữ",
+     "thuật toán sai"
+    ],
+    "answer": 2,
+    "explain": "Syntax error."
+   },
+   {
+    "text": "Lỗi logic là lỗi:",
+    "options": [
+     "máy tắt",
+     "chương trình chạy nhưng cho kết quả sai",
+     "không chạy",
+     "hết điện"
+    ],
+    "answer": 1,
+    "explain": "Logic."
+   },
+   {
+    "text": "Gỡ lỗi (debug) là:",
+    "options": [
+     "in",
+     "xóa chương trình",
+     "viết thêm lỗi",
+     "tìm và sửa lỗi"
+    ],
+    "answer": 3,
+    "explain": "Debugging."
+   },
+   {
+    "text": "Cách gỡ lỗi hiệu quả:",
+    "options": [
+     "bỏ qua",
+     "chạy từng bước, in giá trị",
+     "xóa hết",
+     "chạy ngẫu nhiên"
+    ],
+    "answer": 1,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Lỗi khi chạy chương trình gọi là:",
+    "options": [
+     "lỗi màu",
+     "lỗi thực thi (runtime)",
+     "lỗi in",
+     "lỗi âm"
+    ],
+    "answer": 1,
+    "explain": "Runtime error."
+   },
+   {
+    "text": "Thông báo lỗi giúp:",
+    "options": [
+     "xóa lỗi",
+     "tăng lỗi",
+     "xác định vị trí và nguyên nhân",
+     "quên lỗi"
+    ],
+    "answer": 2,
+    "explain": "Đọc lỗi."
+   },
+   {
+    "text": "Kiểm thử chương trình dùng:",
+    "options": [
+     "nhiều bộ dữ liệu khác nhau",
+     "không dữ liệu",
+     "một dữ liệu",
+     "dữ liệu sai"
+    ],
+    "answer": 0,
+    "explain": "Test."
+   },
+   {
+    "text": "Chú thích (comment) trong code:",
+    "options": [
+     "giúp giải thích, không chạy",
+     "được chạy",
+     "báo lỗi",
+     "xóa lệnh"
+    ],
+    "answer": 0,
+    "explain": "Comment."
+   }
+  ]
+ },
+ {
+  "id": 2620,
+  "subject": "Tin học",
+  "name": "Bài 20. Tin học với nghề nghiệp",
+  "term": 2,
+  "desc": "Chủ đề 6. Hướng nghiệp với tin học",
+  "questions": [
+   {
+    "text": "Nghề thuộc lĩnh vực tin học:",
+    "options": [
+     "lập trình viên",
+     "nông dân",
+     "thợ nề",
+     "giáo viên toán"
+    ],
+    "answer": 0,
+    "explain": "IT."
+   },
+   {
+    "text": "Quản trị mạng là người:",
+    "options": [
+     "lái xe",
+     "quản lí hệ thống mạng",
+     "nấu ăn",
+     "vẽ tranh"
+    ],
+    "answer": 1,
+    "explain": "Network admin."
+   },
+   {
+    "text": "Nhà thiết kế đồ họa dùng:",
+    "options": [
+     "phần mềm xử lí ảnh",
+     "máy cày",
+     "búa",
+     "cưa"
+    ],
+    "answer": 0,
+    "explain": "Graphic designer."
+   },
+   {
+    "text": "Nghề an ninh mạng:",
+    "options": [
+     "dạy nhạc",
+     "bảo vệ hệ thống khỏi tấn công",
+     "bán hàng",
+     "xây nhà"
+    ],
+    "answer": 1,
+    "explain": "Cyber security."
+   },
+   {
+    "text": "Trí tuệ nhân tạo (AI) đang:",
+    "options": [
+     "chỉ trong phim",
+     "không có tác động",
+     "làm mất mọi nghề",
+     "tạo nhiều việc làm mới"
+    ],
+    "answer": 3,
+    "explain": "Xu hướng."
+   },
+   {
+    "text": "Để theo ngành tin học cần:",
+    "options": [
+     "không cần học",
+     "chỉ chơi game",
+     "chỉ thể lực",
+     "tư duy logic, kiên trì"
+    ],
+    "answer": 3,
+    "explain": "Phẩm chất."
+   },
+   {
+    "text": "Tin học được ứng dụng trong:",
+    "options": [
+     "chỉ giải trí",
+     "y tế, giáo dục, kinh doanh",
+     "chỉ quân sự",
+     "không đâu"
+    ],
+    "answer": 1,
+    "explain": "Rộng rãi."
+   },
+   {
+    "text": "Kĩ năng cần có của người làm tin học:",
+    "options": [
+     "học hỏi liên tục",
+     "bỏ cuộc",
+     "không giao tiếp",
+     "ngại thay đổi"
+    ],
+    "answer": 0,
+    "explain": "Kĩ năng."
+   }
+  ]
+ }
+]

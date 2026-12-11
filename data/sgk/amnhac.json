@@ -1,0 +1,1554 @@
+[
+ {
+  "id": 3001,
+  "subject": "Âm nhạc",
+  "name": "Bài 1. Hát: Chào năm học mới. Nghe nhạc: Bay lên nhé nụ cười",
+  "term": 1,
+  "desc": "Chủ đề 1. Chào năm học mới",
+  "questions": [
+   {
+    "text": "Khi hát cần ngồi/đứng với tư thế:",
+    "options": [
+     "cúi gập",
+     "nằm",
+     "khom",
+     "thẳng lưng, thoải mái"
+    ],
+    "answer": 3,
+    "explain": "Tư thế hát."
+   },
+   {
+    "text": "Hít thở khi hát nên:",
+    "options": [
+     "không thở",
+     "nín thở",
+     "thở gấp",
+     "lấy hơi sâu, giữ hơi đều"
+    ],
+    "answer": 3,
+    "explain": "Kĩ thuật hát."
+   },
+   {
+    "text": "Bài hát 'Chào năm học mới' có nội dung:",
+    "options": [
+     "biển đảo",
+     "chào đón năm học mới",
+     "mùa xuân",
+     "tình mẹ"
+    ],
+    "answer": 1,
+    "explain": "Chủ đề."
+   },
+   {
+    "text": "Tính chất bài hát vui tươi thường có tốc độ:",
+    "options": [
+     "rất chậm",
+     "dừng",
+     "nhanh vừa, rộn ràng",
+     "không đều"
+    ],
+    "answer": 2,
+    "explain": "Tốc độ."
+   },
+   {
+    "text": "Nghe nhạc cần:",
+    "options": [
+     "nói chuyện",
+     "ngủ",
+     "tập trung, cảm nhận giai điệu",
+     "chơi"
+    ],
+    "answer": 2,
+    "explain": "Thái độ."
+   },
+   {
+    "text": "Giai điệu là:",
+    "options": [
+     "chuỗi âm thanh cao thấp, dài ngắn",
+     "lời bài hát",
+     "nhạc cụ",
+     "nhịp"
+    ],
+    "answer": 0,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Thể hiện bài hát cần:",
+    "options": [
+     "hát to",
+     "đúng cao độ, trường độ, sắc thái",
+     "hát nhỏ",
+     "tùy"
+    ],
+    "answer": 1,
+    "explain": "Yêu cầu."
+   },
+   {
+    "text": "Hát tập thể cần:",
+    "options": [
+     "mỗi người một kiểu",
+     "to nhất",
+     "chậm",
+     "đồng đều, lắng nghe nhau"
+    ],
+    "answer": 3,
+    "explain": "Hợp tác."
+   }
+  ]
+ },
+ {
+  "id": 3002,
+  "subject": "Âm nhạc",
+  "name": "Bài 2. Gam trưởng, giọng trưởng, giọng Đô trưởng. Bài đọc nhạc số 1",
+  "term": 1,
+  "desc": "Chủ đề 1. Chào năm học mới",
+  "questions": [
+   {
+    "text": "Gam trưởng gồm mấy bậc?",
+    "options": [
+     "8 chỉ",
+     "5",
+     "12",
+     "7"
+    ],
+    "answer": 3,
+    "explain": "7 âm."
+   },
+   {
+    "text": "Gam Đô trưởng không có:",
+    "options": [
+     "dấu hóa",
+     "nốt Rê",
+     "nốt Sol",
+     "nốt Đô"
+    ],
+    "answer": 0,
+    "explain": "Không dấu hóa."
+   },
+   {
+    "text": "Nốt chủ âm của giọng Đô trưởng là:",
+    "options": [
+     "Đô",
+     "Mi",
+     "Fa",
+     "Rê"
+    ],
+    "answer": 0,
+    "explain": "Chủ âm."
+   },
+   {
+    "text": "Gam trưởng có cấu trúc quãng:",
+    "options": [
+     "nửa cung",
+     "toàn nửa cung",
+     "toàn cung",
+     "cung – cung – nửa cung – cung – cung – cung – nửa cung"
+    ],
+    "answer": 3,
+    "explain": "Cấu trúc."
+   },
+   {
+    "text": "Các bậc gam Đô trưởng:",
+    "options": [
+     "Si Đô",
+     "La Si Đô",
+     "Đô Đô Đô",
+     "Đô Rê Mi Fa Sol La Si"
+    ],
+    "answer": 3,
+    "explain": "Thứ tự."
+   },
+   {
+    "text": "Khuông nhạc có:",
+    "options": [
+     "5 dòng kẻ",
+     "7",
+     "3",
+     "10"
+    ],
+    "answer": 0,
+    "explain": "Khuông."
+   },
+   {
+    "text": "Khóa Sol đặt ở:",
+    "options": [
+     "không",
+     "dòng kẻ thứ 2",
+     "dòng 1",
+     "dòng 5"
+    ],
+    "answer": 1,
+    "explain": "Khóa."
+   },
+   {
+    "text": "Đọc nhạc cần:",
+    "options": [
+     "đúng cao độ và trường độ",
+     "to",
+     "tùy",
+     "nhanh"
+    ],
+    "answer": 0,
+    "explain": "Yêu cầu."
+   }
+  ]
+ },
+ {
+  "id": 3003,
+  "subject": "Âm nhạc",
+  "name": "Bài 3. Hát: Việt Nam ơi. Nghe nhạc: Ngàn ước mơ Việt Nam",
+  "term": 1,
+  "desc": "Chủ đề 2. Tôi yêu Việt Nam",
+  "questions": [
+   {
+    "text": "Bài hát 'Việt Nam ơi' thể hiện:",
+    "options": [
+     "đồ chơi",
+     "tình bạn",
+     "tình yêu quê hương đất nước",
+     "mùa hè"
+    ],
+    "answer": 2,
+    "explain": "Nội dung."
+   },
+   {
+    "text": "Hát thể hiện tình cảm cần:",
+    "options": [
+     "gắt",
+     "buồn",
+     "không",
+     "sắc thái tha thiết, trong sáng"
+    ],
+    "answer": 3,
+    "explain": "Sắc thái."
+   },
+   {
+    "text": "Dân tộc Việt Nam có bao nhiêu dân tộc?",
+    "options": [
+     "24",
+     "54",
+     "100",
+     "10"
+    ],
+    "answer": 1,
+    "explain": "Kiến thức."
+   },
+   {
+    "text": "Nghe nhạc, ta chú ý:",
+    "options": [
+     "giá",
+     "mùi",
+     "màu",
+     "giai điệu, nhịp điệu, nhạc cụ"
+    ],
+    "answer": 3,
+    "explain": "Thưởng thức."
+   },
+   {
+    "text": "Ca khúc là:",
+    "options": [
+     "nhạc cụ",
+     "nhạc không lời",
+     "vũ",
+     "tác phẩm cho giọng hát"
+    ],
+    "answer": 3,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Hát đúng nhịp là hát:",
+    "options": [
+     "chậm",
+     "tùy ý",
+     "nhanh",
+     "theo phách của bài"
+    ],
+    "answer": 3,
+    "explain": "Nhịp."
+   },
+   {
+    "text": "Chủ đề 'Tôi yêu Việt Nam' giúp:",
+    "options": [
+     "quên",
+     "bồi dưỡng lòng yêu nước",
+     "chán",
+     "buồn"
+    ],
+    "answer": 1,
+    "explain": "Giáo dục."
+   },
+   {
+    "text": "Biểu diễn bài hát cần:",
+    "options": [
+     "lo sợ",
+     "thái độ nghiêm túc, tự tin",
+     "ồn",
+     "hời hợt"
+    ],
+    "answer": 1,
+    "explain": "Biểu diễn."
+   }
+  ]
+ },
+ {
+  "id": 3004,
+  "subject": "Âm nhạc",
+  "name": "Bài 4. Nhạc cụ Recorder hoặc kèn phím. Dân ca Quan họ Bắc Ninh",
+  "term": 1,
+  "desc": "Chủ đề 2. Tôi yêu Việt Nam",
+  "questions": [
+   {
+    "text": "Quan họ là dân ca của:",
+    "options": [
+     "Tây Nguyên",
+     "Bắc Ninh",
+     "Nam Bộ",
+     "Huế"
+    ],
+    "answer": 1,
+    "explain": "Vùng."
+   },
+   {
+    "text": "Quan họ được UNESCO ghi danh năm:",
+    "options": [
+     "2000",
+     "2020",
+     "1990",
+     "2009"
+    ],
+    "answer": 3,
+    "explain": "Di sản."
+   },
+   {
+    "text": "Hát quan họ thường có:",
+    "options": [
+     "rap",
+     "liền anh, liền chị",
+     "nhạc cụ điện",
+     "một người"
+    ],
+    "answer": 1,
+    "explain": "Hình thức."
+   },
+   {
+    "text": "Recorder là:",
+    "options": [
+     "trống",
+     "kèn đồng",
+     "đàn",
+     "sáo dọc"
+    ],
+    "answer": 3,
+    "explain": "Nhạc cụ."
+   },
+   {
+    "text": "Kèn phím thổi bằng:",
+    "options": [
+     "gảy",
+     "hơi thổi và bấm phím",
+     "gõ",
+     "hát"
+    ],
+    "answer": 1,
+    "explain": "Cách chơi."
+   },
+   {
+    "text": "Khi thổi Recorder cần:",
+    "options": [
+     "mạnh",
+     "thổi nhẹ, đều",
+     "nghiêng",
+     "không"
+    ],
+    "answer": 1,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Nhạc cụ thuộc bộ hơi:",
+    "options": [
+     "sáo, kèn",
+     "trống",
+     "đàn bầu",
+     "đàn tranh"
+    ],
+    "answer": 0,
+    "explain": "Phân loại."
+   },
+   {
+    "text": "Trang phục quan họ nam nữ nổi tiếng:",
+    "options": [
+     "quần soóc",
+     "vest",
+     "áo mớ ba mớ bảy, nón quai thao",
+     "áo phông"
+    ],
+    "answer": 2,
+    "explain": "Trang phục."
+   }
+  ]
+ },
+ {
+  "id": 3005,
+  "subject": "Âm nhạc",
+  "name": "Bài 5. Hát: Ngàn ước mơ Việt Nam. Thể loại hợp xướng",
+  "term": 1,
+  "desc": "Chủ đề 3. Hòa ca",
+  "questions": [
+   {
+    "text": "Hợp xướng là hình thức:",
+    "options": [
+     "nhiều người hát bè",
+     "múa",
+     "nhạc cụ",
+     "một người hát"
+    ],
+    "answer": 0,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Các bè thường gặp:",
+    "options": [
+     "A B C",
+     "đỏ xanh",
+     "soprano, alto, tenor, bass",
+     "1 2 3"
+    ],
+    "answer": 2,
+    "explain": "Bè."
+   },
+   {
+    "text": "Bè cao nhất của giọng nữ:",
+    "options": [
+     "tenor",
+     "bass",
+     "alto",
+     "soprano"
+    ],
+    "answer": 3,
+    "explain": "Bè."
+   },
+   {
+    "text": "Bè trầm của giọng nam:",
+    "options": [
+     "tenor",
+     "bass",
+     "soprano",
+     "alto"
+    ],
+    "answer": 1,
+    "explain": "Bè."
+   },
+   {
+    "text": "Hát hòa giọng cần:",
+    "options": [
+     "nghe nhau, đồng đều",
+     "to",
+     "nhanh",
+     "nhỏ"
+    ],
+    "answer": 0,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Người chỉ huy dàn hợp xướng gọi là:",
+    "options": [
+     "ca sĩ",
+     "người dẫn",
+     "nhạc trưởng",
+     "thợ"
+    ],
+    "answer": 2,
+    "explain": "Vai trò."
+   },
+   {
+    "text": "Hợp xướng có thể:",
+    "options": [
+     "chỉ trống",
+     "luôn có",
+     "có hoặc không có nhạc đệm",
+     "luôn không"
+    ],
+    "answer": 2,
+    "explain": "Hình thức."
+   },
+   {
+    "text": "Ý nghĩa của hòa ca:",
+    "options": [
+     "im",
+     "đoàn kết, cùng chung mục tiêu",
+     "tách",
+     "cạnh tranh"
+    ],
+    "answer": 1,
+    "explain": "Ý nghĩa."
+   }
+  ]
+ },
+ {
+  "id": 3006,
+  "subject": "Âm nhạc",
+  "name": "Bài 6. Nhịp 3/8. Bài đọc nhạc số 2",
+  "term": 1,
+  "desc": "Chủ đề 3. Hòa ca",
+  "questions": [
+   {
+    "text": "Nhịp 3/8 có mỗi nhịp:",
+    "options": [
+     "3 phách, mỗi phách một móc đơn",
+     "8 phách",
+     "2 phách",
+     "3 nốt tròn"
+    ],
+    "answer": 0,
+    "explain": "Số chỉ nhịp."
+   },
+   {
+    "text": "Số 8 ở dưới trong nhịp 3/8 chỉ:",
+    "options": [
+     "nốt trắng",
+     "nốt móc đơn là một phách",
+     "nốt đen",
+     "nốt tròn"
+    ],
+    "answer": 1,
+    "explain": "Mẫu số."
+   },
+   {
+    "text": "Phách mạnh trong nhịp 3/8 là:",
+    "options": [
+     "phách 2",
+     "phách 3",
+     "tất cả",
+     "phách đầu"
+    ],
+    "answer": 3,
+    "explain": "Mạnh nhẹ."
+   },
+   {
+    "text": "Vạch nhịp dùng để:",
+    "options": [
+     "mở đầu",
+     "chia nhịp",
+     "trang trí",
+     "kết thúc bài"
+    ],
+    "answer": 1,
+    "explain": "Kí hiệu."
+   },
+   {
+    "text": "Đọc nhạc kết hợp gõ phách:",
+    "options": [
+     "rối",
+     "chậm",
+     "khó",
+     "giúp đọc đúng nhịp"
+    ],
+    "answer": 3,
+    "explain": "Kĩ năng."
+   },
+   {
+    "text": "Nốt móc đơn có trường độ:",
+    "options": [
+     "1 nốt đen",
+     "2 nốt đen",
+     "1/2 nốt đen",
+     "4 nốt đen"
+    ],
+    "answer": 2,
+    "explain": "Trường độ."
+   },
+   {
+    "text": "Nhịp 3/8 có tính chất:",
+    "options": [
+     "hành khúc",
+     "nhẹ nhàng, uyển chuyển",
+     "mạnh",
+     "không"
+    ],
+    "answer": 1,
+    "explain": "Tính chất."
+   },
+   {
+    "text": "Dấu lặng là kí hiệu:",
+    "options": [
+     "nghỉ",
+     "nhanh",
+     "hát to",
+     "chậm"
+    ],
+    "answer": 0,
+    "explain": "Kí hiệu."
+   }
+  ]
+ },
+ {
+  "id": 3007,
+  "subject": "Âm nhạc",
+  "name": "Bài 7. Hát: Nơi ấy Trường Sa. Nghe nhạc: Nơi đảo xa",
+  "term": 1,
+  "desc": "Chủ đề 4. Biển đảo quê hương",
+  "questions": [
+   {
+    "text": "Trường Sa là:",
+    "options": [
+     "quần đảo của Việt Nam",
+     "núi",
+     "thành phố",
+     "hồ"
+    ],
+    "answer": 0,
+    "explain": "Địa lí."
+   },
+   {
+    "text": "Bài hát về biển đảo giúp:",
+    "options": [
+     "chán",
+     "yêu quý, bảo vệ biển đảo",
+     "sợ",
+     "quên"
+    ],
+    "answer": 1,
+    "explain": "Giáo dục."
+   },
+   {
+    "text": "Hát bài tha thiết cần:",
+    "options": [
+     "thì thầm",
+     "giọng nhẹ nhàng, ấm áp",
+     "hét",
+     "gắt"
+    ],
+    "answer": 1,
+    "explain": "Sắc thái."
+   },
+   {
+    "text": "Nghe nhạc 'Nơi đảo xa' cảm nhận:",
+    "options": [
+     "học",
+     "tình cảm với đảo xa",
+     "thể thao",
+     "tết"
+    ],
+    "answer": 1,
+    "explain": "Cảm thụ."
+   },
+   {
+    "text": "Hát nối tiếp là:",
+    "options": [
+     "im",
+     "người này hát tiếp người kia",
+     "dừng",
+     "hát cùng"
+    ],
+    "answer": 1,
+    "explain": "Hình thức."
+   },
+   {
+    "text": "Giai điệu bài hát về biển thường:",
+    "options": [
+     "ồn",
+     "giật",
+     "chậm quá",
+     "trải dài, nhịp nhàng như sóng"
+    ],
+    "answer": 3,
+    "explain": "Đặc điểm."
+   },
+   {
+    "text": "Cần biết ơn:",
+    "options": [
+     "bạn",
+     "chỉ",
+     "những người lính đảo",
+     "không"
+    ],
+    "answer": 2,
+    "explain": "Giáo dục."
+   },
+   {
+    "text": "Thể hiện bài hát có thể kết hợp:",
+    "options": [
+     "gõ đệm, vận động phụ họa",
+     "không",
+     "ồn",
+     "im"
+    ],
+    "answer": 0,
+    "explain": "Biểu diễn."
+   }
+  ]
+ },
+ {
+  "id": 3008,
+  "subject": "Âm nhạc",
+  "name": "Bài 8. Đàn guitar và ukulele. Recorder hoặc kèn phím",
+  "term": 1,
+  "desc": "Chủ đề 4. Biển đảo quê hương",
+  "questions": [
+   {
+    "text": "Đàn guitar thuộc bộ:",
+    "options": [
+     "dây",
+     "gõ",
+     "điện tử",
+     "hơi"
+    ],
+    "answer": 0,
+    "explain": "Phân loại."
+   },
+   {
+    "text": "Guitar cổ điển thường có mấy dây?",
+    "options": [
+     "6",
+     "3",
+     "4",
+     "8"
+    ],
+    "answer": 0,
+    "explain": "Cấu tạo."
+   },
+   {
+    "text": "Ukulele có mấy dây?",
+    "options": [
+     "4",
+     "3",
+     "6",
+     "8"
+    ],
+    "answer": 0,
+    "explain": "Cấu tạo."
+   },
+   {
+    "text": "Ukulele có nguồn gốc từ:",
+    "options": [
+     "Nga",
+     "Pháp",
+     "Hawaii",
+     "Việt Nam"
+    ],
+    "answer": 2,
+    "explain": "Nguồn gốc."
+   },
+   {
+    "text": "Khi chơi guitar tay phải:",
+    "options": [
+     "không",
+     "gảy hoặc quạt dây",
+     "bấm phím",
+     "giữ"
+    ],
+    "answer": 1,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Tay trái bấm:",
+    "options": [
+     "thân",
+     "cần",
+     "các phím đàn",
+     "dây số"
+    ],
+    "answer": 2,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Đệm hát là:",
+    "options": [
+     "im",
+     "tắt nhạc",
+     "hát to",
+     "chơi nhạc đệm cho giọng hát"
+    ],
+    "answer": 3,
+    "explain": "Công dụng."
+   },
+   {
+    "text": "Để âm chuẩn cần:",
+    "options": [
+     "đập",
+     "ngồi",
+     "không",
+     "lên dây đàn"
+    ],
+    "answer": 3,
+    "explain": "Chỉnh âm."
+   }
+  ]
+ },
+ {
+  "id": 3009,
+  "subject": "Âm nhạc",
+  "name": "Bài 9. Hát: Ngày tết quê em. Nhạc sĩ Trần Hoàn và ca khúc Một mùa xuân nho nhỏ",
+  "term": 2,
+  "desc": "Chủ đề 5. Chào xuân",
+  "questions": [
+   {
+    "text": "Bài hát 'Ngày tết quê em' nói về:",
+    "options": [
+     "trường",
+     "biển",
+     "không khí Tết quê hương",
+     "mùa hè"
+    ],
+    "answer": 2,
+    "explain": "Nội dung."
+   },
+   {
+    "text": "Ca khúc 'Một mùa xuân nho nhỏ' có lời thơ của:",
+    "options": [
+     "Tố Hữu",
+     "Huy Cận",
+     "Thanh Hải",
+     "Xuân Diệu"
+    ],
+    "answer": 2,
+    "explain": "Thơ."
+   },
+   {
+    "text": "Nhạc sĩ Trần Hoàn nổi tiếng với:",
+    "options": [
+     "nhạc điện tử",
+     "nhạc về Hà Nội và cách mạng",
+     "nhạc ngoại",
+     "nhạc rock"
+    ],
+    "answer": 1,
+    "explain": "Tác giả."
+   },
+   {
+    "text": "Hát mừng xuân cần:",
+    "options": [
+     "vui tươi, rộn ràng",
+     "buồn",
+     "im",
+     "gắt"
+    ],
+    "answer": 0,
+    "explain": "Sắc thái."
+   },
+   {
+    "text": "Tết Nguyên đán còn gọi là:",
+    "options": [
+     "Tết Tây",
+     "Tết cổ truyền",
+     "Tết thiếu nhi",
+     "Tết Trung thu"
+    ],
+    "answer": 1,
+    "explain": "Văn hóa."
+   },
+   {
+    "text": "Hình ảnh mùa xuân trong bài:",
+    "options": [
+     "hoa, chim, bánh chưng",
+     "bão",
+     "tuyết",
+     "sa mạc"
+    ],
+    "answer": 0,
+    "explain": "Hình ảnh."
+   },
+   {
+    "text": "Nghe nhạc để:",
+    "options": [
+     "nghỉ",
+     "tránh",
+     "quên",
+     "cảm thụ cái đẹp"
+    ],
+    "answer": 3,
+    "explain": "Mục đích."
+   },
+   {
+    "text": "Tác giả nhạc là người:",
+    "options": [
+     "bán",
+     "hát",
+     "nghe",
+     "viết giai điệu"
+    ],
+    "answer": 3,
+    "explain": "Vai trò."
+   }
+  ]
+ },
+ {
+  "id": 3010,
+  "subject": "Âm nhạc",
+  "name": "Bài 10. Nhịp 6/8. Bài đọc nhạc số 3",
+  "term": 2,
+  "desc": "Chủ đề 5. Chào xuân",
+  "questions": [
+   {
+    "text": "Nhịp 6/8 có mỗi nhịp:",
+    "options": [
+     "6 phách đen",
+     "3 phách",
+     "8 phách",
+     "6 móc đơn, chia 2 phách"
+    ],
+    "answer": 3,
+    "explain": "Số chỉ nhịp."
+   },
+   {
+    "text": "Nhịp 6/8 thường có mấy phách chính?",
+    "options": [
+     "2",
+     "6",
+     "4",
+     "3"
+    ],
+    "answer": 0,
+    "explain": "Chia nhóm 3."
+   },
+   {
+    "text": "Nhóm 3 móc đơn tạo:",
+    "options": [
+     "không",
+     "một nhịp",
+     "một phách",
+     "hai nhịp"
+    ],
+    "answer": 2,
+    "explain": "Nhóm."
+   },
+   {
+    "text": "Phách mạnh của 6/8 là:",
+    "options": [
+     "phách 2",
+     "cả",
+     "phách 1",
+     "không"
+    ],
+    "answer": 2,
+    "explain": "Mạnh."
+   },
+   {
+    "text": "Nhịp 6/8 có tính chất:",
+    "options": [
+     "cứng",
+     "dừng",
+     "đều như hành khúc",
+     "nhún nhảy, uyển chuyển"
+    ],
+    "answer": 3,
+    "explain": "Tính chất."
+   },
+   {
+    "text": "Đọc nhạc nhịp 6/8 cần:",
+    "options": [
+     "chỉ gõ",
+     "không",
+     "đếm 1-2-3, 4-5-6",
+     "đếm 1-2"
+    ],
+    "answer": 2,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Số 6 trên chỉ:",
+    "options": [
+     "số móc đơn trong nhịp",
+     "số phách",
+     "số nốt tròn",
+     "số bài"
+    ],
+    "answer": 0,
+    "explain": "Kí hiệu."
+   },
+   {
+    "text": "Gõ phách khi đọc nhạc giúp:",
+    "options": [
+     "chậm",
+     "giữ nhịp ổn định",
+     "khó",
+     "rối"
+    ],
+    "answer": 1,
+    "explain": "Lợi ích."
+   }
+  ]
+ },
+ {
+  "id": 3011,
+  "subject": "Âm nhạc",
+  "name": "Bài 11. Hát: Hát lên cho ngày mai. Nghe nhạc: Trở về Surriento",
+  "term": 2,
+  "desc": "Chủ đề 6. Âm nhạc nước ngoài",
+  "questions": [
+   {
+    "text": "'Trở về Surriento' là ca khúc của nước:",
+    "options": [
+     "Pháp",
+     "Mỹ",
+     "Ý",
+     "Nga"
+    ],
+    "answer": 2,
+    "explain": "Nguồn gốc."
+   },
+   {
+    "text": "Surriento là:",
+    "options": [
+     "nhạc sĩ",
+     "thành phố ở Ý",
+     "nhạc cụ",
+     "bài hát Mỹ"
+    ],
+    "answer": 1,
+    "explain": "Địa danh."
+   },
+   {
+    "text": "Bài hát nước ngoài giúp:",
+    "options": [
+     "mở rộng hiểu biết văn hóa",
+     "khó",
+     "quên",
+     "chán"
+    ],
+    "answer": 0,
+    "explain": "Ý nghĩa."
+   },
+   {
+    "text": "Khi hát bài hát nước ngoài cần:",
+    "options": [
+     "không",
+     "to",
+     "phát âm lời đúng",
+     "tùy"
+    ],
+    "answer": 2,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Nghe nhạc nước ngoài cảm nhận:",
+    "options": [
+     "khó",
+     "giống",
+     "phong cách khác biệt",
+     "không"
+    ],
+    "answer": 2,
+    "explain": "Cảm thụ."
+   },
+   {
+    "text": "Recorder thuộc bộ:",
+    "options": [
+     "điện",
+     "gõ",
+     "dây",
+     "hơi"
+    ],
+    "answer": 3,
+    "explain": "Phân loại."
+   },
+   {
+    "text": "'Hát lên cho ngày mai' mang thông điệp:",
+    "options": [
+     "buồn",
+     "im",
+     "lạc quan, hướng tới tương lai",
+     "chán"
+    ],
+    "answer": 2,
+    "explain": "Nội dung."
+   },
+   {
+    "text": "Hát cần giữ:",
+    "options": [
+     "nín",
+     "ồn",
+     "chậm",
+     "hơi thở, giọng ổn định"
+    ],
+    "answer": 3,
+    "explain": "Kĩ thuật."
+   }
+  ]
+ },
+ {
+  "id": 3012,
+  "subject": "Âm nhạc",
+  "name": "Bài 12. Gam thứ, giọng thứ, giọng La thứ. Bài đọc nhạc số 4",
+  "term": 2,
+  "desc": "Chủ đề 6. Âm nhạc nước ngoài",
+  "questions": [
+   {
+    "text": "Giọng La thứ không có:",
+    "options": [
+     "chủ âm",
+     "gam",
+     "dấu hóa ở hóa biểu",
+     "nốt La"
+    ],
+    "answer": 2,
+    "explain": "Hóa biểu."
+   },
+   {
+    "text": "Chủ âm của giọng La thứ là:",
+    "options": [
+     "La",
+     "Đô",
+     "Rê",
+     "Mi"
+    ],
+    "answer": 0,
+    "explain": "Chủ âm."
+   },
+   {
+    "text": "Gam thứ có tính chất:",
+    "options": [
+     "dữ dội",
+     "buồn, trầm lắng",
+     "vui",
+     "hùng"
+    ],
+    "answer": 1,
+    "explain": "Tính chất."
+   },
+   {
+    "text": "Gam La thứ tự nhiên gồm:",
+    "options": [
+     "La Si Đô Rê Mi Fa Sol",
+     "La Đô",
+     "Si Mi",
+     "Đô Rê Mi"
+    ],
+    "answer": 0,
+    "explain": "Các bậc."
+   },
+   {
+    "text": "Giọng thứ và giọng trưởng khác ở:",
+    "options": [
+     "giá",
+     "màu",
+     "âm sắc và cấu trúc quãng",
+     "tên"
+    ],
+    "answer": 2,
+    "explain": "So sánh."
+   },
+   {
+    "text": "Giọng La thứ song song với:",
+    "options": [
+     "Fa trưởng",
+     "Mi trưởng",
+     "Đô trưởng",
+     "Rê trưởng"
+    ],
+    "answer": 2,
+    "explain": "Song song."
+   },
+   {
+    "text": "Khi đọc nhạc nên:",
+    "options": [
+     "xác định giọng, nhịp trước",
+     "bỏ qua",
+     "đọc ngay",
+     "đoán"
+    ],
+    "answer": 0,
+    "explain": "Chuẩn bị."
+   },
+   {
+    "text": "Đọc nhạc bằng:",
+    "options": [
+     "không",
+     "chỉ nhịp",
+     "chỉ lời",
+     "tên nốt kết hợp gõ phách"
+    ],
+    "answer": 3,
+    "explain": "Kĩ thuật."
+   }
+  ]
+ },
+ {
+  "id": 3013,
+  "subject": "Âm nhạc",
+  "name": "Bài 13. Hát: Soi bóng bên hồ. Đàn nguyệt và đàn tính",
+  "term": 2,
+  "desc": "Chủ đề 7. Giai điệu quê hương",
+  "questions": [
+   {
+    "text": "Đàn nguyệt còn gọi là:",
+    "options": [
+     "đàn bầu",
+     "đàn kìm",
+     "đàn tranh",
+     "đàn nhị"
+    ],
+    "answer": 1,
+    "explain": "Nhạc cụ."
+   },
+   {
+    "text": "Đàn nguyệt có thùng đàn hình:",
+    "options": [
+     "vuông",
+     "chữ nhật",
+     "tam giác",
+     "tròn như mặt trăng"
+    ],
+    "answer": 3,
+    "explain": "Cấu tạo."
+   },
+   {
+    "text": "Đàn tính là nhạc cụ của dân tộc:",
+    "options": [
+     "Tày, Nùng, Thái",
+     "Hoa",
+     "Kinh",
+     "Chăm"
+    ],
+    "answer": 0,
+    "explain": "Dân tộc."
+   },
+   {
+    "text": "Đàn nguyệt thuộc bộ:",
+    "options": [
+     "gõ",
+     "hơi",
+     "điện",
+     "dây gảy"
+    ],
+    "answer": 3,
+    "explain": "Phân loại."
+   },
+   {
+    "text": "Hát bài dân ca/giai điệu quê hương cần:",
+    "options": [
+     "mềm mại, tình cảm",
+     "to",
+     "nhanh",
+     "gắt"
+    ],
+    "answer": 0,
+    "explain": "Sắc thái."
+   },
+   {
+    "text": "Tính chất giai điệu quê hương:",
+    "options": [
+     "ồn",
+     "mộc mạc, gần gũi",
+     "rối",
+     "lạ"
+    ],
+    "answer": 1,
+    "explain": "Tính chất."
+   },
+   {
+    "text": "Đàn tính dùng trong:",
+    "options": [
+     "opera",
+     "rock",
+     "jazz",
+     "hát then"
+    ],
+    "answer": 3,
+    "explain": "Nghệ thuật."
+   },
+   {
+    "text": "Giữ gìn nhạc cụ dân tộc là:",
+    "options": [
+     "không cần",
+     "bỏ",
+     "bảo tồn văn hóa",
+     "bán"
+    ],
+    "answer": 2,
+    "explain": "Ý nghĩa."
+   }
+  ]
+ },
+ {
+  "id": 3014,
+  "subject": "Âm nhạc",
+  "name": "Bài 14. Đảo phách. Bài đọc nhạc số 5",
+  "term": 2,
+  "desc": "Chủ đề 7. Giai điệu quê hương",
+  "questions": [
+   {
+    "text": "Đảo phách là hiện tượng:",
+    "options": [
+     "đảo nốt",
+     "đảo giọng",
+     "đảo lời",
+     "chuyển trọng âm từ phách mạnh sang phách yếu"
+    ],
+    "answer": 3,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Đảo phách tạo cảm giác:",
+    "options": [
+     "đều",
+     "buồn",
+     "sôi nổi, bất ngờ",
+     "chậm"
+    ],
+    "answer": 2,
+    "explain": "Hiệu quả."
+   },
+   {
+    "text": "Thường thấy đảo phách trong:",
+    "options": [
+     "chỉ nhạc cổ",
+     "chỉ opera",
+     "nhạc nhẹ, nhạc dân gian",
+     "không"
+    ],
+    "answer": 2,
+    "explain": "Ví dụ."
+   },
+   {
+    "text": "Đọc nhạc có đảo phách cần:",
+    "options": [
+     "gõ phách chính xác",
+     "bỏ",
+     "chậm",
+     "nhanh"
+    ],
+    "answer": 0,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Nốt nối (dấu nối) dùng để:",
+    "options": [
+     "cao độ",
+     "kéo dài trường độ",
+     "nghỉ",
+     "đổi giọng"
+    ],
+    "answer": 1,
+    "explain": "Kí hiệu."
+   },
+   {
+    "text": "Dấu chấm dôi làm tăng nốt:",
+    "options": [
+     "gấp đôi",
+     "một nửa trường độ",
+     "gấp ba",
+     "không"
+    ],
+    "answer": 1,
+    "explain": "Kí hiệu."
+   },
+   {
+    "text": "Phách mạnh thường ở:",
+    "options": [
+     "không",
+     "cuối",
+     "phách đầu mỗi nhịp",
+     "giữa"
+    ],
+    "answer": 2,
+    "explain": "Mạnh nhẹ."
+   },
+   {
+    "text": "Luyện tập đảo phách bằng cách:",
+    "options": [
+     "nhảy",
+     "im",
+     "nói",
+     "vỗ tay theo phách"
+    ],
+    "answer": 3,
+    "explain": "Luyện."
+   }
+  ]
+ },
+ {
+  "id": 3015,
+  "subject": "Âm nhạc",
+  "name": "Bài 15. Nghe nhạc: Xôn xao mùa hè. Nhạc sĩ Frederic Chopin và Khúc tùy hứng giọng Đô thăng thứ",
+  "term": 2,
+  "desc": "Chủ đề 8. Nhịp điệu mùa hè",
+  "questions": [
+   {
+    "text": "Frederic Chopin là nhà soạn nhạc nước:",
+    "options": [
+     "Ba Lan",
+     "Đức",
+     "Anh",
+     "Ý"
+    ],
+    "answer": 0,
+    "explain": "Nhạc sĩ."
+   },
+   {
+    "text": "Chopin nổi tiếng với nhạc cụ:",
+    "options": [
+     "piano",
+     "trống",
+     "kèn",
+     "sáo"
+    ],
+    "answer": 0,
+    "explain": "Sở trường."
+   },
+   {
+    "text": "Khúc tùy hứng (Fantaisie-Impromptu) thể hiện:",
+    "options": [
+     "sự ngẫu hứng, linh hoạt",
+     "opera",
+     "cứng nhắc",
+     "hành khúc"
+    ],
+    "answer": 0,
+    "explain": "Thể loại."
+   },
+   {
+    "text": "Piano thuộc bộ:",
+    "options": [
+     "phím/dây",
+     "điện",
+     "gõ",
+     "hơi"
+    ],
+    "answer": 0,
+    "explain": "Phân loại."
+   },
+   {
+    "text": "Chopin sống ở thế kỉ:",
+    "options": [
+     "XIX",
+     "XVII",
+     "XV",
+     "XXI"
+    ],
+    "answer": 0,
+    "explain": "Thời kì."
+   },
+   {
+    "text": "Nghe nhạc cổ điển cần:",
+    "options": [
+     "nhảy",
+     "yên tĩnh, tập trung",
+     "ồn",
+     "nói"
+    ],
+    "answer": 1,
+    "explain": "Thái độ."
+   },
+   {
+    "text": "'Xôn xao mùa hè' gợi cảm giác:",
+    "options": [
+     "lạnh",
+     "buồn",
+     "vui tươi, sôi nổi",
+     "tĩnh"
+    ],
+    "answer": 2,
+    "explain": "Cảm thụ."
+   },
+   {
+    "text": "Chopin được gọi là:",
+    "options": [
+     "thánh sáo",
+     "nhà thơ của cây đàn piano",
+     "vua nhạc rock",
+     "cha đẻ opera"
+    ],
+    "answer": 1,
+    "explain": "Danh xưng."
+   }
+  ]
+ },
+ {
+  "id": 3016,
+  "subject": "Âm nhạc",
+  "name": "Bài 16. Recorder hoặc kèn phím. Tổng kết",
+  "term": 2,
+  "desc": "Chủ đề 8. Nhịp điệu mùa hè",
+  "questions": [
+   {
+    "text": "Khi thổi sáo Recorder bấm lỗ bằng:",
+    "options": [
+     "lòng bàn tay",
+     "khuỷu",
+     "cổ tay",
+     "đầu ngón tay"
+    ],
+    "answer": 3,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Để âm không bị rè cần:",
+    "options": [
+     "thổi nhẹ, đều",
+     "nhanh",
+     "mạnh",
+     "giật"
+    ],
+    "answer": 0,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Bảo quản nhạc cụ cần:",
+    "options": [
+     "phơi nắng",
+     "ném",
+     "lau sạch, cất nơi khô ráo",
+     "nước"
+    ],
+    "answer": 2,
+    "explain": "Bảo quản."
+   },
+   {
+    "text": "Biểu diễn nhóm cần:",
+    "options": [
+     "ồn",
+     "chậm",
+     "mỗi người một kiểu",
+     "phối hợp nhịp nhàng"
+    ],
+    "answer": 3,
+    "explain": "Hợp tác."
+   },
+   {
+    "text": "Trước biểu diễn cần:",
+    "options": [
+     "luyện tập kĩ",
+     "ngủ",
+     "không",
+     "ăn"
+    ],
+    "answer": 0,
+    "explain": "Chuẩn bị."
+   },
+   {
+    "text": "Thái độ khi nghe biểu diễn:",
+    "options": [
+     "chơi",
+     "nói chuyện",
+     "lắng nghe, vỗ tay cổ vũ",
+     "về"
+    ],
+    "answer": 2,
+    "explain": "Văn hóa."
+   },
+   {
+    "text": "Âm nhạc mang lại:",
+    "options": [
+     "căng thẳng",
+     "niềm vui, cân bằng cảm xúc",
+     "không",
+     "buồn"
+    ],
+    "answer": 1,
+    "explain": "Lợi ích."
+   },
+   {
+    "text": "Ôn tập kiến thức nên:",
+    "options": [
+     "chép",
+     "hệ thống hóa nội dung đã học",
+     "bỏ",
+     "quên"
+    ],
+    "answer": 1,
+    "explain": "Ôn."
+   }
+  ]
+ }
+]

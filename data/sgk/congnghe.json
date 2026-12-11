@@ -1,0 +1,1748 @@
+[
+ {
+  "id": 2701,
+  "subject": "Công nghệ",
+  "name": "Bài 1. Một số tiêu chuẩn trình bày bản vẽ kĩ thuật",
+  "term": 1,
+  "desc": "Chương 1. Vẽ kĩ thuật",
+  "questions": [
+   {
+    "text": "Khổ giấy A4 có kích thước:",
+    "options": [
+     "420 × 594 mm",
+     "297 × 420 mm",
+     "210 × 297 mm",
+     "148 × 210 mm"
+    ],
+    "answer": 2,
+    "explain": "TCVN."
+   },
+   {
+    "text": "Nét liền đậm dùng để vẽ:",
+    "options": [
+     "đường tâm",
+     "đường gạch gạch",
+     "đường kích thước",
+     "đường bao thấy"
+    ],
+    "answer": 3,
+    "explain": "Nét cơ bản."
+   },
+   {
+    "text": "Nét đứt mảnh dùng để vẽ:",
+    "options": [
+     "đường bao thấy",
+     "đường bao khuất",
+     "đường tâm",
+     "đường kích thước"
+    ],
+    "answer": 1,
+    "explain": "Đường khuất."
+   },
+   {
+    "text": "Nét chấm gạch mảnh dùng vẽ:",
+    "options": [
+     "khung tên",
+     "đường kích thước",
+     "đường bao thấy",
+     "đường tâm, trục đối xứng"
+    ],
+    "answer": 3,
+    "explain": "Đường tâm."
+   },
+   {
+    "text": "Đơn vị kích thước ghi trên bản vẽ thường là:",
+    "options": [
+     "mm",
+     "km",
+     "cm luôn",
+     "m"
+    ],
+    "answer": 0,
+    "explain": "Không ghi đơn vị."
+   },
+   {
+    "text": "Tỉ lệ 1:2 là tỉ lệ:",
+    "options": [
+     "thu nhỏ",
+     "nguyên hình",
+     "phóng to",
+     "không xác định"
+    ],
+    "answer": 0,
+    "explain": "Bản vẽ nhỏ hơn thực."
+   },
+   {
+    "text": "Tỉ lệ 2:1 là tỉ lệ:",
+    "options": [
+     "nguyên hình",
+     "phóng to",
+     "giảm",
+     "thu nhỏ"
+    ],
+    "answer": 1,
+    "explain": "Bản vẽ lớn hơn thực."
+   },
+   {
+    "text": "Khung tên đặt ở:",
+    "options": [
+     "góc phải phía dưới bản vẽ",
+     "ngoài giấy",
+     "giữa",
+     "góc trái trên"
+    ],
+    "answer": 0,
+    "explain": "Quy định."
+   }
+  ]
+ },
+ {
+  "id": 2702,
+  "subject": "Công nghệ",
+  "name": "Bài 2. Hình chiếu vuông góc",
+  "term": 1,
+  "desc": "Chương 1. Vẽ kĩ thuật",
+  "questions": [
+   {
+    "text": "Hình chiếu đứng nhìn từ:",
+    "options": [
+     "trái sang",
+     "trên xuống",
+     "trước ra sau",
+     "dưới lên"
+    ],
+    "answer": 2,
+    "explain": "Mặt chính diện."
+   },
+   {
+    "text": "Hình chiếu bằng nhìn từ:",
+    "options": [
+     "phải sang",
+     "trên xuống",
+     "trái sang",
+     "trước ra sau"
+    ],
+    "answer": 1,
+    "explain": "Hướng nhìn."
+   },
+   {
+    "text": "Hình chiếu cạnh nhìn từ:",
+    "options": [
+     "trên xuống",
+     "dưới lên",
+     "trái sang phải",
+     "trước ra sau"
+    ],
+    "answer": 2,
+    "explain": "Hướng nhìn."
+   },
+   {
+    "text": "Phép chiếu vuông góc có tia chiếu:",
+    "options": [
+     "xiên",
+     "cắt nhau",
+     "song song",
+     "vuông góc với mặt phẳng hình chiếu"
+    ],
+    "answer": 3,
+    "explain": "Đặc điểm."
+   },
+   {
+    "text": "Số hình chiếu cơ bản thường dùng:",
+    "options": [
+     "3",
+     "2",
+     "1",
+     "6"
+    ],
+    "answer": 0,
+    "explain": "Đứng, bằng, cạnh."
+   },
+   {
+    "text": "Hình chiếu đứng và hình chiếu bằng cùng có:",
+    "options": [
+     "chiều sâu",
+     "chiều rộng",
+     "chiều cao",
+     "không cùng"
+    ],
+    "answer": 1,
+    "explain": "Quy tắc."
+   },
+   {
+    "text": "Khối hình hộp chữ nhật có hình chiếu là:",
+    "options": [
+     "hình tròn",
+     "tam giác",
+     "elip",
+     "hình chữ nhật"
+    ],
+    "answer": 3,
+    "explain": "Ví dụ."
+   },
+   {
+    "text": "Mặt phẳng hình chiếu đứng kí hiệu:",
+    "options": [
+     "mặt bằng",
+     "mặt chéo",
+     "P1 hay Vp (mặt phẳng chính diện)",
+     "mặt cạnh"
+    ],
+    "answer": 2,
+    "explain": "Hệ thống."
+   }
+  ]
+ },
+ {
+  "id": 2703,
+  "subject": "Công nghệ",
+  "name": "Bài 3. Bản vẽ chi tiết",
+  "term": 1,
+  "desc": "Chương 1. Vẽ kĩ thuật",
+  "questions": [
+   {
+    "text": "Bản vẽ chi tiết dùng để:",
+    "options": [
+     "lắp ráp sản phẩm",
+     "trang trí",
+     "xây nhà",
+     "chế tạo và kiểm tra chi tiết"
+    ],
+    "answer": 3,
+    "explain": "Mục đích."
+   },
+   {
+    "text": "Nội dung bản vẽ chi tiết gồm:",
+    "options": [
+     "chỉ hình ảnh",
+     "hình biểu diễn, kích thước, yêu cầu kĩ thuật, khung tên",
+     "chỉ chữ",
+     "chỉ màu"
+    ],
+    "answer": 1,
+    "explain": "Gồm các phần."
+   },
+   {
+    "text": "Kích thước trên bản vẽ chi tiết cho biết:",
+    "options": [
+     "độ lớn các phần của chi tiết",
+     "giá",
+     "tên",
+     "màu sắc"
+    ],
+    "answer": 0,
+    "explain": "Kích thước."
+   },
+   {
+    "text": "Yêu cầu kĩ thuật ghi:",
+    "options": [
+     "tên người",
+     "giá bán",
+     "màu sắc đẹp",
+     "dung sai, độ nhám, xử lí nhiệt"
+    ],
+    "answer": 3,
+    "explain": "Yêu cầu."
+   },
+   {
+    "text": "Khung tên ghi:",
+    "options": [
+     "tên chi tiết, vật liệu, tỉ lệ",
+     "số điện thoại",
+     "thời tiết",
+     "giá"
+    ],
+    "answer": 0,
+    "explain": "Thông tin."
+   },
+   {
+    "text": "Đọc bản vẽ chi tiết bắt đầu từ:",
+    "options": [
+     "yêu cầu",
+     "hình",
+     "kích thước",
+     "khung tên"
+    ],
+    "answer": 3,
+    "explain": "Trình tự đọc."
+   },
+   {
+    "text": "Chi tiết là:",
+    "options": [
+     "cả máy",
+     "bản vẽ",
+     "vật liệu",
+     "phần tử nhỏ nhất của sản phẩm, không tháo rời"
+    ],
+    "answer": 3,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Hình biểu diễn gồm:",
+    "options": [
+     "ảnh",
+     "nhạc",
+     "video",
+     "hình chiếu, hình cắt, mặt cắt"
+    ],
+    "answer": 3,
+    "explain": "Các hình."
+   }
+  ]
+ },
+ {
+  "id": 2704,
+  "subject": "Công nghệ",
+  "name": "Bài 4. Bản vẽ lắp",
+  "term": 1,
+  "desc": "Chương 1. Vẽ kĩ thuật",
+  "questions": [
+   {
+    "text": "Bản vẽ lắp diễn tả:",
+    "options": [
+     "hình dạng, kết cấu và vị trí các chi tiết trong sản phẩm",
+     "ngôi nhà",
+     "cây",
+     "từng chi tiết"
+    ],
+    "answer": 0,
+    "explain": "Mục đích."
+   },
+   {
+    "text": "Bản vẽ lắp dùng trong:",
+    "options": [
+     "hội họa",
+     "nấu ăn",
+     "in ấn",
+     "thiết kế, lắp ráp, sử dụng sản phẩm"
+    ],
+    "answer": 3,
+    "explain": "Công dụng."
+   },
+   {
+    "text": "Bảng kê trong bản vẽ lắp ghi:",
+    "options": [
+     "giá",
+     "tên nhà vẽ",
+     "tên gọi, số lượng, vật liệu chi tiết",
+     "thời tiết"
+    ],
+    "answer": 2,
+    "explain": "Chi tiết."
+   },
+   {
+    "text": "Số thứ tự các chi tiết trên bản vẽ lắp được ghi:",
+    "options": [
+     "bằng chữ A",
+     "không ghi",
+     "bằng số trong khung tròn/đường dẫn",
+     "bằng màu"
+    ],
+    "answer": 2,
+    "explain": "Đánh số."
+   },
+   {
+    "text": "Bản vẽ lắp khác bản vẽ chi tiết ở chỗ có:",
+    "options": [
+     "bảng kê và kích thước chung",
+     "nhiều màu",
+     "không hình",
+     "chỉ chữ"
+    ],
+    "answer": 0,
+    "explain": "So sánh."
+   },
+   {
+    "text": "Bước đọc bản vẽ lắp đầu tiên:",
+    "options": [
+     "bỏ qua",
+     "đọc khung tên",
+     "đọc kích thước",
+     "đọc hình"
+    ],
+    "answer": 1,
+    "explain": "Trình tự."
+   },
+   {
+    "text": "Sản phẩm có nhiều chi tiết lắp ghép gọi là:",
+    "options": [
+     "mẫu",
+     "bộ phận/sản phẩm",
+     "chi tiết",
+     "vật liệu"
+    ],
+    "answer": 1,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Kích thước chung cho biết:",
+    "options": [
+     "giá",
+     "mầu",
+     "tên",
+     "kích thước bao ngoài của sản phẩm"
+    ],
+    "answer": 3,
+    "explain": "Chung."
+   }
+  ]
+ },
+ {
+  "id": 2705,
+  "subject": "Công nghệ",
+  "name": "Bài 5. Bản vẽ nhà",
+  "term": 1,
+  "desc": "Chương 1. Vẽ kĩ thuật",
+  "questions": [
+   {
+    "text": "Bản vẽ nhà gồm:",
+    "options": [
+     "chỉ ảnh",
+     "nhạc",
+     "mặt bằng, mặt đứng, mặt cắt",
+     "chỉ chữ"
+    ],
+    "answer": 2,
+    "explain": "Các hình."
+   },
+   {
+    "text": "Mặt bằng nhà thể hiện:",
+    "options": [
+     "bố trí các phòng, cửa",
+     "móng",
+     "chiều cao",
+     "mặt chính"
+    ],
+    "answer": 0,
+    "explain": "Mặt bằng."
+   },
+   {
+    "text": "Mặt đứng thể hiện:",
+    "options": [
+     "điện",
+     "bố trí phòng",
+     "móng",
+     "hình dạng bên ngoài của ngôi nhà"
+    ],
+    "answer": 3,
+    "explain": "Mặt đứng."
+   },
+   {
+    "text": "Mặt cắt thể hiện:",
+    "options": [
+     "điện nước",
+     "các bộ phận bên trong ngôi nhà theo chiều cao",
+     "bố trí cây",
+     "đường đi"
+    ],
+    "answer": 1,
+    "explain": "Mặt cắt."
+   },
+   {
+    "text": "Kí hiệu cửa đi, cửa sổ ghi trên:",
+    "options": [
+     "bìa",
+     "khung tên",
+     "mặt bằng",
+     "tem"
+    ],
+    "answer": 2,
+    "explain": "Quy ước."
+   },
+   {
+    "text": "Đọc bản vẽ nhà bắt đầu từ:",
+    "options": [
+     "kích thước",
+     "khung tên",
+     "hình",
+     "màu"
+    ],
+    "answer": 1,
+    "explain": "Trình tự."
+   },
+   {
+    "text": "Bản vẽ nhà dùng trong:",
+    "options": [
+     "nấu ăn",
+     "thể thao",
+     "học nhạc",
+     "thiết kế và thi công xây dựng"
+    ],
+    "answer": 3,
+    "explain": "Công dụng."
+   },
+   {
+    "text": "Kích thước nhà trên bản vẽ ghi bằng:",
+    "options": [
+     "kg",
+     "mm",
+     "m²",
+     "km"
+    ],
+    "answer": 1,
+    "explain": "Đơn vị."
+   }
+  ]
+ },
+ {
+  "id": 2706,
+  "subject": "Công nghệ",
+  "name": "Bài 6. Vật liệu cơ khí",
+  "term": 1,
+  "desc": "Chương 2. Cơ khí",
+  "questions": [
+   {
+    "text": "Vật liệu kim loại gồm:",
+    "options": [
+     "cao su",
+     "gỗ và nhựa",
+     "kim loại đen và kim loại màu",
+     "chỉ nhựa"
+    ],
+    "answer": 2,
+    "explain": "Phân loại."
+   },
+   {
+    "text": "Thép là hợp kim của sắt với:",
+    "options": [
+     "đồng",
+     "nhôm",
+     "kẽm",
+     "carbon"
+    ],
+    "answer": 3,
+    "explain": "C < 2,14%."
+   },
+   {
+    "text": "Đồng, nhôm thuộc:",
+    "options": [
+     "hợp chất",
+     "kim loại đen",
+     "kim loại màu",
+     "phi kim"
+    ],
+    "answer": 2,
+    "explain": "Kim loại màu."
+   },
+   {
+    "text": "Vật liệu phi kim loại ví dụ:",
+    "options": [
+     "thép",
+     "nhôm",
+     "đồng",
+     "nhựa, cao su"
+    ],
+    "answer": 3,
+    "explain": "Phi kim."
+   },
+   {
+    "text": "Tính chất cơ học của vật liệu gồm:",
+    "options": [
+     "độ bền, độ dẻo, độ cứng",
+     "giá",
+     "mùi",
+     "màu sắc"
+    ],
+    "answer": 0,
+    "explain": "Cơ tính."
+   },
+   {
+    "text": "Chất dẻo dễ:",
+    "options": [
+     "nặng",
+     "gia công, nhẹ, cách điện",
+     "cứng nhất",
+     "dẫn điện"
+    ],
+    "answer": 1,
+    "explain": "Tính chất."
+   },
+   {
+    "text": "Gang chứa carbon:",
+    "options": [
+     "0%",
+     "bằng 1%",
+     "trên 2,14%",
+     "dưới 2%"
+    ],
+    "answer": 2,
+    "explain": "Gang."
+   },
+   {
+    "text": "Tính chất dẫn nhiệt tốt thuộc về:",
+    "options": [
+     "cao su",
+     "kim loại",
+     "nhựa",
+     "gỗ"
+    ],
+    "answer": 1,
+    "explain": "Tính chất."
+   }
+  ]
+ },
+ {
+  "id": 2707,
+  "subject": "Công nghệ",
+  "name": "Bài 7. Truyền và biến đổi chuyển động",
+  "term": 1,
+  "desc": "Chương 2. Cơ khí",
+  "questions": [
+   {
+    "text": "Bộ truyền động đai truyền chuyển động nhờ:",
+    "options": [
+     "lò xo",
+     "xích",
+     "ăn khớp răng",
+     "ma sát giữa đai và bánh đai"
+    ],
+    "answer": 3,
+    "explain": "Đai."
+   },
+   {
+    "text": "Bộ truyền động bánh răng truyền nhờ:",
+    "options": [
+     "ăn khớp của các răng",
+     "dây",
+     "ma sát",
+     "xích"
+    ],
+    "answer": 0,
+    "explain": "Bánh răng."
+   },
+   {
+    "text": "Bộ truyền động xích dùng ở:",
+    "options": [
+     "quạt",
+     "đồng hồ treo",
+     "máy giặt",
+     "xe đạp"
+    ],
+    "answer": 3,
+    "explain": "Ví dụ."
+   },
+   {
+    "text": "Tỉ số truyền i = n2/n1 = D1/D2. Nếu i > 1 là:",
+    "options": [
+     "dừng",
+     "giảm tốc",
+     "không đổi",
+     "tăng tốc"
+    ],
+    "answer": 3,
+    "explain": "Tốc độ."
+   },
+   {
+    "text": "Cơ cấu tay quay – thanh trượt biến:",
+    "options": [
+     "chuyển động quay thành tịnh tiến",
+     "không biến",
+     "dừng",
+     "tịnh tiến thành quay"
+    ],
+    "answer": 0,
+    "explain": "Cơ cấu."
+   },
+   {
+    "text": "Cơ cấu cam biến đổi chuyển động:",
+    "options": [
+     "không",
+     "dừng",
+     "tịnh tiến thành quay",
+     "quay thành tịnh tiến"
+    ],
+    "answer": 3,
+    "explain": "Cam."
+   },
+   {
+    "text": "Bánh đai nhỏ quay nhanh hơn bánh đai lớn khi:",
+    "options": [
+     "không nối",
+     "khác đai",
+     "dừng",
+     "cùng một đai"
+    ],
+    "answer": 3,
+    "explain": "Tốc độ."
+   },
+   {
+    "text": "Truyền động ăn khớp có ưu điểm:",
+    "options": [
+     "ồn lớn",
+     "trượt",
+     "tỉ số truyền chính xác",
+     "mòn nhanh"
+    ],
+    "answer": 2,
+    "explain": "So sánh."
+   }
+  ]
+ },
+ {
+  "id": 2708,
+  "subject": "Công nghệ",
+  "name": "Bài 8. Gia công cơ khí bằng tay",
+  "term": 1,
+  "desc": "Chương 2. Cơ khí",
+  "questions": [
+   {
+    "text": "Dụng cụ cắt kim loại bằng tay:",
+    "options": [
+     "búa",
+     "cưa",
+     "kìm",
+     "thước"
+    ],
+    "answer": 1,
+    "explain": "Cưa."
+   },
+   {
+    "text": "Dũa dùng để:",
+    "options": [
+     "cắt",
+     "làm nhẵn, tạo hình bề mặt kim loại",
+     "đục",
+     "đo"
+    ],
+    "answer": 1,
+    "explain": "Dũa."
+   },
+   {
+    "text": "Dụng cụ đo chiều dài chính xác:",
+    "options": [
+     "kìm",
+     "búa",
+     "cưa",
+     "thước cặp"
+    ],
+    "answer": 3,
+    "explain": "Đo lường."
+   },
+   {
+    "text": "Khi cưa kim loại cần kẹp vật:",
+    "options": [
+     "chắc trên ê tô",
+     "lỏng",
+     "không kẹp",
+     "cầm tay"
+    ],
+    "answer": 0,
+    "explain": "An toàn."
+   },
+   {
+    "text": "Búa dùng để:",
+    "options": [
+     "dũa",
+     "cắt",
+     "đo",
+     "đóng, đập"
+    ],
+    "answer": 3,
+    "explain": "Búa."
+   },
+   {
+    "text": "Khoan dùng để tạo:",
+    "options": [
+     "rãnh",
+     "cạnh",
+     "mặt",
+     "lỗ"
+    ],
+    "answer": 3,
+    "explain": "Khoan."
+   },
+   {
+    "text": "An toàn khi gia công: cần đeo:",
+    "options": [
+     "mũ len",
+     "dép",
+     "kính, găng bảo hộ",
+     "không đeo"
+    ],
+    "answer": 2,
+    "explain": "Bảo hộ."
+   },
+   {
+    "text": "Trước khi cưa cần:",
+    "options": [
+     "gõ búa",
+     "tắt đèn",
+     "đổ nước",
+     "vạch dấu"
+    ],
+    "answer": 3,
+    "explain": "Quy trình."
+   }
+  ]
+ },
+ {
+  "id": 2709,
+  "subject": "Công nghệ",
+  "name": "Bài 9. Ngành nghề trong lĩnh vực cơ khí",
+  "term": 1,
+  "desc": "Chương 2. Cơ khí",
+  "questions": [
+   {
+    "text": "Nghề trong lĩnh vực cơ khí:",
+    "options": [
+     "ca sĩ",
+     "kĩ sư cơ khí, thợ hàn, thợ tiện",
+     "giáo viên văn",
+     "bác sĩ"
+    ],
+    "answer": 1,
+    "explain": "Ngành nghề."
+   },
+   {
+    "text": "Kĩ sư cơ khí thiết kế:",
+    "options": [
+     "thuốc",
+     "tranh",
+     "bài hát",
+     "máy móc, thiết bị"
+    ],
+    "answer": 3,
+    "explain": "Công việc."
+   },
+   {
+    "text": "Thợ hàn nối:",
+    "options": [
+     "vải",
+     "kim loại bằng nhiệt",
+     "chỉ bằng keo",
+     "giấy"
+    ],
+    "answer": 1,
+    "explain": "Hàn."
+   },
+   {
+    "text": "Yêu cầu của nghề cơ khí:",
+    "options": [
+     "chỉ lí thuyết",
+     "kĩ năng, sức khỏe, cẩn thận",
+     "lười",
+     "không cần"
+    ],
+    "answer": 1,
+    "explain": "Phẩm chất."
+   },
+   {
+    "text": "Nơi làm việc của kĩ sư cơ khí:",
+    "options": [
+     "rạp hát",
+     "nhà máy, xưởng",
+     "sân khấu",
+     "trường mẫu giáo"
+    ],
+    "answer": 1,
+    "explain": "Môi trường."
+   },
+   {
+    "text": "Thợ cơ khí sửa chữa:",
+    "options": [
+     "cây",
+     "quần áo",
+     "báo",
+     "máy móc, xe"
+    ],
+    "answer": 3,
+    "explain": "Sửa chữa."
+   },
+   {
+    "text": "Ngành cơ khí đóng vai trò:",
+    "options": [
+     "chỉ phụ",
+     "không quan trọng",
+     "không có",
+     "nền tảng của công nghiệp"
+    ],
+    "answer": 3,
+    "explain": "Vai trò."
+   },
+   {
+    "text": "Để theo ngành cơ khí cần học:",
+    "options": [
+     "chỉ họa",
+     "chỉ nhạc",
+     "chỉ thể dục",
+     "toán, vật lí, kĩ thuật"
+    ],
+    "answer": 3,
+    "explain": "Học tập."
+   }
+  ]
+ },
+ {
+  "id": 2711,
+  "subject": "Công nghệ",
+  "name": "Bài 11. Tai nạn điện",
+  "term": 2,
+  "desc": "Chương 3. An toàn điện",
+  "questions": [
+   {
+    "text": "Nguyên nhân gây tai nạn điện:",
+    "options": [
+     "mưa nhẹ",
+     "chạm vào vật mang điện, thiết bị hỏng",
+     "nhìn đèn",
+     "nghe nhạc"
+    ],
+    "answer": 1,
+    "explain": "Nguyên nhân."
+   },
+   {
+    "text": "Điện áp an toàn với người thường là dưới:",
+    "options": [
+     "380 V",
+     "1000 V",
+     "220 V",
+     "40 V"
+    ],
+    "answer": 3,
+    "explain": "An toàn."
+   },
+   {
+    "text": "Dòng điện qua cơ thể gây:",
+    "options": [
+     "mát",
+     "no",
+     "vui",
+     "co giật, bỏng, ngừng tim"
+    ],
+    "answer": 3,
+    "explain": "Hậu quả."
+   },
+   {
+    "text": "Tránh xa đường dây điện cao áp vì:",
+    "options": [
+     "có thể phóng điện nguy hiểm",
+     "ồn",
+     "nóng",
+     "đẹp"
+    ],
+    "answer": 0,
+    "explain": "Nguy hiểm."
+   },
+   {
+    "text": "Tay ướt chạm vào ổ điện:",
+    "options": [
+     "rất nguy hiểm",
+     "không sao",
+     "tốt",
+     "an toàn"
+    ],
+    "answer": 0,
+    "explain": "Nguy hiểm."
+   },
+   {
+    "text": "Dây điện hở cần:",
+    "options": [
+     "bọc lại, thay mới",
+     "để nguyên",
+     "kéo",
+     "cắt"
+    ],
+    "answer": 0,
+    "explain": "Xử lí."
+   },
+   {
+    "text": "Sét đánh thuộc tai nạn điện do:",
+    "options": [
+     "pin",
+     "tự nhiên",
+     "dây",
+     "thiết bị"
+    ],
+    "answer": 1,
+    "explain": "Tự nhiên."
+   },
+   {
+    "text": "Điện giật mạnh nhất khi dòng điện đi qua:",
+    "options": [
+     "tim",
+     "tay",
+     "tóc",
+     "chân"
+    ],
+    "answer": 0,
+    "explain": "Nguy hiểm."
+   }
+  ]
+ },
+ {
+  "id": 2712,
+  "subject": "Công nghệ",
+  "name": "Bài 12. Biện pháp an toàn điện",
+  "term": 2,
+  "desc": "Chương 3. An toàn điện",
+  "questions": [
+   {
+    "text": "Đồ vật cách điện:",
+    "options": [
+     "thép",
+     "nước muối",
+     "đồng",
+     "cao su, nhựa"
+    ],
+    "answer": 3,
+    "explain": "Cách điện."
+   },
+   {
+    "text": "Trước khi sửa điện phải:",
+    "options": [
+     "chạm tay ướt",
+     "cắm điện",
+     "ngắt nguồn điện",
+     "bỏ qua"
+    ],
+    "answer": 2,
+    "explain": "Quy tắc."
+   },
+   {
+    "text": "Thiết bị bảo vệ chống rò điện:",
+    "options": [
+     "bóng đèn",
+     "cầu dao tự động (aptomat)",
+     "quạt",
+     "công tắc"
+    ],
+    "answer": 1,
+    "explain": "Bảo vệ."
+   },
+   {
+    "text": "Dây tiếp đất giúp:",
+    "options": [
+     "nóng",
+     "tắt đèn",
+     "tăng điện",
+     "dẫn dòng điện rò xuống đất"
+    ],
+    "answer": 3,
+    "explain": "Nối đất."
+   },
+   {
+    "text": "Khi có dông sét cần:",
+    "options": [
+     "cầm kim loại",
+     "bơi",
+     "tránh đứng dưới cây cao",
+     "đứng dưới cây"
+    ],
+    "answer": 2,
+    "explain": "Phòng sét."
+   },
+   {
+    "text": "Không nên cắm quá nhiều thiết bị vào:",
+    "options": [
+     "dây dày",
+     "nhiều ổ",
+     "ổ tốt",
+     "một ổ điện"
+    ],
+    "answer": 3,
+    "explain": "Quá tải."
+   },
+   {
+    "text": "Dụng cụ sửa điện cần có:",
+    "options": [
+     "cán cách điện",
+     "cán kim loại",
+     "cán nóng",
+     "cán ướt"
+    ],
+    "answer": 0,
+    "explain": "Dụng cụ."
+   },
+   {
+    "text": "Khi thấy dây điện đứt cần:",
+    "options": [
+     "chạm",
+     "bắt",
+     "kéo",
+     "báo người lớn, tránh xa"
+    ],
+    "answer": 3,
+    "explain": "Phòng tránh."
+   }
+  ]
+ },
+ {
+  "id": 2713,
+  "subject": "Công nghệ",
+  "name": "Bài 13. Sơ cứu người bị tai nạn điện",
+  "term": 2,
+  "desc": "Chương 3. An toàn điện",
+  "questions": [
+   {
+    "text": "Việc đầu tiên khi có người bị điện giật:",
+    "options": [
+     "ngắt nguồn điện",
+     "kéo bằng tay",
+     "chạm vào người",
+     "chạy"
+    ],
+    "answer": 0,
+    "explain": "Bước 1."
+   },
+   {
+    "text": "Nếu không ngắt được điện cần dùng:",
+    "options": [
+     "kim loại",
+     "tay trần",
+     "vật cách điện khô để tách nạn nhân",
+     "nước"
+    ],
+    "answer": 2,
+    "explain": "Cách."
+   },
+   {
+    "text": "Nạn nhân ngừng thở cần:",
+    "options": [
+     "tắm",
+     "để yên",
+     "cho ăn",
+     "hô hấp nhân tạo"
+    ],
+    "answer": 3,
+    "explain": "Sơ cứu."
+   },
+   {
+    "text": "Gọi cấp cứu số:",
+    "options": [
+     "112 chỉ",
+     "113",
+     "114",
+     "115"
+    ],
+    "answer": 3,
+    "explain": "Số cấp cứu y tế."
+   },
+   {
+    "text": "Ép tim ngoài lồng ngực khi:",
+    "options": [
+     "tim đập",
+     "ho",
+     "tim ngừng đập",
+     "sốt"
+    ],
+    "answer": 2,
+    "explain": "Hồi sinh."
+   },
+   {
+    "text": "Đặt nạn nhân nằm:",
+    "options": [
+     "nơi thoáng, mặt phẳng",
+     "nơi ướt",
+     "ghế",
+     "không đặt"
+    ],
+    "answer": 0,
+    "explain": "Tư thế."
+   },
+   {
+    "text": "Không nên:",
+    "options": [
+     "gọi cấp cứu",
+     "bình tĩnh",
+     "chạm trực tiếp vào nạn nhân khi còn điện",
+     "ngắt điện"
+    ],
+    "answer": 2,
+    "explain": "Cấm."
+   },
+   {
+    "text": "Sau sơ cứu cần:",
+    "options": [
+     "bỏ đi",
+     "cho uống",
+     "im lặng",
+     "đưa đến cơ sở y tế"
+    ],
+    "answer": 3,
+    "explain": "Y tế."
+   }
+  ]
+ },
+ {
+  "id": 2714,
+  "subject": "Công nghệ",
+  "name": "Bài 14. Khái quát về mạch điện",
+  "term": 2,
+  "desc": "Chương 4. Kĩ thuật điện",
+  "questions": [
+   {
+    "text": "Mạch điện gồm:",
+    "options": [
+     "nguồn, dây dẫn, tải, bộ phận đóng cắt",
+     "chỉ pin",
+     "chỉ dây",
+     "chỉ bóng"
+    ],
+    "answer": 0,
+    "explain": "Thành phần."
+   },
+   {
+    "text": "Nguồn điện ví dụ:",
+    "options": [
+     "bóng đèn",
+     "pin, acquy",
+     "công tắc",
+     "dây"
+    ],
+    "answer": 1,
+    "explain": "Nguồn."
+   },
+   {
+    "text": "Tải điện ví dụ:",
+    "options": [
+     "pin",
+     "dây",
+     "bóng đèn, quạt",
+     "cầu dao"
+    ],
+    "answer": 2,
+    "explain": "Tải."
+   },
+   {
+    "text": "Mạch điện kín khi:",
+    "options": [
+     "hết pin",
+     "công tắc mở",
+     "công tắc đóng",
+     "dây đứt"
+    ],
+    "answer": 2,
+    "explain": "Kín."
+   },
+   {
+    "text": "Kí hiệu pin trong sơ đồ gồm:",
+    "options": [
+     "hai vạch dài và ngắn",
+     "tam giác",
+     "hình vuông",
+     "hình tròn"
+    ],
+    "answer": 0,
+    "explain": "Kí hiệu."
+   },
+   {
+    "text": "Cầu chì có tác dụng:",
+    "options": [
+     "tăng dòng",
+     "bảo vệ mạch khi quá dòng",
+     "sáng",
+     "đo"
+    ],
+    "answer": 1,
+    "explain": "Bảo vệ."
+   },
+   {
+    "text": "Sơ đồ mạch điện dùng:",
+    "options": [
+     "kí hiệu quy ước",
+     "nhạc",
+     "chữ",
+     "ảnh chụp"
+    ],
+    "answer": 0,
+    "explain": "Sơ đồ."
+   },
+   {
+    "text": "Mạch điện cần có:",
+    "options": [
+     "chỉ nguồn",
+     "không dây",
+     "đường đi khép kín cho dòng điện",
+     "chỉ tải"
+    ],
+    "answer": 2,
+    "explain": "Điều kiện."
+   }
+  ]
+ },
+ {
+  "id": 2715,
+  "subject": "Công nghệ",
+  "name": "Bài 15. Cảm biến và mô đun cảm biến",
+  "term": 2,
+  "desc": "Chương 4. Kĩ thuật điện",
+  "questions": [
+   {
+    "text": "Cảm biến là thiết bị:",
+    "options": [
+     "tạo điện",
+     "phát hiện và đáp ứng tín hiệu từ môi trường",
+     "tạo nước",
+     "in"
+    ],
+    "answer": 1,
+    "explain": "Sensor."
+   },
+   {
+    "text": "Cảm biến nhiệt độ dùng đo:",
+    "options": [
+     "tiếng ồn",
+     "ánh sáng",
+     "nhiệt độ",
+     "độ ẩm"
+    ],
+    "answer": 2,
+    "explain": "Nhiệt."
+   },
+   {
+    "text": "Cảm biến ánh sáng dùng để:",
+    "options": [
+     "đo tốc độ",
+     "đo nhiệt",
+     "tự bật đèn khi trời tối",
+     "đo độ ẩm"
+    ],
+    "answer": 2,
+    "explain": "Quang."
+   },
+   {
+    "text": "Cảm biến chuyển động (PIR) dùng ở:",
+    "options": [
+     "máy giặt",
+     "đèn tự động bật khi có người",
+     "quạt",
+     "tủ lạnh"
+    ],
+    "answer": 1,
+    "explain": "Hồng ngoại."
+   },
+   {
+    "text": "Mô đun cảm biến gồm:",
+    "options": [
+     "chỉ pin",
+     "chỉ dây",
+     "cảm biến và mạch xử lí tín hiệu",
+     "chỉ bóng"
+    ],
+    "answer": 2,
+    "explain": "Module."
+   },
+   {
+    "text": "Tín hiệu đầu ra của cảm biến:",
+    "options": [
+     "chỉ âm thanh",
+     "tương tự hoặc số",
+     "không có",
+     "chỉ ánh sáng"
+    ],
+    "answer": 1,
+    "explain": "Output."
+   },
+   {
+    "text": "Cảm biến độ ẩm dùng:",
+    "options": [
+     "đo nhiệt",
+     "đo vận tốc",
+     "đo độ ẩm đất, không khí",
+     "đo ánh sáng"
+    ],
+    "answer": 2,
+    "explain": "Độ ẩm."
+   },
+   {
+    "text": "Cảm biến giúp tự động hóa vì:",
+    "options": [
+     "cung cấp thông tin để điều khiển",
+     "tăng nhiệt",
+     "không có",
+     "gây lỗi"
+    ],
+    "answer": 0,
+    "explain": "Vai trò."
+   }
+  ]
+ },
+ {
+  "id": 2716,
+  "subject": "Công nghệ",
+  "name": "Bài 16. Mạch điện điều khiển",
+  "term": 2,
+  "desc": "Chương 4. Kĩ thuật điện",
+  "questions": [
+   {
+    "text": "Mạch điện điều khiển gồm:",
+    "options": [
+     "bộ phận nhận tín hiệu, xử lí và chấp hành",
+     "chỉ dây",
+     "chỉ nguồn",
+     "chỉ bóng"
+    ],
+    "answer": 0,
+    "explain": "Cấu tạo."
+   },
+   {
+    "text": "Mạch điều khiển dùng cảm biến để:",
+    "options": [
+     "giảm nhiệt",
+     "tăng điện",
+     "đo",
+     "tự động đóng cắt thiết bị"
+    ],
+    "answer": 3,
+    "explain": "Ứng dụng."
+   },
+   {
+    "text": "Rơ-le là thiết bị:",
+    "options": [
+     "đo điện",
+     "tạo điện",
+     "đóng cắt mạch bằng điều khiển",
+     "làm sáng"
+    ],
+    "answer": 2,
+    "explain": "Relay."
+   },
+   {
+    "text": "Bộ phận chấp hành ví dụ:",
+    "options": [
+     "nguồn",
+     "đèn, quạt, còi",
+     "cảm biến",
+     "dây"
+    ],
+    "answer": 1,
+    "explain": "Chấp hành."
+   },
+   {
+    "text": "Mạch điều khiển đèn tự động bật tắt theo:",
+    "options": [
+     "nhạc",
+     "ánh sáng",
+     "màu",
+     "giá"
+    ],
+    "answer": 1,
+    "explain": "Quang."
+   },
+   {
+    "text": "Công tắc là:",
+    "options": [
+     "thiết bị đóng cắt mạch",
+     "tải",
+     "tạo điện",
+     "cảm biến"
+    ],
+    "answer": 0,
+    "explain": "Công tắc."
+   },
+   {
+    "text": "Mạch điều khiển cần nguồn:",
+    "options": [
+     "không cần",
+     "gió",
+     "nước",
+     "cấp điện ổn định"
+    ],
+    "answer": 3,
+    "explain": "Nguồn."
+   },
+   {
+    "text": "Tín hiệu vào của mạch điều khiển lấy từ:",
+    "options": [
+     "pin",
+     "dây",
+     "cảm biến",
+     "tải"
+    ],
+    "answer": 2,
+    "explain": "Đầu vào."
+   }
+  ]
+ },
+ {
+  "id": 2717,
+  "subject": "Công nghệ",
+  "name": "Bài 17. Ngành nghề trong lĩnh vực kĩ thuật điện",
+  "term": 2,
+  "desc": "Chương 4. Kĩ thuật điện",
+  "questions": [
+   {
+    "text": "Nghề kĩ thuật điện:",
+    "options": [
+     "nhà văn",
+     "kĩ sư điện, thợ điện",
+     "họa sĩ",
+     "ca sĩ"
+    ],
+    "answer": 1,
+    "explain": "Ngành."
+   },
+   {
+    "text": "Thợ điện làm công việc:",
+    "options": [
+     "vẽ",
+     "viết văn",
+     "lắp đặt, sửa chữa hệ thống điện",
+     "nấu ăn"
+    ],
+    "answer": 2,
+    "explain": "Công việc."
+   },
+   {
+    "text": "Yêu cầu của thợ điện:",
+    "options": [
+     "bất cẩn",
+     "không cần",
+     "lười",
+     "tuân thủ an toàn điện"
+    ],
+    "answer": 3,
+    "explain": "Phẩm chất."
+   },
+   {
+    "text": "Kĩ sư điện thiết kế:",
+    "options": [
+     "thuốc",
+     "tranh",
+     "bài hát",
+     "hệ thống điện, mạch điện"
+    ],
+    "answer": 3,
+    "explain": "Thiết kế."
+   },
+   {
+    "text": "Nơi làm việc:",
+    "options": [
+     "rạp",
+     "trường mẫu giáo",
+     "bệnh viện",
+     "nhà máy điện, công trình"
+    ],
+    "answer": 3,
+    "explain": "Môi trường."
+   },
+   {
+    "text": "Ngành điện cung cấp:",
+    "options": [
+     "gas",
+     "điện cho sản xuất và đời sống",
+     "nước",
+     "thức ăn"
+    ],
+    "answer": 1,
+    "explain": "Vai trò."
+   },
+   {
+    "text": "Để làm nghề điện cần học:",
+    "options": [
+     "chỉ văn",
+     "toán, vật lí, kĩ thuật điện",
+     "chỉ họa",
+     "chỉ nhạc"
+    ],
+    "answer": 1,
+    "explain": "Học tập."
+   },
+   {
+    "text": "Rủi ro nghề điện là:",
+    "options": [
+     "luôn vui",
+     "không có",
+     "tai nạn điện nếu không an toàn",
+     "không đáng kể"
+    ],
+    "answer": 2,
+    "explain": "Rủi ro."
+   }
+  ]
+ },
+ {
+  "id": 2718,
+  "subject": "Công nghệ",
+  "name": "Bài 18. Giới thiệu về thiết kế kĩ thuật",
+  "term": 2,
+  "desc": "Chương 5. Thiết kế kĩ thuật",
+  "questions": [
+   {
+    "text": "Thiết kế kĩ thuật là:",
+    "options": [
+     "nấu ăn",
+     "học bài",
+     "vẽ tranh",
+     "quá trình tạo ra sản phẩm đáp ứng nhu cầu"
+    ],
+    "answer": 3,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Vai trò của thiết kế:",
+    "options": [
+     "không có",
+     "chỉ giá",
+     "chỉ trang trí",
+     "quyết định chất lượng sản phẩm"
+    ],
+    "answer": 3,
+    "explain": "Vai trò."
+   },
+   {
+    "text": "Thiết kế cần quan tâm:",
+    "options": [
+     "chỉ giá",
+     "công năng, thẩm mĩ, an toàn, giá",
+     "không",
+     "chỉ đẹp"
+    ],
+    "answer": 1,
+    "explain": "Yêu cầu."
+   },
+   {
+    "text": "Sản phẩm kĩ thuật ví dụ:",
+    "options": [
+     "bài hát",
+     "xe đạp, điện thoại",
+     "cánh đồng",
+     "bài thơ"
+    ],
+    "answer": 1,
+    "explain": "Ví dụ."
+   },
+   {
+    "text": "Người thiết kế sản phẩm gọi là:",
+    "options": [
+     "nhà văn",
+     "kĩ sư thiết kế",
+     "ca sĩ",
+     "y tá"
+    ],
+    "answer": 1,
+    "explain": "Nghề."
+   },
+   {
+    "text": "Thiết kế bắt đầu từ:",
+    "options": [
+     "quảng cáo",
+     "bán hàng",
+     "nhu cầu, vấn đề cần giải quyết",
+     "thanh lí"
+    ],
+    "answer": 2,
+    "explain": "Khởi điểm."
+   },
+   {
+    "text": "Ý tưởng thiết kế có thể thể hiện bằng:",
+    "options": [
+     "chỉ hát",
+     "bản vẽ, mô hình",
+     "chỉ ngủ",
+     "chỉ nói"
+    ],
+    "answer": 1,
+    "explain": "Thể hiện."
+   },
+   {
+    "text": "Thiết kế tốt giúp sản phẩm:",
+    "options": [
+     "mau hỏng",
+     "khó dùng",
+     "tiện dụng, bền, đẹp",
+     "xấu"
+    ],
+    "answer": 2,
+    "explain": "Kết quả."
+   }
+  ]
+ },
+ {
+  "id": 2719,
+  "subject": "Công nghệ",
+  "name": "Bài 19. Các bước cơ bản trong thiết kế kĩ thuật",
+  "term": 2,
+  "desc": "Chương 5. Thiết kế kĩ thuật",
+  "questions": [
+   {
+    "text": "Bước đầu tiên trong quy trình thiết kế là:",
+    "options": [
+     "xác định vấn đề",
+     "chế tạo",
+     "thử nghiệm",
+     "đánh giá"
+    ],
+    "answer": 0,
+    "explain": "Quy trình."
+   },
+   {
+    "text": "Sau khi xác định vấn đề cần:",
+    "options": [
+     "bỏ",
+     "quảng cáo",
+     "bán",
+     "thu thập thông tin, đề xuất giải pháp"
+    ],
+    "answer": 3,
+    "explain": "Bước 2."
+   },
+   {
+    "text": "Chọn giải pháp tốt nhất dựa trên:",
+    "options": [
+     "giá rẻ nhất",
+     "màu",
+     "cảm tính",
+     "tiêu chí đánh giá"
+    ],
+    "answer": 3,
+    "explain": "Chọn."
+   },
+   {
+    "text": "Làm mẫu (mô hình) để:",
+    "options": [
+     "bán",
+     "thử nghiệm ý tưởng",
+     "vứt",
+     "in"
+    ],
+    "answer": 1,
+    "explain": "Mô hình."
+   },
+   {
+    "text": "Thử nghiệm và đánh giá giúp:",
+    "options": [
+     "bỏ ý tưởng",
+     "tăng giá",
+     "giảm đẹp",
+     "phát hiện và cải tiến thiếu sót"
+    ],
+    "answer": 3,
+    "explain": "Cải tiến."
+   },
+   {
+    "text": "Bước cuối quy trình:",
+    "options": [
+     "lập hồ sơ kĩ thuật",
+     "tháo bỏ",
+     "bỏ",
+     "không có"
+    ],
+    "answer": 0,
+    "explain": "Hồ sơ."
+   },
+   {
+    "text": "Hồ sơ kĩ thuật gồm:",
+    "options": [
+     "tranh",
+     "bản vẽ, hướng dẫn",
+     "nhạc",
+     "chuyện"
+    ],
+    "answer": 1,
+    "explain": "Hồ sơ."
+   },
+   {
+    "text": "Quy trình thiết kế có thể:",
+    "options": [
+     "bỏ bước",
+     "lặp lại để cải tiến",
+     "một lần",
+     "không đổi"
+    ],
+    "answer": 1,
+    "explain": "Lặp lại."
+   }
+  ]
+ }
+]

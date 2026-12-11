@@ -1,0 +1,1845 @@
+[
+ {
+  "id": 2901,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 1. Dinh dưỡng thích hợp trong tập luyện thể dục thể thao",
+  "term": 1,
+  "desc": "Kiến thức chung",
+  "questions": [
+   {
+    "text": "Nhóm chất cung cấp năng lượng chính cho vận động là:",
+    "options": [
+     "muối khoáng",
+     "tinh bột (gluxit)",
+     "vitamin",
+     "nước"
+    ],
+    "answer": 1,
+    "explain": "Carbohydrate."
+   },
+   {
+    "text": "Chất cần cho phát triển cơ bắp là:",
+    "options": [
+     "protein",
+     "vitamin C",
+     "chất xơ",
+     "muối"
+    ],
+    "answer": 0,
+    "explain": "Đạm."
+   },
+   {
+    "text": "Trước khi tập nên ăn:",
+    "options": [
+     "nhẹ, trước khoảng 1–2 giờ",
+     "thật no ngay trước tập",
+     "nhiều dầu mỡ",
+     "không ăn gì cả ngày"
+    ],
+    "answer": 0,
+    "explain": "Nguyên tắc."
+   },
+   {
+    "text": "Khi tập luyện nên bổ sung:",
+    "options": [
+     "rượu",
+     "cà phê",
+     "nước đầy đủ",
+     "nước ngọt có ga"
+    ],
+    "answer": 2,
+    "explain": "Bù nước."
+   },
+   {
+    "text": "Sau tập cần bổ sung:",
+    "options": [
+     "chỉ nước đá",
+     "chỉ kẹo",
+     "protein và carbohydrate",
+     "không gì"
+    ],
+    "answer": 2,
+    "explain": "Phục hồi."
+   },
+   {
+    "text": "Chế độ ăn hợp lí cần:",
+    "options": [
+     "chỉ một món",
+     "nhiều đường",
+     "bỏ bữa",
+     "đa dạng, cân đối"
+    ],
+    "answer": 3,
+    "explain": "Cân đối."
+   },
+   {
+    "text": "Thiếu nước khi tập gây:",
+    "options": [
+     "không ảnh hưởng",
+     "mệt mỏi, chuột rút",
+     "khỏe hơn",
+     "tăng cơ nhanh"
+    ],
+    "answer": 1,
+    "explain": "Mất nước."
+   },
+   {
+    "text": "Thức ăn nên hạn chế khi tập:",
+    "options": [
+     "rau xanh",
+     "trái cây",
+     "chiên rán nhiều dầu mỡ",
+     "cơm"
+    ],
+    "answer": 2,
+    "explain": "Khó tiêu."
+   }
+  ]
+ },
+ {
+  "id": 2902,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 2. Chạy cự li ngắn: xuất phát thấp và chạy lao sau xuất phát",
+  "term": 1,
+  "desc": "Vận động cơ bản",
+  "questions": [
+   {
+    "text": "Chạy cự li ngắn thường là:",
+    "options": [
+     "5000 m",
+     "800 m",
+     "100 m",
+     "1500 m"
+    ],
+    "answer": 2,
+    "explain": "Cự li."
+   },
+   {
+    "text": "Xuất phát thấp có các khẩu lệnh:",
+    "options": [
+     "bắt đầu",
+     "vào chỗ – sẵn sàng – chạy",
+     "dừng",
+     "một – hai – ba"
+    ],
+    "answer": 1,
+    "explain": "Khẩu lệnh."
+   },
+   {
+    "text": "Chân trước đặt:",
+    "options": [
+     "không quy định",
+     "sau vạch xuất phát",
+     "trước vạch",
+     "trên vạch"
+    ],
+    "answer": 1,
+    "explain": "Quy định."
+   },
+   {
+    "text": "Giai đoạn chạy lao sau xuất phát có thân người:",
+    "options": [
+     "nghiêng",
+     "ngửa",
+     "thẳng đứng",
+     "chúi về phía trước, dần thẳng"
+    ],
+    "answer": 3,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Khi nghe 'sẵn sàng' hông nâng:",
+    "options": [
+     "ngang đầu",
+     "cao hơn vai một chút",
+     "không thay đổi",
+     "thấp nhất"
+    ],
+    "answer": 1,
+    "explain": "Tư thế."
+   },
+   {
+    "text": "Mục đích chạy lao:",
+    "options": [
+     "nghỉ",
+     "dừng",
+     "đi chậm",
+     "đạt tốc độ cao nhanh nhất"
+    ],
+    "answer": 3,
+    "explain": "Mục tiêu."
+   },
+   {
+    "text": "Mắt nhìn khi chạy lao:",
+    "options": [
+     "xuống phía trước vài mét",
+     "ra sau",
+     "sang bên",
+     "lên trời"
+    ],
+    "answer": 0,
+    "explain": "Tư thế."
+   },
+   {
+    "text": "Khởi động trước chạy giúp:",
+    "options": [
+     "lạnh",
+     "chậm",
+     "mỏi",
+     "tránh chấn thương"
+    ],
+    "answer": 3,
+    "explain": "An toàn."
+   }
+  ]
+ },
+ {
+  "id": 2903,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 3. Chạy cự li ngắn: chạy giữa quãng và về đích",
+  "term": 1,
+  "desc": "Vận động cơ bản",
+  "questions": [
+   {
+    "text": "Giai đoạn chạy giữa quãng cần:",
+    "options": [
+     "dừng",
+     "đi bộ",
+     "giữ tốc độ cao ổn định",
+     "chạy chậm dần"
+    ],
+    "answer": 2,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Tay chạy đánh:",
+    "options": [
+     "chống hông",
+     "luân phiên, khuỷu gập khoảng 90°",
+     "không đánh",
+     "duỗi thẳng"
+    ],
+    "answer": 1,
+    "explain": "Tay."
+   },
+   {
+    "text": "Về đích nên:",
+    "options": [
+     "đi chậm",
+     "chạy hết tốc độ qua vạch đích",
+     "dừng trước đích",
+     "quay lại"
+    ],
+    "answer": 1,
+    "explain": "Về đích."
+   },
+   {
+    "text": "Bước chạy ngắn là:",
+    "options": [
+     "nhảy",
+     "mạnh, nhanh, tần số cao",
+     "lê",
+     "dài chậm"
+    ],
+    "answer": 1,
+    "explain": "Bước."
+   },
+   {
+    "text": "Hít thở khi chạy ngắn:",
+    "options": [
+     "không thở",
+     "nín thở hoàn toàn",
+     "rất chậm",
+     "nhịp tự nhiên"
+    ],
+    "answer": 3,
+    "explain": "Thở."
+   },
+   {
+    "text": "Điểm tiếp đất của bàn chân:",
+    "options": [
+     "gót",
+     "cạnh ngoài",
+     "mũi bàn chân",
+     "cả bàn"
+    ],
+    "answer": 2,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Sau khi về đích cần:",
+    "options": [
+     "dừng ngay",
+     "nằm",
+     "ngồi",
+     "chạy chậm dần rồi đi bộ"
+    ],
+    "answer": 3,
+    "explain": "Hồi phục."
+   },
+   {
+    "text": "Chạy 100 m thuộc môn:",
+    "options": [
+     "bóng",
+     "điền kinh",
+     "cờ vua",
+     "bơi"
+    ],
+    "answer": 1,
+    "explain": "Môn."
+   }
+  ]
+ },
+ {
+  "id": 2904,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 4. Nhảy cao kiểu bước qua: giậm nhảy và chạy đà",
+  "term": 1,
+  "desc": "Vận động cơ bản",
+  "questions": [
+   {
+    "text": "Nhảy cao kiểu bước qua là kĩ thuật:",
+    "options": [
+     "lăn qua",
+     "vượt xà bằng bước chân qua",
+     "nằm",
+     "đứng"
+    ],
+    "answer": 1,
+    "explain": "Môn."
+   },
+   {
+    "text": "Chân giậm nhảy là chân:",
+    "options": [
+     "không",
+     "cả hai",
+     "khỏe, xa xà",
+     "gần xà"
+    ],
+    "answer": 2,
+    "explain": "Giậm nhảy."
+   },
+   {
+    "text": "Đà chạy nên chạy:",
+    "options": [
+     "dừng",
+     "thẳng",
+     "chéo xà, tăng tốc dần",
+     "vòng"
+    ],
+    "answer": 2,
+    "explain": "Chạy đà."
+   },
+   {
+    "text": "Chân lăng (đá) là chân:",
+    "options": [
+     "cả hai",
+     "gần xà đá lên cao",
+     "xa xà",
+     "không"
+    ],
+    "answer": 1,
+    "explain": "Lăng."
+   },
+   {
+    "text": "Điểm giậm nhảy cách xà:",
+    "options": [
+     "rất xa",
+     "sát",
+     "khoảng bằng chiều cao xà (tùy người)",
+     "không cần"
+    ],
+    "answer": 2,
+    "explain": "Vị trí."
+   },
+   {
+    "text": "Tiếp đất bằng:",
+    "options": [
+     "tay",
+     "đầu",
+     "lưng",
+     "mũi chân, đệm"
+    ],
+    "answer": 3,
+    "explain": "An toàn."
+   },
+   {
+    "text": "Cần có:",
+    "options": [
+     "nước",
+     "đệm hoặc hố cát",
+     "sàn cứng",
+     "cỏ"
+    ],
+    "answer": 1,
+    "explain": "An toàn."
+   },
+   {
+    "text": "Mục tiêu nhảy cao là:",
+    "options": [
+     "ném",
+     "nhảy xa",
+     "chạy nhanh",
+     "vượt xà ở độ cao lớn nhất"
+    ],
+    "answer": 3,
+    "explain": "Mục tiêu."
+   }
+  ]
+ },
+ {
+  "id": 2905,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 5. Nhảy cao kiểu bước qua: trên không, tiếp đất và phối hợp",
+  "term": 1,
+  "desc": "Vận động cơ bản",
+  "questions": [
+   {
+    "text": "Qua xà, thân người:",
+    "options": [
+     "thẳng",
+     "nằm ngửa",
+     "úp",
+     "nghiêng, hai chân bước qua lần lượt"
+    ],
+    "answer": 3,
+    "explain": "Trên không."
+   },
+   {
+    "text": "Chân lăng qua xà:",
+    "options": [
+     "sau",
+     "không",
+     "cùng lúc",
+     "trước"
+    ],
+    "answer": 3,
+    "explain": "Thứ tự."
+   },
+   {
+    "text": "Rơi xuống nên:",
+    "options": [
+     "ngã đầu",
+     "chống tay",
+     "nằm",
+     "tiếp đất bằng chân lăng và giảm chấn"
+    ],
+    "answer": 3,
+    "explain": "Tiếp đất."
+   },
+   {
+    "text": "Phối hợp các giai đoạn gồm:",
+    "options": [
+     "qua xà",
+     "nhảy – ngồi",
+     "chạy – dừng",
+     "chạy đà – giậm nhảy – qua xà – tiếp đất"
+    ],
+    "answer": 3,
+    "explain": "Trình tự."
+   },
+   {
+    "text": "Chạm xà khi nhảy:",
+    "options": [
+     "luôn đúng",
+     "bị coi là vi phạm nếu làm rơi xà",
+     "thưởng",
+     "không tính"
+    ],
+    "answer": 1,
+    "explain": "Luật."
+   },
+   {
+    "text": "Tập nhảy cao cần khởi động:",
+    "options": [
+     "khớp cổ chân, gối, hông",
+     "chỉ cổ",
+     "không",
+     "chỉ tay"
+    ],
+    "answer": 0,
+    "explain": "Khởi động."
+   },
+   {
+    "text": "Nhịp điệu chạy đà:",
+    "options": [
+     "giảm dần",
+     "dừng",
+     "không đều",
+     "tăng dần"
+    ],
+    "answer": 3,
+    "explain": "Nhịp."
+   },
+   {
+    "text": "Cần chú ý an toàn:",
+    "options": [
+     "gỗ",
+     "khu vực rơi có đệm",
+     "nước",
+     "đá"
+    ],
+    "answer": 1,
+    "explain": "An toàn."
+   }
+  ]
+ },
+ {
+  "id": 2906,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 6. Chạy cự li trung bình: bài tập bổ trợ giữa quãng",
+  "term": 1,
+  "desc": "Vận động cơ bản",
+  "questions": [
+   {
+    "text": "Cự li trung bình ví dụ:",
+    "options": [
+     "20 m",
+     "800 m, 1500 m",
+     "100 m",
+     "50 m"
+    ],
+    "answer": 1,
+    "explain": "Cự li."
+   },
+   {
+    "text": "Hít thở khi chạy trung bình:",
+    "options": [
+     "đều, kết hợp mũi và miệng",
+     "nín",
+     "không",
+     "một lần"
+    ],
+    "answer": 0,
+    "explain": "Thở."
+   },
+   {
+    "text": "Tốc độ chạy cần:",
+    "options": [
+     "phân bố đều",
+     "nhanh rồi dừng",
+     "không",
+     "chậm"
+    ],
+    "answer": 0,
+    "explain": "Phân bố."
+   },
+   {
+    "text": "Bước chạy:",
+    "options": [
+     "nhẹ nhàng, thoải mái",
+     "nặng",
+     "lê",
+     "giật"
+    ],
+    "answer": 0,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Thân người khi chạy:",
+    "options": [
+     "hơi nghiêng trước, thả lỏng",
+     "gồng",
+     "cúi",
+     "ngả"
+    ],
+    "answer": 0,
+    "explain": "Tư thế."
+   },
+   {
+    "text": "Bài tập bổ trợ giúp:",
+    "options": [
+     "đau",
+     "mệt",
+     "chán",
+     "hoàn thiện kĩ thuật"
+    ],
+    "answer": 3,
+    "explain": "Bổ trợ."
+   },
+   {
+    "text": "Tay đánh:",
+    "options": [
+     "gồng",
+     "không",
+     "tự nhiên, thả lỏng",
+     "thẳng"
+    ],
+    "answer": 2,
+    "explain": "Tay."
+   },
+   {
+    "text": "Mục tiêu rèn luyện:",
+    "options": [
+     "tốc độ tức thời",
+     "sức bền",
+     "độ mềm dẻo",
+     "sức mạnh tối đa"
+    ],
+    "answer": 1,
+    "explain": "Phát triển."
+   }
+  ]
+ },
+ {
+  "id": 2907,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 7. Chạy cự li trung bình: xuất phát và tăng tốc",
+  "term": 2,
+  "desc": "Vận động cơ bản",
+  "questions": [
+   {
+    "text": "Xuất phát khi chạy trung bình thường:",
+    "options": [
+     "xuất phát thấp bắt buộc",
+     "xuất phát cao",
+     "ngồi",
+     "nằm"
+    ],
+    "answer": 1,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Khẩu lệnh xuất phát cao:",
+    "options": [
+     "một – hai",
+     "vào chỗ – chạy",
+     "sẵn sàng",
+     "đi"
+    ],
+    "answer": 1,
+    "explain": "Khẩu lệnh."
+   },
+   {
+    "text": "Tăng tốc sau xuất phát:",
+    "options": [
+     "đột ngột dừng",
+     "chậm",
+     "dần dần, thân người hơi đổ trước",
+     "ngả"
+    ],
+    "answer": 2,
+    "explain": "Tăng tốc."
+   },
+   {
+    "text": "Không nên xuất phát quá nhanh vì:",
+    "options": [
+     "khỏe",
+     "thắng",
+     "dễ mệt sớm",
+     "nhẹ"
+    ],
+    "answer": 2,
+    "explain": "Sức bền."
+   },
+   {
+    "text": "Chiến thuật chạy hợp lí:",
+    "options": [
+     "chạy hết ngay",
+     "phân phối sức",
+     "đi bộ",
+     "bỏ cuộc"
+    ],
+    "answer": 1,
+    "explain": "Chiến thuật."
+   },
+   {
+    "text": "Chân đứng trước:",
+    "options": [
+     "luôn phải",
+     "không",
+     "có thể chọn thuận",
+     "luôn trái"
+    ],
+    "answer": 2,
+    "explain": "Chọn."
+   },
+   {
+    "text": "Khởi động trước chạy cần:",
+    "options": [
+     "không",
+     "đủ, kĩ",
+     "không cần",
+     "ít"
+    ],
+    "answer": 1,
+    "explain": "Khởi động."
+   },
+   {
+    "text": "Sau khi chạy cần:",
+    "options": [
+     "ngồi",
+     "ăn ngay",
+     "thả lỏng, giãn cơ",
+     "nằm"
+    ],
+    "answer": 2,
+    "explain": "Hồi phục."
+   }
+  ]
+ },
+ {
+  "id": 2908,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 8. Chạy cự li trung bình: phối hợp các giai đoạn",
+  "term": 2,
+  "desc": "Vận động cơ bản",
+  "questions": [
+   {
+    "text": "Các giai đoạn chạy trung bình:",
+    "options": [
+     "chỉ về đích",
+     "xuất phát, tăng tốc, giữa quãng, về đích",
+     "chỉ giữa",
+     "chỉ xuất phát"
+    ],
+    "answer": 1,
+    "explain": "Giai đoạn."
+   },
+   {
+    "text": "Giai đoạn về đích cần:",
+    "options": [
+     "giảm",
+     "dừng",
+     "tăng tốc cuối",
+     "đi"
+    ],
+    "answer": 2,
+    "explain": "Về đích."
+   },
+   {
+    "text": "Giữ nhịp thở đều giúp:",
+    "options": [
+     "ngất",
+     "mệt",
+     "duy trì sức bền",
+     "đau"
+    ],
+    "answer": 2,
+    "explain": "Thở."
+   },
+   {
+    "text": "Nên chạy trên:",
+    "options": [
+     "bất kì",
+     "vòng",
+     "đường thẳng, không cắt ngang",
+     "cắt"
+    ],
+    "answer": 2,
+    "explain": "Luật."
+   },
+   {
+    "text": "Không cản trở người chạy khác vì:",
+    "options": [
+     "bình thường",
+     "vi phạm luật, mất công bằng",
+     "luật",
+     "tốt"
+    ],
+    "answer": 1,
+    "explain": "Luật."
+   },
+   {
+    "text": "Vòng chạy tiêu chuẩn sân điền kinh dài:",
+    "options": [
+     "400 m",
+     "100 m",
+     "200 m",
+     "800 m"
+    ],
+    "answer": 0,
+    "explain": "Sân."
+   },
+   {
+    "text": "Uống nước trong khi chạy:",
+    "options": [
+     "nhiều",
+     "rượu",
+     "ít, nhấp từng ngụm",
+     "không"
+    ],
+    "answer": 2,
+    "explain": "Bù nước."
+   },
+   {
+    "text": "Mục tiêu bài học:",
+    "options": [
+     "dừng",
+     "nghỉ",
+     "chơi",
+     "phối hợp nhịp nhàng các giai đoạn"
+    ],
+    "answer": 3,
+    "explain": "Mục tiêu."
+   }
+  ]
+ },
+ {
+  "id": 2909,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 9. Bài tập thể dục nhịp điệu: động tác chạy tại chỗ, tay ngực, vươn người",
+  "term": 2,
+  "desc": "Vận động cơ bản",
+  "questions": [
+   {
+    "text": "Thể dục nhịp điệu có đặc điểm:",
+    "options": [
+     "tĩnh",
+     "chậm",
+     "động tác theo nhịp nhạc",
+     "không nhạc"
+    ],
+    "answer": 2,
+    "explain": "Đặc điểm."
+   },
+   {
+    "text": "Tác dụng:",
+    "options": [
+     "mệt",
+     "nặng",
+     "đau",
+     "tăng sức bền, sự dẻo dai, phối hợp"
+    ],
+    "answer": 3,
+    "explain": "Tác dụng."
+   },
+   {
+    "text": "Động tác vươn người cần:",
+    "options": [
+     "ngồi",
+     "co",
+     "kéo dãn toàn thân",
+     "nằm"
+    ],
+    "answer": 2,
+    "explain": "Vươn."
+   },
+   {
+    "text": "Khi tập cần:",
+    "options": [
+     "tuỳ",
+     "nhanh",
+     "đúng nhịp, biên độ",
+     "chậm"
+    ],
+    "answer": 2,
+    "explain": "Yêu cầu."
+   },
+   {
+    "text": "Động tác chạy tại chỗ:",
+    "options": [
+     "nằm",
+     "ngồi",
+     "nâng gối, đánh tay",
+     "xoay"
+    ],
+    "answer": 2,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Nên mặc trang phục:",
+    "options": [
+     "dày",
+     "vướng",
+     "chật",
+     "thoải mái, thoáng"
+    ],
+    "answer": 3,
+    "explain": "Trang phục."
+   },
+   {
+    "text": "Trước khi tập:",
+    "options": [
+     "ăn no",
+     "ngủ",
+     "uống rượu",
+     "khởi động"
+    ],
+    "answer": 3,
+    "explain": "Khởi động."
+   },
+   {
+    "text": "Giữ thăng bằng khi:",
+    "options": [
+     "siết cơ bụng, nhìn thẳng",
+     "nhắm mắt",
+     "nhìn xuống",
+     "ngả"
+    ],
+    "answer": 0,
+    "explain": "Kĩ thuật."
+   }
+  ]
+ },
+ {
+  "id": 2910,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 10. Bài thể dục nhịp điệu: lườn, bật nhảy, di chuyển chéo",
+  "term": 2,
+  "desc": "Vận động cơ bản",
+  "questions": [
+   {
+    "text": "Động tác lườn là:",
+    "options": [
+     "uốn người sang bên",
+     "nằm",
+     "chạy",
+     "ngồi"
+    ],
+    "answer": 0,
+    "explain": "Lườn."
+   },
+   {
+    "text": "Bật nhảy co gối cần:",
+    "options": [
+     "ngồi",
+     "nặng",
+     "tiếp đất nhẹ bằng mũi chân",
+     "không"
+    ],
+    "answer": 2,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Di chuyển chéo:",
+    "options": [
+     "không",
+     "lùi",
+     "bước thẳng",
+     "bước chéo theo nhịp"
+    ],
+    "answer": 3,
+    "explain": "Di chuyển."
+   },
+   {
+    "text": "Nhịp nhạc giúp:",
+    "options": [
+     "chậm",
+     "tập đồng đều",
+     "rối",
+     "mệt"
+    ],
+    "answer": 1,
+    "explain": "Nhịp."
+   },
+   {
+    "text": "Khi tập theo nhóm cần:",
+    "options": [
+     "ồn",
+     "mỗi người một kiểu",
+     "đồng bộ",
+     "chậm"
+    ],
+    "answer": 2,
+    "explain": "Nhóm."
+   },
+   {
+    "text": "Tập luyện đều đặn giúp:",
+    "options": [
+     "mệt",
+     "mập",
+     "khỏe mạnh",
+     "bệnh"
+    ],
+    "answer": 2,
+    "explain": "Lợi ích."
+   },
+   {
+    "text": "Sau bài tập cần:",
+    "options": [
+     "nằm ngay",
+     "ăn nhiều",
+     "ngủ",
+     "thả lỏng"
+    ],
+    "answer": 3,
+    "explain": "Hồi phục."
+   },
+   {
+    "text": "Biên độ động tác:",
+    "options": [
+     "quá",
+     "không",
+     "thiếu",
+     "đúng, đủ"
+    ],
+    "answer": 3,
+    "explain": "Chuẩn."
+   }
+  ]
+ },
+ {
+  "id": 2911,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 11. Cầu lông: di chuyển lùi đánh cầu cao tay",
+  "term": 2,
+  "desc": "Thể thao tự chọn",
+  "questions": [
+   {
+    "text": "Cầu lông chơi bằng:",
+    "options": [
+     "tay",
+     "bóng",
+     "vợt và quả cầu",
+     "chân"
+    ],
+    "answer": 2,
+    "explain": "Dụng cụ."
+   },
+   {
+    "text": "Đánh cầu cao tay là:",
+    "options": [
+     "không",
+     "ngang",
+     "dưới thấp",
+     "đánh cầu ở điểm cao trên đầu"
+    ],
+    "answer": 3,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Di chuyển lùi bằng:",
+    "options": [
+     "nằm",
+     "ngồi",
+     "quay lưng chạy",
+     "bước chân lùi, giữ thăng bằng"
+    ],
+    "answer": 3,
+    "explain": "Di chuyển."
+   },
+   {
+    "text": "Tay cầm vợt:",
+    "options": [
+     "cầm cán ngược",
+     "cầm vợt kiểu bắt tay",
+     "cầm dây",
+     "cầm lưỡi"
+    ],
+    "answer": 1,
+    "explain": "Cầm vợt."
+   },
+   {
+    "text": "Sân đơn và đôi khác ở:",
+    "options": [
+     "chiều rộng sân",
+     "màu",
+     "lưới",
+     "chiều dài"
+    ],
+    "answer": 0,
+    "explain": "Sân."
+   },
+   {
+    "text": "Mục tiêu đánh cầu cao:",
+    "options": [
+     "ra ngoài",
+     "không",
+     "ngay lưới",
+     "đưa cầu về cuối sân đối phương"
+    ],
+    "answer": 3,
+    "explain": "Mục tiêu."
+   },
+   {
+    "text": "Chân trụ:",
+    "options": [
+     "chân sau vững",
+     "không đứng",
+     "không",
+     "nhảy"
+    ],
+    "answer": 0,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Cần khởi động:",
+    "options": [
+     "chỉ cổ",
+     "không",
+     "chỉ tay",
+     "cổ tay, vai, gối"
+    ],
+    "answer": 3,
+    "explain": "Khởi động."
+   }
+  ]
+ },
+ {
+  "id": 2912,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 12. Cầu lông: kĩ thuật đập cầu thuận tay",
+  "term": 2,
+  "desc": "Thể thao tự chọn",
+  "questions": [
+   {
+    "text": "Đập cầu là kĩ thuật:",
+    "options": [
+     "không",
+     "đánh cầu xuống mạnh",
+     "đánh nhẹ",
+     "bỏ nhỏ"
+    ],
+    "answer": 1,
+    "explain": "Tấn công."
+   },
+   {
+    "text": "Điểm chạm cầu khi đập:",
+    "options": [
+     "sau lưng",
+     "ngang",
+     "thấp",
+     "cao, phía trước người"
+    ],
+    "answer": 3,
+    "explain": "Điểm."
+   },
+   {
+    "text": "Lực đập đến từ:",
+    "options": [
+     "chân",
+     "chỉ ngón tay",
+     "xoay thân, vung vai, cổ tay",
+     "không"
+    ],
+    "answer": 2,
+    "explain": "Phối hợp."
+   },
+   {
+    "text": "Đập cầu thường dùng để:",
+    "options": [
+     "phát cầu",
+     "nghỉ",
+     "ghi điểm",
+     "thua"
+    ],
+    "answer": 2,
+    "explain": "Mục đích."
+   },
+   {
+    "text": "Sau đập cầu cần:",
+    "options": [
+     "nghỉ",
+     "đứng",
+     "về vị trí sẵn sàng",
+     "ngồi"
+    ],
+    "answer": 2,
+    "explain": "Chuẩn bị."
+   },
+   {
+    "text": "Thuận tay là tay:",
+    "options": [
+     "cả hai",
+     "không",
+     "cầm vợt phía bên thuận",
+     "phía trái"
+    ],
+    "answer": 2,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Không nên:",
+    "options": [
+     "khởi động",
+     "uống nước",
+     "dùng sức quá mức không khởi động",
+     "nghỉ"
+    ],
+    "answer": 2,
+    "explain": "An toàn."
+   },
+   {
+    "text": "Cầu rơi trong sân khi:",
+    "options": [
+     "không",
+     "luôn",
+     "ngoài vạch",
+     "vào trong vạch"
+    ],
+    "answer": 3,
+    "explain": "Luật."
+   }
+  ]
+ },
+ {
+  "id": 2913,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 13. Cầu lông: di chuyển ngang đập cầu thuận tay",
+  "term": 2,
+  "desc": "Thể thao tự chọn",
+  "questions": [
+   {
+    "text": "Di chuyển ngang dùng bước:",
+    "options": [
+     "nhảy",
+     "lùi",
+     "chạy",
+     "đệm, bước sang ngang"
+    ],
+    "answer": 3,
+    "explain": "Di chuyển."
+   },
+   {
+    "text": "Mục đích di chuyển:",
+    "options": [
+     "đến vị trí tốt để đánh cầu",
+     "ngồi",
+     "nghỉ",
+     "chạy trốn"
+    ],
+    "answer": 0,
+    "explain": "Vị trí."
+   },
+   {
+    "text": "Trọng tâm cơ thể khi đập:",
+    "options": [
+     "ngã",
+     "lùi",
+     "chuyển từ sau ra trước",
+     "không đổi"
+    ],
+    "answer": 2,
+    "explain": "Trọng tâm."
+   },
+   {
+    "text": "Chuẩn bị đón cầu:",
+    "options": [
+     "quay",
+     "nhắm",
+     "cúi",
+     "vợt giơ cao, mắt nhìn cầu"
+    ],
+    "answer": 3,
+    "explain": "Chuẩn bị."
+   },
+   {
+    "text": "Phối hợp tay chân giúp:",
+    "options": [
+     "yếu",
+     "mệt",
+     "rối",
+     "đập chính xác, mạnh"
+    ],
+    "answer": 3,
+    "explain": "Phối hợp."
+   },
+   {
+    "text": "Luyện tập bằng:",
+    "options": [
+     "xem",
+     "ngồi",
+     "ngủ",
+     "đánh cầu với bạn"
+    ],
+    "answer": 3,
+    "explain": "Luyện."
+   },
+   {
+    "text": "Chiến thuật hay là:",
+    "options": [
+     "lưới",
+     "vào người",
+     "ngoài",
+     "đập vào khoảng trống sân đối phương"
+    ],
+    "answer": 3,
+    "explain": "Chiến thuật."
+   },
+   {
+    "text": "An toàn khi chơi:",
+    "options": [
+     "ném",
+     "không",
+     "đánh sát",
+     "giữ khoảng cách với bạn"
+    ],
+    "answer": 3,
+    "explain": "An toàn."
+   }
+  ]
+ },
+ {
+  "id": 2914,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 14. Bóng đá: đá bóng bằng mu ngoài bàn chân và đánh đầu bằng trán giữa",
+  "term": 2,
+  "desc": "Thể thao tự chọn",
+  "questions": [
+   {
+    "text": "Mu ngoài bàn chân dùng để:",
+    "options": [
+     "chỉ đá tay",
+     "giữ",
+     "không",
+     "đá bóng cong, chuyền"
+    ],
+    "answer": 3,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Đánh đầu dùng phần:",
+    "options": [
+     "trán giữa",
+     "gáy",
+     "đỉnh",
+     "mũi"
+    ],
+    "answer": 0,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Mắt khi đánh đầu:",
+    "options": [
+     "quay",
+     "nhìn bóng đến cuối",
+     "cúi",
+     "nhắm"
+    ],
+    "answer": 1,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Khi đánh đầu cần:",
+    "options": [
+     "quay",
+     "chùn",
+     "co",
+     "co người và đẩy thân"
+    ],
+    "answer": 3,
+    "explain": "Phối hợp."
+   },
+   {
+    "text": "Bóng đá có bao nhiêu cầu thủ mỗi đội trên sân?",
+    "options": [
+     "5",
+     "7",
+     "9",
+     "11"
+    ],
+    "answer": 3,
+    "explain": "Luật."
+   },
+   {
+    "text": "Thủ môn được dùng:",
+    "options": [
+     "chân",
+     "tay trong vòng cấm",
+     "đầu",
+     "không"
+    ],
+    "answer": 1,
+    "explain": "Luật."
+   },
+   {
+    "text": "Thời gian một trận chính thức:",
+    "options": [
+     "60",
+     "45",
+     "120",
+     "90 phút"
+    ],
+    "answer": 3,
+    "explain": "Luật."
+   },
+   {
+    "text": "Cần mang:",
+    "options": [
+     "giày, bọc ống đồng",
+     "dép",
+     "nước",
+     "mũ"
+    ],
+    "answer": 0,
+    "explain": "An toàn."
+   }
+  ]
+ },
+ {
+  "id": 2915,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 15. Bóng đá: dừng bóng bổng bằng đùi và lòng bàn chân",
+  "term": 2,
+  "desc": "Thể thao tự chọn",
+  "questions": [
+   {
+    "text": "Dừng bóng bổng bằng đùi:",
+    "options": [
+     "đùi hạ xuống đón bóng",
+     "không",
+     "chân",
+     "đá mạnh"
+    ],
+    "answer": 0,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Dừng bóng bằng lòng bàn chân:",
+    "options": [
+     "chân nâng đón và hạ nhẹ",
+     "đá",
+     "không",
+     "đạp"
+    ],
+    "answer": 0,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Mục đích dừng bóng:",
+    "options": [
+     "đá",
+     "ném",
+     "kiểm soát bóng",
+     "mất bóng"
+    ],
+    "answer": 2,
+    "explain": "Mục đích."
+   },
+   {
+    "text": "Cần quan sát:",
+    "options": [
+     "trời",
+     "đường bay của bóng",
+     "trọng tài",
+     "khán giả"
+    ],
+    "answer": 1,
+    "explain": "Quan sát."
+   },
+   {
+    "text": "Khi dừng bóng:",
+    "options": [
+     "đá",
+     "thả lỏng cơ để giảm lực",
+     "gồng",
+     "đẩy"
+    ],
+    "answer": 1,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Sau khi dừng cần:",
+    "options": [
+     "ngồi",
+     "chuyển hoặc dẫn tiếp",
+     "nghỉ",
+     "bỏ"
+    ],
+    "answer": 1,
+    "explain": "Tiếp."
+   },
+   {
+    "text": "Bóng bổng là bóng:",
+    "options": [
+     "bay cao",
+     "dừng",
+     "lăn",
+     "nằm"
+    ],
+    "answer": 0,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Chân trụ:",
+    "options": [
+     "vững, hơi khuỵu",
+     "nhấc",
+     "thẳng",
+     "không"
+    ],
+    "answer": 0,
+    "explain": "Kĩ thuật."
+   }
+  ]
+ },
+ {
+  "id": 2916,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 16. Bóng đá: dẫn bóng bằng mu giữa bàn chân",
+  "term": 2,
+  "desc": "Thể thao tự chọn",
+  "questions": [
+   {
+    "text": "Dẫn bóng là:",
+    "options": [
+     "ném",
+     "đá",
+     "dừng",
+     "điều khiển bóng khi di chuyển"
+    ],
+    "answer": 3,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Mu giữa bàn chân:",
+    "options": [
+     "phần giữa phía trên bàn chân",
+     "gót",
+     "mũi",
+     "lòng"
+    ],
+    "answer": 0,
+    "explain": "Vị trí."
+   },
+   {
+    "text": "Khi dẫn bóng nên:",
+    "options": [
+     "đá mạnh",
+     "dừng",
+     "chạm nhẹ, mắt nhìn bóng và sân",
+     "không nhìn"
+    ],
+    "answer": 2,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Bóng cách chân:",
+    "options": [
+     "sát",
+     "xa",
+     "vừa tầm",
+     "rất xa"
+    ],
+    "answer": 2,
+    "explain": "Khoảng."
+   },
+   {
+    "text": "Dẫn bóng thắng đối thủ bằng:",
+    "options": [
+     "đá",
+     "chạy",
+     "đổi hướng, che bóng",
+     "không"
+    ],
+    "answer": 2,
+    "explain": "Chiến thuật."
+   },
+   {
+    "text": "Tốc độ dẫn bóng:",
+    "options": [
+     "thay đổi linh hoạt",
+     "nhanh mãi",
+     "không",
+     "chậm"
+    ],
+    "answer": 0,
+    "explain": "Linh hoạt."
+   },
+   {
+    "text": "Luyện tập bằng:",
+    "options": [
+     "xem",
+     "ngồi",
+     "nghỉ",
+     "dẫn bóng qua cọc"
+    ],
+    "answer": 3,
+    "explain": "Luyện."
+   },
+   {
+    "text": "An toàn:",
+    "options": [
+     "đá",
+     "không",
+     "khởi động đủ",
+     "chạy"
+    ],
+    "answer": 2,
+    "explain": "An toàn."
+   }
+  ]
+ },
+ {
+  "id": 2917,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 17. Bóng rổ: kĩ thuật dẫn bóng",
+  "term": 2,
+  "desc": "Thể thao tự chọn",
+  "questions": [
+   {
+    "text": "Dẫn bóng bóng rổ dùng:",
+    "options": [
+     "đầu",
+     "vai",
+     "chân",
+     "bàn tay, vỗ bóng xuống đất"
+    ],
+    "answer": 3,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Khi dẫn bóng:",
+    "options": [
+     "dùng đầu ngón tay, không ôm",
+     "ôm",
+     "đá",
+     "ném"
+    ],
+    "answer": 0,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Luật cấm:",
+    "options": [
+     "dẫn",
+     "đi bước (đi quá 2 bước)",
+     "chuyền",
+     "ném"
+    ],
+    "answer": 1,
+    "explain": "Luật."
+   },
+   {
+    "text": "Chiều cao rổ chuẩn:",
+    "options": [
+     "4 m",
+     "5 m",
+     "2 m",
+     "3,05 m"
+    ],
+    "answer": 3,
+    "explain": "Luật."
+   },
+   {
+    "text": "Bóng rổ mỗi đội có trên sân:",
+    "options": [
+     "5 người",
+     "11",
+     "9",
+     "7"
+    ],
+    "answer": 0,
+    "explain": "Luật."
+   },
+   {
+    "text": "Giữ bóng khi có người kèm:",
+    "options": [
+     "ôm",
+     "không",
+     "cao",
+     "dẫn thấp, che bằng thân"
+    ],
+    "answer": 3,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Mắt khi dẫn bóng:",
+    "options": [
+     "nhắm",
+     "xuống",
+     "nhìn toàn sân",
+     "chỉ bóng"
+    ],
+    "answer": 2,
+    "explain": "Quan sát."
+   },
+   {
+    "text": "Dẫn bóng bằng:",
+    "options": [
+     "không",
+     "chân",
+     "hai tay cùng lúc",
+     "một tay"
+    ],
+    "answer": 3,
+    "explain": "Luật."
+   }
+  ]
+ },
+ {
+  "id": 2918,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 18. Bóng rổ: chuyền và bắt bóng hai tay trên đầu",
+  "term": 2,
+  "desc": "Thể thao tự chọn",
+  "questions": [
+   {
+    "text": "Chuyền bóng hai tay trên đầu:",
+    "options": [
+     "thấp",
+     "chân",
+     "một tay",
+     "đưa bóng lên cao, đẩy ra"
+    ],
+    "answer": 3,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Bắt bóng:",
+    "options": [
+     "ôm",
+     "không",
+     "hai tay đón, co khuỷu giảm lực",
+     "một tay"
+    ],
+    "answer": 2,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Lực chuyền đến từ:",
+    "options": [
+     "duỗi tay, gập cổ tay",
+     "không",
+     "chân",
+     "đầu"
+    ],
+    "answer": 0,
+    "explain": "Phối hợp."
+   },
+   {
+    "text": "Chuyền chính xác cần:",
+    "options": [
+     "quay",
+     "nhắm",
+     "ngắm mục tiêu",
+     "bỏ"
+    ],
+    "answer": 2,
+    "explain": "Chính xác."
+   },
+   {
+    "text": "Mục đích chuyền bóng:",
+    "options": [
+     "cướp",
+     "giữ",
+     "phối hợp đồng đội",
+     "ném"
+    ],
+    "answer": 2,
+    "explain": "Mục đích."
+   },
+   {
+    "text": "Bắt bóng khi:",
+    "options": [
+     "không",
+     "mắt nhìn bóng",
+     "quay",
+     "nhắm"
+    ],
+    "answer": 1,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Cự li chuyền:",
+    "options": [
+     "tùy chiến thuật",
+     "không",
+     "luôn gần",
+     "luôn xa"
+    ],
+    "answer": 0,
+    "explain": "Linh hoạt."
+   },
+   {
+    "text": "Cần luyện với:",
+    "options": [
+     "không",
+     "bạn tập",
+     "tường",
+     "một mình luôn"
+    ],
+    "answer": 1,
+    "explain": "Luyện."
+   }
+  ]
+ },
+ {
+  "id": 2919,
+  "subject": "Giáo dục thể chất",
+  "name": "Bài 19. Bóng rổ: hai bước ném rổ một tay dưới thấp",
+  "term": 2,
+  "desc": "Thể thao tự chọn",
+  "questions": [
+   {
+    "text": "Hai bước ném rổ bắt đầu với:",
+    "options": [
+     "bắt bóng khi chạy, bước 1–2, bật nhảy",
+     "quay",
+     "dừng",
+     "nằm"
+    ],
+    "answer": 0,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Ném rổ một tay dưới thấp (layup):",
+    "options": [
+     "xa",
+     "đưa bóng nhẹ vào rổ",
+     "ném mạnh",
+     "không"
+    ],
+    "answer": 1,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Chân giậm nhảy:",
+    "options": [
+     "không",
+     "cả hai",
+     "chân đối diện tay ném",
+     "cùng tay"
+    ],
+    "answer": 2,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Mắt nhìn:",
+    "options": [
+     "chân",
+     "khán giả",
+     "trần",
+     "tấm bảng/rổ"
+    ],
+    "answer": 3,
+    "explain": "Quan sát."
+   },
+   {
+    "text": "Bóng chạm bảng:",
+    "options": [
+     "có thể nảy vào rổ",
+     "luôn ra",
+     "không",
+     "luôn dừng"
+    ],
+    "answer": 0,
+    "explain": "Bảng."
+   },
+   {
+    "text": "Luật đi bước:",
+    "options": [
+     "không quá 2 bước khi cầm bóng",
+     "tùy",
+     "5",
+     "không"
+    ],
+    "answer": 0,
+    "explain": "Luật."
+   },
+   {
+    "text": "Tiếp đất:",
+    "options": [
+     "ngã",
+     "hai chân nhẹ nhàng",
+     "nằm",
+     "một chân"
+    ],
+    "answer": 1,
+    "explain": "An toàn."
+   },
+   {
+    "text": "Mục tiêu:",
+    "options": [
+     "ghi điểm",
+     "dừng",
+     "chuyền",
+     "nghỉ"
+    ],
+    "answer": 0,
+    "explain": "Ghi điểm."
+   }
+  ]
+ }
+]

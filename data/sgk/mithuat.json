@@ -1,0 +1,1554 @@
+[
+ {
+  "id": 3101,
+  "subject": "Mĩ thuật",
+  "name": "Bài 1. Hình tượng con người trong sáng tạo mĩ thuật",
+  "term": 1,
+  "desc": "Chủ đề 1. Hình tượng con người trong mĩ thuật",
+  "questions": [
+   {
+    "text": "Hình tượng con người trong mĩ thuật thể hiện qua:",
+    "options": [
+     "chỉ chữ",
+     "chỉ nhạc",
+     "tranh, tượng, chân dung",
+     "chỉ phim"
+    ],
+    "answer": 2,
+    "explain": "Hình thức."
+   },
+   {
+    "text": "Tỉ lệ cơ thể người cân đối thường cao khoảng:",
+    "options": [
+     "7–7,5 lần chiều cao đầu",
+     "20 lần",
+     "2 lần",
+     "15 lần"
+    ],
+    "answer": 0,
+    "explain": "Tỉ lệ."
+   },
+   {
+    "text": "Chân dung là tranh chủ yếu vẽ:",
+    "options": [
+     "trang trí",
+     "phong cảnh",
+     "tĩnh vật",
+     "khuôn mặt, thần thái con người"
+    ],
+    "answer": 3,
+    "explain": "Thể loại."
+   },
+   {
+    "text": "Để thể hiện cảm xúc nhân vật cần chú ý:",
+    "options": [
+     "tên",
+     "giá",
+     "nét mặt, dáng điệu",
+     "tuổi"
+    ],
+    "answer": 2,
+    "explain": "Biểu cảm."
+   },
+   {
+    "text": "Chất liệu vẽ tranh:",
+    "options": [
+     "màu nước, chì, sáp",
+     "sắt",
+     "gạch",
+     "cát"
+    ],
+    "answer": 0,
+    "explain": "Chất liệu."
+   },
+   {
+    "text": "Tượng là tác phẩm:",
+    "options": [
+     "điêu khắc ba chiều",
+     "ảnh",
+     "in",
+     "vẽ phẳng"
+    ],
+    "answer": 0,
+    "explain": "Điêu khắc."
+   },
+   {
+    "text": "Dáng người trong tranh có thể:",
+    "options": [
+     "chỉ động",
+     "không",
+     "động hoặc tĩnh",
+     "chỉ tĩnh"
+    ],
+    "answer": 2,
+    "explain": "Dáng."
+   },
+   {
+    "text": "Vẽ người cần quan sát:",
+    "options": [
+     "tỉ lệ, vận động",
+     "giá",
+     "tên",
+     "chỉ màu"
+    ],
+    "answer": 0,
+    "explain": "Quan sát."
+   }
+  ]
+ },
+ {
+  "id": 3102,
+  "subject": "Mĩ thuật",
+  "name": "Bài 2. Một số dạng bố cục trong tranh sinh hoạt",
+  "term": 1,
+  "desc": "Chủ đề 1. Hình tượng con người trong mĩ thuật",
+  "questions": [
+   {
+    "text": "Bố cục là:",
+    "options": [
+     "màu",
+     "bút",
+     "giấy",
+     "sắp xếp các hình, mảng trong tranh"
+    ],
+    "answer": 3,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Bố cục cân đối là bố cục:",
+    "options": [
+     "rối",
+     "lệch hẳn",
+     "không có",
+     "hai bên hài hòa"
+    ],
+    "answer": 3,
+    "explain": "Dạng."
+   },
+   {
+    "text": "Bố cục tập trung có:",
+    "options": [
+     "không",
+     "trọng tâm ở giữa/nổi bật",
+     "nhiều",
+     "rối"
+    ],
+    "answer": 1,
+    "explain": "Dạng."
+   },
+   {
+    "text": "Tranh sinh hoạt vẽ về:",
+    "options": [
+     "tĩnh vật",
+     "thiên nhiên",
+     "trừu tượng",
+     "cuộc sống hằng ngày"
+    ],
+    "answer": 3,
+    "explain": "Thể loại."
+   },
+   {
+    "text": "Mảng chính, mảng phụ giúp:",
+    "options": [
+     "rối",
+     "trống",
+     "đơn điệu",
+     "tạo trọng tâm"
+    ],
+    "answer": 3,
+    "explain": "Vai trò."
+   },
+   {
+    "text": "Gần và xa trong tranh tạo:",
+    "options": [
+     "giá",
+     "không gian",
+     "chữ",
+     "nhạc"
+    ],
+    "answer": 1,
+    "explain": "Phối cảnh."
+   },
+   {
+    "text": "Bố cục có đường nét, màu sắc:",
+    "options": [
+     "thừa",
+     "rối",
+     "hài hòa",
+     "không"
+    ],
+    "answer": 2,
+    "explain": "Yêu cầu."
+   },
+   {
+    "text": "Nhịp điệu trong bố cục là:",
+    "options": [
+     "trống",
+     "im",
+     "rối",
+     "sự lặp lại, nhấn nhá"
+    ],
+    "answer": 3,
+    "explain": "Nhịp điệu."
+   }
+  ]
+ },
+ {
+  "id": 3103,
+  "subject": "Mĩ thuật",
+  "name": "Bài 3. Nghệ thuật truyền thống",
+  "term": 1,
+  "desc": "Chủ đề 2. Vẻ đẹp trong nghệ thuật truyền thống",
+  "questions": [
+   {
+    "text": "Tranh Đông Hồ là tranh:",
+    "options": [
+     "ảnh",
+     "kĩ thuật số",
+     "dân gian khắc gỗ",
+     "sơn dầu"
+    ],
+    "answer": 2,
+    "explain": "Loại."
+   },
+   {
+    "text": "Tranh Đông Hồ thuộc tỉnh:",
+    "options": [
+     "Cà Mau",
+     "Bắc Ninh",
+     "Huế",
+     "Hà Giang"
+    ],
+    "answer": 1,
+    "explain": "Địa phương."
+   },
+   {
+    "text": "Màu tranh Đông Hồ lấy từ:",
+    "options": [
+     "tự nhiên (lá, hoa, sò)",
+     "kim loại",
+     "nhựa",
+     "hóa chất"
+    ],
+    "answer": 0,
+    "explain": "Màu."
+   },
+   {
+    "text": "Tranh Hàng Trống là tranh:",
+    "options": [
+     "miền Nam",
+     "dân gian ở Hà Nội",
+     "Huế",
+     "Tây Nguyên"
+    ],
+    "answer": 1,
+    "explain": "Loại."
+   },
+   {
+    "text": "Nghệ thuật truyền thống phản ánh:",
+    "options": [
+     "tương lai",
+     "du lịch",
+     "đời sống, tín ngưỡng, ước vọng",
+     "công nghệ"
+    ],
+    "answer": 2,
+    "explain": "Nội dung."
+   },
+   {
+    "text": "Điêu khắc đình làng là:",
+    "options": [
+     "kĩ thuật số",
+     "nghệ thuật gỗ truyền thống",
+     "ảnh",
+     "tranh sơn dầu"
+    ],
+    "answer": 1,
+    "explain": "Loại."
+   },
+   {
+    "text": "Giữ gìn nghệ thuật truyền thống là:",
+    "options": [
+     "quên",
+     "bỏ",
+     "bảo tồn văn hóa",
+     "chê"
+    ],
+    "answer": 2,
+    "explain": "Ý nghĩa."
+   },
+   {
+    "text": "Hoa văn truyền thống thường:",
+    "options": [
+     "chữ",
+     "cách điệu hoa, lá, chim thú",
+     "số",
+     "ảnh"
+    ],
+    "answer": 1,
+    "explain": "Đặc điểm."
+   }
+  ]
+ },
+ {
+  "id": 3104,
+  "subject": "Mĩ thuật",
+  "name": "Bài 4. Thiết kế trang phục với hoa văn dân tộc thiểu số",
+  "term": 1,
+  "desc": "Chủ đề 2. Vẻ đẹp trong nghệ thuật truyền thống",
+  "questions": [
+   {
+    "text": "Hoa văn thổ cẩm thường là:",
+    "options": [
+     "số",
+     "chữ",
+     "ảnh",
+     "hình học, cách điệu"
+    ],
+    "answer": 3,
+    "explain": "Đặc điểm."
+   },
+   {
+    "text": "Trang phục dân tộc thể hiện:",
+    "options": [
+     "bản sắc văn hóa",
+     "giá",
+     "tuổi",
+     "thời tiết"
+    ],
+    "answer": 0,
+    "explain": "Ý nghĩa."
+   },
+   {
+    "text": "Họa tiết lặp lại tạo:",
+    "options": [
+     "nhịp điệu",
+     "trống",
+     "xấu",
+     "rối"
+    ],
+    "answer": 0,
+    "explain": "Hiệu quả."
+   },
+   {
+    "text": "Màu sắc rực rỡ như:",
+    "options": [
+     "đỏ, vàng, xanh, tím",
+     "chỉ đen",
+     "chỉ trắng",
+     "chỉ xám"
+    ],
+    "answer": 0,
+    "explain": "Đặc trưng."
+   },
+   {
+    "text": "Thiết kế cần:",
+    "options": [
+     "trống",
+     "hài hòa màu, hoa văn",
+     "lộn xộn",
+     "chồng"
+    ],
+    "answer": 1,
+    "explain": "Yêu cầu."
+   },
+   {
+    "text": "Thổ cẩm dệt bằng:",
+    "options": [
+     "sợi nhuộm màu",
+     "kim loại",
+     "nhựa",
+     "giấy"
+    ],
+    "answer": 0,
+    "explain": "Chất liệu."
+   },
+   {
+    "text": "Ý tưởng thiết kế bắt đầu từ:",
+    "options": [
+     "ngủ",
+     "bán",
+     "tìm hiểu hoa văn",
+     "chơi"
+    ],
+    "answer": 2,
+    "explain": "Quy trình."
+   },
+   {
+    "text": "Tôn trọng văn hóa dân tộc là:",
+    "options": [
+     "bỏ",
+     "đổi hết",
+     "chê",
+     "không sao chép sai lệch, giữ nét đẹp"
+    ],
+    "answer": 3,
+    "explain": "Thái độ."
+   }
+  ]
+ },
+ {
+  "id": 3105,
+  "subject": "Mĩ thuật",
+  "name": "Bài 5. Tác phẩm hội họa chủ đề Niềm vui, hạnh phúc",
+  "term": 1,
+  "desc": "Chủ đề 3. Niềm vui, hạnh phúc",
+  "questions": [
+   {
+    "text": "Màu sắc thể hiện niềm vui thường là:",
+    "options": [
+     "đen",
+     "xám",
+     "màu tươi, ấm",
+     "màu u tối"
+    ],
+    "answer": 2,
+    "explain": "Màu."
+   },
+   {
+    "text": "Màu nóng gồm:",
+    "options": [
+     "đen",
+     "xám",
+     "đỏ, cam, vàng",
+     "xanh dương, tím"
+    ],
+    "answer": 2,
+    "explain": "Màu."
+   },
+   {
+    "text": "Hội họa là nghệ thuật:",
+    "options": [
+     "tượng",
+     "múa",
+     "nhạc",
+     "vẽ trên mặt phẳng"
+    ],
+    "answer": 3,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Để thể hiện hạnh phúc, tranh thường vẽ:",
+    "options": [
+     "đau",
+     "buồn",
+     "chiến tranh",
+     "gia đình, bạn bè, hoạt động vui"
+    ],
+    "answer": 3,
+    "explain": "Nội dung."
+   },
+   {
+    "text": "Đường nét mềm mại gợi cảm giác:",
+    "options": [
+     "cứng",
+     "lạnh",
+     "dữ",
+     "nhẹ nhàng, vui"
+    ],
+    "answer": 3,
+    "explain": "Đường nét."
+   },
+   {
+    "text": "Cảm xúc của người vẽ:",
+    "options": [
+     "giá",
+     "ảnh hưởng đến tác phẩm",
+     "không đáng kể",
+     "không"
+    ],
+    "answer": 1,
+    "explain": "Biểu cảm."
+   },
+   {
+    "text": "Tranh có chủ đề rõ giúp:",
+    "options": [
+     "không",
+     "người xem hiểu thông điệp",
+     "mờ",
+     "rối"
+    ],
+    "answer": 1,
+    "explain": "Chủ đề."
+   },
+   {
+    "text": "Chất liệu thường dùng:",
+    "options": [
+     "màu bột, sáp, màu nước",
+     "gỗ",
+     "cát",
+     "đá"
+    ],
+    "answer": 0,
+    "explain": "Chất liệu."
+   }
+  ]
+ },
+ {
+  "id": 3106,
+  "subject": "Mĩ thuật",
+  "name": "Bài 6. Thiết kế quà sinh nhật từ vật liệu sẵn có",
+  "term": 1,
+  "desc": "Chủ đề 3. Niềm vui, hạnh phúc",
+  "questions": [
+   {
+    "text": "Vật liệu tái sử dụng như:",
+    "options": [
+     "thép",
+     "giấy, hộp, vải cũ",
+     "nhựa mới",
+     "xi măng"
+    ],
+    "answer": 1,
+    "explain": "Vật liệu."
+   },
+   {
+    "text": "Làm quà từ vật liệu sẵn có giúp:",
+    "options": [
+     "gây rác",
+     "tốn",
+     "tiết kiệm, bảo vệ môi trường",
+     "xấu"
+    ],
+    "answer": 2,
+    "explain": "Lợi ích."
+   },
+   {
+    "text": "Thiệp sinh nhật cần:",
+    "options": [
+     "chỉ giấy",
+     "lời chúc, hình trang trí",
+     "chỉ chữ",
+     "trống"
+    ],
+    "answer": 1,
+    "explain": "Nội dung."
+   },
+   {
+    "text": "Trang trí hài hòa cần:",
+    "options": [
+     "màu, hình cân đối",
+     "trống",
+     "thừa",
+     "rối"
+    ],
+    "answer": 0,
+    "explain": "Yêu cầu."
+   },
+   {
+    "text": "Gói quà đẹp cần:",
+    "options": [
+     "ném",
+     "xé",
+     "chọn giấy, nơ phù hợp",
+     "để"
+    ],
+    "answer": 2,
+    "explain": "Kĩ năng."
+   },
+   {
+    "text": "Ý tưởng độc đáo thể hiện:",
+    "options": [
+     "lười",
+     "sao chép",
+     "bỏ",
+     "sự sáng tạo"
+    ],
+    "answer": 3,
+    "explain": "Sáng tạo."
+   },
+   {
+    "text": "Các bước làm quà:",
+    "options": [
+     "không",
+     "ý tưởng – chuẩn bị – thực hiện – hoàn thiện",
+     "ngẫu nhiên",
+     "một bước"
+    ],
+    "answer": 1,
+    "explain": "Quy trình."
+   },
+   {
+    "text": "Tặng quà thể hiện:",
+    "options": [
+     "tình cảm",
+     "ép",
+     "giá",
+     "nợ"
+    ],
+    "answer": 0,
+    "explain": "Ý nghĩa."
+   }
+  ]
+ },
+ {
+  "id": 3107,
+  "subject": "Mĩ thuật",
+  "name": "Bài 7. Một số trường phái mĩ thuật phương Tây thời kì hiện đại",
+  "term": 1,
+  "desc": "Chủ đề 4. Mĩ thuật thế giới thời kì hiện đại",
+  "questions": [
+   {
+    "text": "Trường phái Ấn tượng nổi tiếng với họa sĩ:",
+    "options": [
+     "Dalí",
+     "Picasso",
+     "Leonardo",
+     "Claude Monet"
+    ],
+    "answer": 3,
+    "explain": "Trường phái."
+   },
+   {
+    "text": "Pablo Picasso sáng lập trường phái:",
+    "options": [
+     "ấn tượng",
+     "cổ điển",
+     "siêu thực",
+     "lập thể"
+    ],
+    "answer": 3,
+    "explain": "Lập thể."
+   },
+   {
+    "text": "Salvador Dalí thuộc trường phái:",
+    "options": [
+     "ấn tượng",
+     "cổ điển",
+     "lập thể",
+     "siêu thực"
+    ],
+    "answer": 3,
+    "explain": "Siêu thực."
+   },
+   {
+    "text": "Vincent van Gogh là họa sĩ nước:",
+    "options": [
+     "Tây Ban Nha",
+     "Pháp",
+     "Hà Lan",
+     "Ý"
+    ],
+    "answer": 2,
+    "explain": "Họa sĩ."
+   },
+   {
+    "text": "Tranh Ấn tượng chú trọng:",
+    "options": [
+     "khối",
+     "ánh sáng, màu sắc tức thời",
+     "chi tiết tỉ mỉ",
+     "đen trắng"
+    ],
+    "answer": 1,
+    "explain": "Đặc điểm."
+   },
+   {
+    "text": "Tranh Lập thể chia đối tượng thành:",
+    "options": [
+     "chi tiết thực",
+     "hạt",
+     "nét cong",
+     "các khối hình học"
+    ],
+    "answer": 3,
+    "explain": "Đặc điểm."
+   },
+   {
+    "text": "Thời kì hiện đại bắt đầu khoảng:",
+    "options": [
+     "cuối thế kỉ XIX",
+     "thế kỉ XII",
+     "thế kỉ XV",
+     "thế kỉ V"
+    ],
+    "answer": 0,
+    "explain": "Thời kì."
+   },
+   {
+    "text": "Khi xem tranh nên:",
+    "options": [
+     "bỏ",
+     "đoán",
+     "cảm nhận, tìm hiểu bối cảnh",
+     "chê"
+    ],
+    "answer": 2,
+    "explain": "Thưởng thức."
+   }
+  ]
+ },
+ {
+  "id": 3108,
+  "subject": "Mĩ thuật",
+  "name": "Bài 8. Nghệ thuật trang trí đồ gia dụng",
+  "term": 1,
+  "desc": "Chủ đề 4. Mĩ thuật thế giới thời kì hiện đại",
+  "questions": [
+   {
+    "text": "Đồ gia dụng là:",
+    "options": [
+     "đồ nghề",
+     "vũ khí",
+     "đồ chơi",
+     "đồ dùng trong gia đình"
+    ],
+    "answer": 3,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Trang trí cần chú ý:",
+    "options": [
+     "hình dáng, công năng, thẩm mĩ",
+     "chỉ đẹp",
+     "không",
+     "chỉ giá"
+    ],
+    "answer": 0,
+    "explain": "Yêu cầu."
+   },
+   {
+    "text": "Họa tiết có thể:",
+    "options": [
+     "không",
+     "chỉ một",
+     "rối",
+     "lặp lại, đối xứng"
+    ],
+    "answer": 3,
+    "explain": "Cách."
+   },
+   {
+    "text": "Chất liệu trang trí:",
+    "options": [
+     "điện",
+     "sơn, vẽ, dán",
+     "nước",
+     "khí"
+    ],
+    "answer": 1,
+    "explain": "Chất liệu."
+   },
+   {
+    "text": "Trang trí lọ, cốc, đĩa giúp:",
+    "options": [
+     "sản phẩm đẹp, độc đáo",
+     "xấu",
+     "nặng",
+     "hỏng"
+    ],
+    "answer": 0,
+    "explain": "Lợi ích."
+   },
+   {
+    "text": "Màu sắc cần:",
+    "options": [
+     "rối",
+     "lệch",
+     "trái",
+     "hài hòa với đồ vật"
+    ],
+    "answer": 3,
+    "explain": "Màu."
+   },
+   {
+    "text": "Ý tưởng đến từ:",
+    "options": [
+     "tên",
+     "thiên nhiên, văn hóa",
+     "giá",
+     "không"
+    ],
+    "answer": 1,
+    "explain": "Nguồn."
+   },
+   {
+    "text": "Giữ vệ sinh khi trang trí:",
+    "options": [
+     "không",
+     "dùng màu an toàn",
+     "bỏ",
+     "tùy"
+    ],
+    "answer": 1,
+    "explain": "An toàn."
+   }
+  ]
+ },
+ {
+  "id": 3109,
+  "subject": "Mĩ thuật",
+  "name": "Bài 9. Vẻ đẹp của người lao động trong sáng tạo mĩ thuật",
+  "term": 2,
+  "desc": "Chủ đề 5. Vẻ đẹp trong lao động",
+  "questions": [
+   {
+    "text": "Tranh về lao động thể hiện:",
+    "options": [
+     "thiên nhiên",
+     "tĩnh vật",
+     "vẻ đẹp của người lao động",
+     "trừu tượng"
+    ],
+    "answer": 2,
+    "explain": "Chủ đề."
+   },
+   {
+    "text": "Họa sĩ thể hiện lao động bằng:",
+    "options": [
+     "nhạc",
+     "số",
+     "dáng người, công cụ, bối cảnh",
+     "chữ"
+    ],
+    "answer": 2,
+    "explain": "Cách."
+   },
+   {
+    "text": "Dáng người đang làm việc là:",
+    "options": [
+     "cứng",
+     "động",
+     "không",
+     "tĩnh"
+    ],
+    "answer": 1,
+    "explain": "Dáng."
+   },
+   {
+    "text": "Màu sắc khỏe khoắn gợi:",
+    "options": [
+     "yếu",
+     "buồn",
+     "lạnh",
+     "sức sống"
+    ],
+    "answer": 3,
+    "explain": "Hiệu quả."
+   },
+   {
+    "text": "Tôn vinh lao động là:",
+    "options": [
+     "trân trọng người làm việc",
+     "chê",
+     "bỏ",
+     "quên"
+    ],
+    "answer": 0,
+    "explain": "Ý nghĩa."
+   },
+   {
+    "text": "Bố cục tranh lao động:",
+    "options": [
+     "chỉ nền",
+     "rối",
+     "có trọng tâm là người, công việc",
+     "trống"
+    ],
+    "answer": 2,
+    "explain": "Bố cục."
+   },
+   {
+    "text": "Vẽ chân dung người lao động cần:",
+    "options": [
+     "bỏ",
+     "quan sát thực tế",
+     "tưởng tượng hoàn toàn",
+     "sao chép"
+    ],
+    "answer": 1,
+    "explain": "Quan sát."
+   },
+   {
+    "text": "Mĩ thuật phản ánh:",
+    "options": [
+     "chỉ giải trí",
+     "đời sống xã hội",
+     "giá",
+     "không"
+    ],
+    "answer": 1,
+    "explain": "Vai trò."
+   }
+  ]
+ },
+ {
+  "id": 3110,
+  "subject": "Mĩ thuật",
+  "name": "Bài 10. Nghệ thuật trổ giấy trong trang trí",
+  "term": 2,
+  "desc": "Chủ đề 5. Vẻ đẹp trong lao động",
+  "questions": [
+   {
+    "text": "Trổ giấy là:",
+    "options": [
+     "vẽ",
+     "cắt, khoét giấy tạo hình",
+     "nặn",
+     "in"
+    ],
+    "answer": 1,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Dụng cụ trổ giấy:",
+    "options": [
+     "cọ",
+     "búa",
+     "bút",
+     "kéo, dao rọc giấy"
+    ],
+    "answer": 3,
+    "explain": "Dụng cụ."
+   },
+   {
+    "text": "Họa tiết trổ giấy thường:",
+    "options": [
+     "chữ",
+     "đối xứng, hoa văn",
+     "ảnh",
+     "số"
+    ],
+    "answer": 1,
+    "explain": "Đặc điểm."
+   },
+   {
+    "text": "Trổ giấy dùng trang trí:",
+    "options": [
+     "thuyền",
+     "xe",
+     "thiệp, đèn, cửa sổ",
+     "nhà"
+    ],
+    "answer": 2,
+    "explain": "Ứng dụng."
+   },
+   {
+    "text": "An toàn khi trổ giấy:",
+    "options": [
+     "ném",
+     "chạy",
+     "cẩn thận dùng dao",
+     "không"
+    ],
+    "answer": 2,
+    "explain": "An toàn."
+   },
+   {
+    "text": "Gấp giấy trước khi cắt tạo:",
+    "options": [
+     "không",
+     "rách",
+     "họa tiết lặp đối xứng",
+     "mờ"
+    ],
+    "answer": 2,
+    "explain": "Kĩ thuật."
+   },
+   {
+    "text": "Mảng đặc – mảng rỗng tạo:",
+    "options": [
+     "mờ",
+     "rối",
+     "hiệu quả tương phản",
+     "trống"
+    ],
+    "answer": 2,
+    "explain": "Hiệu quả."
+   },
+   {
+    "text": "Giấy màu giúp:",
+    "options": [
+     "tăng thẩm mĩ",
+     "rối",
+     "xấu",
+     "nặng"
+    ],
+    "answer": 0,
+    "explain": "Chất liệu."
+   }
+  ]
+ },
+ {
+  "id": 3111,
+  "subject": "Mĩ thuật",
+  "name": "Bài 11. Phương tiện giao thông công cộng trong sáng tạo mĩ thuật",
+  "term": 2,
+  "desc": "Chủ đề 6. Giao thông công cộng trong sáng tạo mĩ thuật",
+  "questions": [
+   {
+    "text": "Phương tiện giao thông công cộng:",
+    "options": [
+     "xe buýt, tàu điện",
+     "xe đạp riêng",
+     "xe riêng",
+     "xe đồ chơi"
+    ],
+    "answer": 0,
+    "explain": "Ví dụ."
+   },
+   {
+    "text": "Lợi ích:",
+    "options": [
+     "tăng khói",
+     "giảm ùn tắc, ô nhiễm",
+     "ồn",
+     "tăng xe"
+    ],
+    "answer": 1,
+    "explain": "Lợi ích."
+   },
+   {
+    "text": "Vẽ phương tiện cần chú ý:",
+    "options": [
+     "giá",
+     "chỉ chữ",
+     "hình khối, tỉ lệ",
+     "chỉ màu"
+    ],
+    "answer": 2,
+    "explain": "Quan sát."
+   },
+   {
+    "text": "Bố cục tranh giao thông:",
+    "options": [
+     "chỉ nền",
+     "trống",
+     "có phương tiện, người, nền",
+     "rối"
+    ],
+    "answer": 2,
+    "explain": "Bố cục."
+   },
+   {
+    "text": "Tranh cổ động giao thông có:",
+    "options": [
+     "trống",
+     "hình ảnh và khẩu hiệu",
+     "chỉ chữ",
+     "chỉ hình"
+    ],
+    "answer": 1,
+    "explain": "Thể loại."
+   },
+   {
+    "text": "Nên sử dụng giao thông công cộng để:",
+    "options": [
+     "ồn",
+     "bảo vệ môi trường",
+     "tốn",
+     "chậm luôn"
+    ],
+    "answer": 1,
+    "explain": "Ý thức."
+   },
+   {
+    "text": "Màu sắc nổi bật giúp:",
+    "options": [
+     "chìm",
+     "mờ",
+     "rối",
+     "dễ nhận biết"
+    ],
+    "answer": 3,
+    "explain": "Màu."
+   },
+   {
+    "text": "Chất liệu thể hiện:",
+    "options": [
+     "sắt",
+     "cát",
+     "gỗ",
+     "màu nước, giấy cắt dán"
+    ],
+    "answer": 3,
+    "explain": "Chất liệu."
+   }
+  ]
+ },
+ {
+  "id": 3112,
+  "subject": "Mĩ thuật",
+  "name": "Bài 12. Thiết kế, trang trí áo phông",
+  "term": 2,
+  "desc": "Chủ đề 6. Giao thông công cộng trong sáng tạo mĩ thuật",
+  "questions": [
+   {
+    "text": "Thiết kế áo phông cần:",
+    "options": [
+     "chỉ giá",
+     "chỉ chữ",
+     "không",
+     "ý tưởng, họa tiết, màu"
+    ],
+    "answer": 3,
+    "explain": "Yêu cầu."
+   },
+   {
+    "text": "Họa tiết phù hợp với:",
+    "options": [
+     "không",
+     "chủ đề, người mặc",
+     "giá",
+     "màu bất kì"
+    ],
+    "answer": 1,
+    "explain": "Phù hợp."
+   },
+   {
+    "text": "Bố cục họa tiết thường ở:",
+    "options": [
+     "gấu",
+     "ngực, lưng, tay",
+     "cổ",
+     "không"
+    ],
+    "answer": 1,
+    "explain": "Vị trí."
+   },
+   {
+    "text": "Vẽ áo bằng:",
+    "options": [
+     "mực",
+     "bút chì",
+     "sơn nhà",
+     "màu vải chuyên dụng"
+    ],
+    "answer": 3,
+    "explain": "Chất liệu."
+   },
+   {
+    "text": "Màu sắc cần:",
+    "options": [
+     "giống nền",
+     "mờ",
+     "rối",
+     "hài hòa, nổi bật"
+    ],
+    "answer": 3,
+    "explain": "Màu."
+   },
+   {
+    "text": "Phác thảo giúp:",
+    "options": [
+     "mất thời gian",
+     "rối",
+     "hình dung thiết kế",
+     "bỏ"
+    ],
+    "answer": 2,
+    "explain": "Quy trình."
+   },
+   {
+    "text": "Trang phục thể hiện:",
+    "options": [
+     "tuổi",
+     "cân nặng",
+     "giá",
+     "cá tính, sở thích"
+    ],
+    "answer": 3,
+    "explain": "Ý nghĩa."
+   },
+   {
+    "text": "Tái chế áo cũ giúp:",
+    "options": [
+     "rác",
+     "không",
+     "bảo vệ môi trường",
+     "tốn"
+    ],
+    "answer": 2,
+    "explain": "Lợi ích."
+   }
+  ]
+ },
+ {
+  "id": 3113,
+  "subject": "Mĩ thuật",
+  "name": "Bài 13. Một số tác giả, tác phẩm mĩ thuật Việt Nam thời kì hiện đại",
+  "term": 2,
+  "desc": "Chủ đề 7. Mĩ thuật Việt Nam trong thời kì hiện đại",
+  "questions": [
+   {
+    "text": "Họa sĩ Tô Ngọc Vân nổi tiếng với:",
+    "options": [
+     "Gióng",
+     "Em Thúy",
+     "Bình Ngô",
+     "Thiếu nữ bên hoa huệ"
+    ],
+    "answer": 3,
+    "explain": "Tác phẩm."
+   },
+   {
+    "text": "Trần Văn Cẩn vẽ:",
+    "options": [
+     "Thiếu nữ",
+     "Gióng",
+     "Bình",
+     "Em Thúy"
+    ],
+    "answer": 3,
+    "explain": "Tác phẩm."
+   },
+   {
+    "text": "Nguyễn Phan Chánh nổi tiếng với tranh:",
+    "options": [
+     "khắc",
+     "sơn dầu",
+     "in",
+     "lụa"
+    ],
+    "answer": 3,
+    "explain": "Chất liệu."
+   },
+   {
+    "text": "Trường Mĩ thuật Đông Dương thành lập năm:",
+    "options": [
+     "1925",
+     "1975",
+     "1900",
+     "1945"
+    ],
+    "answer": 0,
+    "explain": "Lịch sử."
+   },
+   {
+    "text": "Mĩ thuật hiện đại Việt Nam kết hợp:",
+    "options": [
+     "chỉ cổ",
+     "chỉ phương Tây",
+     "không",
+     "truyền thống và hiện đại"
+    ],
+    "answer": 3,
+    "explain": "Đặc điểm."
+   },
+   {
+    "text": "Tranh sơn mài là:",
+    "options": [
+     "in",
+     "chất liệu truyền thống Việt Nam",
+     "chất liệu mới nhập",
+     "ảnh"
+    ],
+    "answer": 1,
+    "explain": "Chất liệu."
+   },
+   {
+    "text": "Tác phẩm 'Em Thúy' của:",
+    "options": [
+     "Tô Ngọc Vân",
+     "Nguyễn Gia Trí",
+     "Bùi Xuân Phái",
+     "Trần Văn Cẩn"
+    ],
+    "answer": 3,
+    "explain": "Tác giả."
+   },
+   {
+    "text": "Họa sĩ Bùi Xuân Phái nổi tiếng với:",
+    "options": [
+     "biển",
+     "núi",
+     "chân dung",
+     "phố cổ Hà Nội"
+    ],
+    "answer": 3,
+    "explain": "Đề tài."
+   }
+  ]
+ },
+ {
+  "id": 3114,
+  "subject": "Mĩ thuật",
+  "name": "Bài 14. Nghệ thuật thiết kế Việt Nam thời kì hiện đại",
+  "term": 2,
+  "desc": "Chủ đề 7. Mĩ thuật Việt Nam trong thời kì hiện đại",
+  "questions": [
+   {
+    "text": "Thiết kế gồm:",
+    "options": [
+     "không",
+     "chỉ tượng",
+     "đồ họa, thời trang, nội thất",
+     "chỉ vẽ"
+    ],
+    "answer": 2,
+    "explain": "Lĩnh vực."
+   },
+   {
+    "text": "Thiết kế đồ họa tạo:",
+    "options": [
+     "logo, áp phích, bao bì",
+     "tượng",
+     "phim",
+     "nhạc"
+    ],
+    "answer": 0,
+    "explain": "Sản phẩm."
+   },
+   {
+    "text": "Logo là:",
+    "options": [
+     "bài",
+     "tranh",
+     "tượng",
+     "biểu tượng nhận diện"
+    ],
+    "answer": 3,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Thiết kế tốt cần:",
+    "options": [
+     "đẹp, tiện, dễ nhận biết",
+     "to",
+     "rối",
+     "mờ"
+    ],
+    "answer": 0,
+    "explain": "Yêu cầu."
+   },
+   {
+    "text": "Thiết kế Việt Nam khai thác:",
+    "options": [
+     "chỉ nước ngoài",
+     "chữ",
+     "hoa văn truyền thống",
+     "không"
+    ],
+    "answer": 2,
+    "explain": "Nét riêng."
+   },
+   {
+    "text": "Thiết kế thời trang là thiết kế:",
+    "options": [
+     "xe",
+     "điện",
+     "nhà",
+     "trang phục"
+    ],
+    "answer": 3,
+    "explain": "Lĩnh vực."
+   },
+   {
+    "text": "Thiết kế nội thất là:",
+    "options": [
+     "xây",
+     "cắt",
+     "vẽ ngoài",
+     "bố trí, trang trí không gian trong nhà"
+    ],
+    "answer": 3,
+    "explain": "Lĩnh vực."
+   },
+   {
+    "text": "Áp phích dùng để:",
+    "options": [
+     "bán",
+     "nghe",
+     "trang trí tượng",
+     "truyền tải thông điệp"
+    ],
+    "answer": 3,
+    "explain": "Công dụng."
+   }
+  ]
+ },
+ {
+  "id": 3115,
+  "subject": "Mĩ thuật",
+  "name": "Bài 15. Ngành, nghề liên quan đến mĩ thuật tạo hình",
+  "term": 2,
+  "desc": "Chủ đề 8. Hướng nghiệp",
+  "questions": [
+   {
+    "text": "Nghề mĩ thuật tạo hình gồm:",
+    "options": [
+     "kĩ sư",
+     "luật sư",
+     "bác sĩ",
+     "họa sĩ, nhà điêu khắc"
+    ],
+    "answer": 3,
+    "explain": "Nghề."
+   },
+   {
+    "text": "Họa sĩ sáng tác:",
+    "options": [
+     "máy",
+     "luật",
+     "thuốc",
+     "tranh"
+    ],
+    "answer": 3,
+    "explain": "Công việc."
+   },
+   {
+    "text": "Nhà điêu khắc làm:",
+    "options": [
+     "nhạc",
+     "tượng",
+     "phim",
+     "tranh"
+    ],
+    "answer": 1,
+    "explain": "Công việc."
+   },
+   {
+    "text": "Nhà thiết kế đồ họa làm:",
+    "options": [
+     "ấn phẩm, logo",
+     "thuốc",
+     "nhạc",
+     "tượng"
+    ],
+    "answer": 0,
+    "explain": "Công việc."
+   },
+   {
+    "text": "Giáo viên mĩ thuật dạy:",
+    "options": [
+     "lí",
+     "toán",
+     "hóa",
+     "kiến thức, kĩ năng mĩ thuật"
+    ],
+    "answer": 3,
+    "explain": "Công việc."
+   },
+   {
+    "text": "Để theo ngành cần:",
+    "options": [
+     "bỏ",
+     "năng khiếu, rèn luyện",
+     "không",
+     "lười"
+    ],
+    "answer": 1,
+    "explain": "Yêu cầu."
+   },
+   {
+    "text": "Môi trường làm việc:",
+    "options": [
+     "biển",
+     "mỏ",
+     "bệnh viện",
+     "xưởng, studio, trường"
+    ],
+    "answer": 3,
+    "explain": "Nơi."
+   },
+   {
+    "text": "Chọn nghề cần dựa vào:",
+    "options": [
+     "tình cờ",
+     "giá",
+     "bạn",
+     "sở thích, năng lực"
+    ],
+    "answer": 3,
+    "explain": "Hướng nghiệp."
+   }
+  ]
+ },
+ {
+  "id": 3116,
+  "subject": "Mĩ thuật",
+  "name": "Bài 16. Đặc trưng của ngành, nghề liên quan đến mĩ thuật tạo hình",
+  "term": 2,
+  "desc": "Chủ đề 8. Hướng nghiệp",
+  "questions": [
+   {
+    "text": "Đặc trưng nghề mĩ thuật:",
+    "options": [
+     "sáng tạo, thẩm mĩ",
+     "cứng nhắc",
+     "lặp lại",
+     "máy móc"
+    ],
+    "answer": 0,
+    "explain": "Đặc điểm."
+   },
+   {
+    "text": "Phẩm chất cần có:",
+    "options": [
+     "kiên nhẫn, tỉ mỉ",
+     "ẩu",
+     "vội",
+     "lười"
+    ],
+    "answer": 0,
+    "explain": "Phẩm chất."
+   },
+   {
+    "text": "Kĩ năng cần:",
+    "options": [
+     "chỉ nói",
+     "chỉ đếm",
+     "quan sát, thể hiện",
+     "chỉ chạy"
+    ],
+    "answer": 2,
+    "explain": "Kĩ năng."
+   },
+   {
+    "text": "Họa sĩ thường làm việc:",
+    "options": [
+     "luôn một",
+     "không",
+     "độc lập hoặc theo nhóm",
+     "luôn nhóm"
+    ],
+    "answer": 2,
+    "explain": "Hình thức."
+   },
+   {
+    "text": "Thu nhập nghề phụ thuộc:",
+    "options": [
+     "năng lực và tác phẩm",
+     "tên",
+     "tỉnh",
+     "tuổi"
+    ],
+    "answer": 0,
+    "explain": "Thu nhập."
+   },
+   {
+    "text": "Công nghệ giúp mĩ thuật:",
+    "options": [
+     "mất",
+     "sáng tạo kĩ thuật số",
+     "cản",
+     "giảm"
+    ],
+    "answer": 1,
+    "explain": "Hiện đại."
+   },
+   {
+    "text": "Cần học tập:",
+    "options": [
+     "một lần",
+     "bỏ",
+     "liên tục, rèn luyện",
+     "không"
+    ],
+    "answer": 2,
+    "explain": "Phát triển."
+   },
+   {
+    "text": "Tôn trọng bản quyền tác phẩm là:",
+    "options": [
+     "không cần",
+     "sao chép",
+     "đạo đức nghề nghiệp",
+     "bỏ"
+    ],
+    "answer": 2,
+    "explain": "Đạo đức."
+   }
+  ]
+ }
+]

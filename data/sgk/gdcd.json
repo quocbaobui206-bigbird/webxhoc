@@ -1,0 +1,972 @@
+[
+ {
+  "id": 2801,
+  "subject": "Giáo dục công dân",
+  "name": "Bài 1. Tự hào về truyền thống dân tộc Việt Nam",
+  "term": 1,
+  "desc": "Giáo dục công dân 8",
+  "questions": [
+   {
+    "text": "Truyền thống dân tộc Việt Nam gồm:",
+    "options": [
+     "chia rẽ",
+     "ích kỉ",
+     "yêu nước, đoàn kết, nhân ái, cần cù",
+     "lười biếng"
+    ],
+    "answer": 2,
+    "explain": "Giá trị truyền thống."
+   },
+   {
+    "text": "Truyền thống yêu nước thể hiện qua:",
+    "options": [
+     "bỏ quê hương",
+     "các cuộc kháng chiến bảo vệ Tổ quốc",
+     "lười học",
+     "quay lưng"
+    ],
+    "answer": 1,
+    "explain": "Lịch sử."
+   },
+   {
+    "text": "Tự hào truyền thống cần:",
+    "options": [
+     "giữ gìn, phát huy",
+     "chê bai",
+     "quên",
+     "xóa bỏ"
+    ],
+    "answer": 0,
+    "explain": "Hành động."
+   },
+   {
+    "text": "Một truyền thống tốt đẹp là:",
+    "options": [
+     "lười lao động",
+     "uống nước nhớ nguồn",
+     "chia rẽ dân tộc",
+     "bỏ mặc người khó khăn"
+    ],
+    "answer": 1,
+    "explain": "Đều là truyền thống."
+   },
+   {
+    "text": "Học sinh thể hiện lòng tự hào bằng cách:",
+    "options": [
+     "gây gổ",
+     "học tập tốt, tôn trọng lịch sử",
+     "chê bai",
+     "quên"
+    ],
+    "answer": 1,
+    "explain": "Hành vi."
+   },
+   {
+    "text": "Di sản văn hóa vật thể ví dụ:",
+    "options": [
+     "Hoàng thành Thăng Long",
+     "lễ hội",
+     "bài hát",
+     "câu chuyện"
+    ],
+    "answer": 0,
+    "explain": "Vật thể."
+   },
+   {
+    "text": "Phát huy truyền thống là:",
+    "options": [
+     "giữ nguyên không đổi",
+     "bỏ",
+     "kế thừa và làm cho tốt hơn",
+     "quên"
+    ],
+    "answer": 2,
+    "explain": "Ý nghĩa."
+   },
+   {
+    "text": "Biểu hiện thiếu tự hào dân tộc:",
+    "options": [
+     "tham gia lễ hội",
+     "coi thường văn hóa dân tộc",
+     "giữ nghề truyền thống",
+     "học sử"
+    ],
+    "answer": 1,
+    "explain": "Biểu hiện sai."
+   }
+  ]
+ },
+ {
+  "id": 2802,
+  "subject": "Giáo dục công dân",
+  "name": "Bài 2. Tôn trọng sự đa dạng của các dân tộc",
+  "term": 1,
+  "desc": "Giáo dục công dân 8",
+  "questions": [
+   {
+    "text": "Việt Nam có bao nhiêu dân tộc?",
+    "options": [
+     "10",
+     "100",
+     "24",
+     "54"
+    ],
+    "answer": 3,
+    "explain": "54 dân tộc."
+   },
+   {
+    "text": "Tôn trọng sự đa dạng là:",
+    "options": [
+     "tôn trọng văn hóa, phong tục của mọi dân tộc",
+     "tránh xa",
+     "kì thị",
+     "chê bai"
+    ],
+    "answer": 0,
+    "explain": "Thái độ."
+   },
+   {
+    "text": "Hành vi tôn trọng:",
+    "options": [
+     "chế giễu",
+     "tẩy chay",
+     "phân biệt",
+     "tìm hiểu, giao lưu văn hóa"
+    ],
+    "answer": 3,
+    "explain": "Hành vi."
+   },
+   {
+    "text": "Biểu hiện thiếu tôn trọng:",
+    "options": [
+     "hợp tác",
+     "phân biệt đối xử theo dân tộc",
+     "đoàn kết",
+     "học hỏi"
+    ],
+    "answer": 1,
+    "explain": "Sai."
+   },
+   {
+    "text": "Các dân tộc Việt Nam đều:",
+    "options": [
+     "khác quyền",
+     "không liên quan",
+     "bình đẳng, đoàn kết",
+     "cao thấp"
+    ],
+    "answer": 2,
+    "explain": "Hiến pháp."
+   },
+   {
+    "text": "Lễ hội Gầu Tào là của dân tộc:",
+    "options": [
+     "Ê-đê",
+     "Chăm",
+     "Kinh",
+     "H'Mông"
+    ],
+    "answer": 3,
+    "explain": "Văn hóa."
+   },
+   {
+    "text": "Sự đa dạng dân tộc làm văn hóa:",
+    "options": [
+     "phong phú",
+     "nghèo nàn",
+     "mất đi",
+     "giống nhau"
+    ],
+    "answer": 0,
+    "explain": "Ý nghĩa."
+   },
+   {
+    "text": "Cần phản đối:",
+    "options": [
+     "hợp tác",
+     "giao lưu",
+     "kì thị dân tộc",
+     "học hỏi"
+    ],
+    "answer": 2,
+    "explain": "Pháp luật."
+   }
+  ]
+ },
+ {
+  "id": 2803,
+  "subject": "Giáo dục công dân",
+  "name": "Bài 3. Lao động cần cù, sáng tạo",
+  "term": 1,
+  "desc": "Giáo dục công dân 8",
+  "questions": [
+   {
+    "text": "Lao động cần cù là:",
+    "options": [
+     "qua loa",
+     "siêng năng, chịu khó",
+     "bỏ cuộc",
+     "lười"
+    ],
+    "answer": 1,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Lao động sáng tạo là:",
+    "options": [
+     "bỏ",
+     "tìm cách làm mới, hiệu quả hơn",
+     "làm theo cũ",
+     "sao chép"
+    ],
+    "answer": 1,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Ý nghĩa lao động:",
+    "options": [
+     "mệt",
+     "không có",
+     "tạo ra của cải, hoàn thiện bản thân",
+     "vô ích"
+    ],
+    "answer": 2,
+    "explain": "Ý nghĩa."
+   },
+   {
+    "text": "Người cần cù, sáng tạo thường:",
+    "options": [
+     "đạt hiệu quả cao",
+     "chán",
+     "thất bại",
+     "lười"
+    ],
+    "answer": 0,
+    "explain": "Kết quả."
+   },
+   {
+    "text": "Biểu hiện của sáng tạo:",
+    "options": [
+     "nghỉ học",
+     "chép bài",
+     "cải tiến phương pháp học tập",
+     "đi chơi"
+    ],
+    "answer": 2,
+    "explain": "Ví dụ."
+   },
+   {
+    "text": "Câu 'Có công mài sắt có ngày nên kim' nói về:",
+    "options": [
+     "lười",
+     "may mắn",
+     "tham",
+     "kiên trì, cần cù"
+    ],
+    "answer": 3,
+    "explain": "Tục ngữ."
+   },
+   {
+    "text": "Học sinh rèn luyện bằng cách:",
+    "options": [
+     "trốn học",
+     "nản",
+     "chăm học, tìm tòi cái mới",
+     "chơi game"
+    ],
+    "answer": 2,
+    "explain": "Hành vi."
+   },
+   {
+    "text": "Trái với cần cù là:",
+    "options": [
+     "lười biếng",
+     "siêng năng",
+     "kiên trì",
+     "chăm chỉ"
+    ],
+    "answer": 0,
+    "explain": "Đối lập."
+   }
+  ]
+ },
+ {
+  "id": 2804,
+  "subject": "Giáo dục công dân",
+  "name": "Bài 4. Bảo vệ lẽ phải",
+  "term": 1,
+  "desc": "Giáo dục công dân 8",
+  "questions": [
+   {
+    "text": "Lẽ phải là:",
+    "options": [
+     "lợi ích riêng",
+     "điều sai",
+     "ý riêng",
+     "điều đúng đắn, phù hợp đạo lí và pháp luật"
+    ],
+    "answer": 3,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Bảo vệ lẽ phải là:",
+    "options": [
+     "im lặng",
+     "a dua",
+     "phản đối điều đúng",
+     "ủng hộ, đấu tranh vì điều đúng"
+    ],
+    "answer": 3,
+    "explain": "Hành vi."
+   },
+   {
+    "text": "Khi thấy bạn bị bắt nạt, em nên:",
+    "options": [
+     "bỏ đi",
+     "quay phim đăng",
+     "cười",
+     "báo cho thầy cô, giúp bạn"
+    ],
+    "answer": 3,
+    "explain": "Ứng xử."
+   },
+   {
+    "text": "Biểu hiện không bảo vệ lẽ phải:",
+    "options": [
+     "giúp người",
+     "thấy sai mà im lặng",
+     "tố cáo cái xấu",
+     "nói thật"
+    ],
+    "answer": 1,
+    "explain": "Sai."
+   },
+   {
+    "text": "Bảo vệ lẽ phải cần:",
+    "options": [
+     "bạo lực",
+     "dũng cảm, khôn khéo",
+     "liều lĩnh",
+     "trốn"
+    ],
+    "answer": 1,
+    "explain": "Phẩm chất."
+   },
+   {
+    "text": "Ý nghĩa của bảo vệ lẽ phải:",
+    "options": [
+     "gây rắc rối",
+     "mất bạn",
+     "xã hội công bằng, tốt đẹp",
+     "vô ích"
+    ],
+    "answer": 2,
+    "explain": "Ý nghĩa."
+   },
+   {
+    "text": "Cách bảo vệ lẽ phải đúng:",
+    "options": [
+     "trả thù",
+     "dùng lời nói, báo cơ quan có trách nhiệm",
+     "đánh nhau",
+     "chê bai"
+    ],
+    "answer": 1,
+    "explain": "Hợp pháp."
+   },
+   {
+    "text": "Người bảo vệ lẽ phải thường được:",
+    "options": [
+     "xa lánh",
+     "ghét",
+     "bỏ",
+     "mọi người tôn trọng"
+    ],
+    "answer": 3,
+    "explain": "Kết quả."
+   }
+  ]
+ },
+ {
+  "id": 2805,
+  "subject": "Giáo dục công dân",
+  "name": "Bài 5. Bảo vệ môi trường và tài nguyên thiên nhiên",
+  "term": 1,
+  "desc": "Giáo dục công dân 8",
+  "questions": [
+   {
+    "text": "Tài nguyên thiên nhiên gồm:",
+    "options": [
+     "đất, nước, rừng, khoáng sản",
+     "điện thoại",
+     "xe",
+     "nhà"
+    ],
+    "answer": 0,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Hành vi bảo vệ môi trường:",
+    "options": [
+     "xả rác",
+     "phá rừng",
+     "phân loại rác, tiết kiệm điện nước",
+     "đốt nương"
+    ],
+    "answer": 2,
+    "explain": "Tốt."
+   },
+   {
+    "text": "Hành vi gây hại môi trường:",
+    "options": [
+     "xả chất thải ra sông",
+     "tiết kiệm",
+     "trồng cây",
+     "tái chế"
+    ],
+    "answer": 0,
+    "explain": "Xấu."
+   },
+   {
+    "text": "Luật Bảo vệ môi trường quy định:",
+    "options": [
+     "chỉ nhà nước",
+     "mọi người có trách nhiệm bảo vệ",
+     "không ai",
+     "chỉ người lớn"
+    ],
+    "answer": 1,
+    "explain": "Pháp luật."
+   },
+   {
+    "text": "Tiết kiệm nước là:",
+    "options": [
+     "lãng phí",
+     "để chảy",
+     "tắt vòi khi không dùng",
+     "xả nhiều"
+    ],
+    "answer": 2,
+    "explain": "Hành vi."
+   },
+   {
+    "text": "Biến đổi khí hậu có nguyên nhân từ:",
+    "options": [
+     "khí thải nhà kính",
+     "trăng",
+     "sao",
+     "gió nhẹ"
+    ],
+    "answer": 0,
+    "explain": "Nguyên nhân."
+   },
+   {
+    "text": "Học sinh bảo vệ môi trường bằng cách:",
+    "options": [
+     "trồng cây, không xả rác",
+     "đốt rác",
+     "vứt rác",
+     "phá cây"
+    ],
+    "answer": 0,
+    "explain": "Hành vi."
+   },
+   {
+    "text": "Tài nguyên không tái tạo là:",
+    "options": [
+     "nước",
+     "than đá, dầu mỏ",
+     "gió",
+     "ánh sáng"
+    ],
+    "answer": 1,
+    "explain": "Phân loại."
+   }
+  ]
+ },
+ {
+  "id": 2806,
+  "subject": "Giáo dục công dân",
+  "name": "Bài 6. Xác định mục tiêu cá nhân",
+  "term": 2,
+  "desc": "Giáo dục công dân 8",
+  "questions": [
+   {
+    "text": "Mục tiêu cá nhân là:",
+    "options": [
+     "công việc bắt buộc",
+     "điều người khác muốn",
+     "giấc mơ viển vông",
+     "điều mình muốn đạt được"
+    ],
+    "answer": 3,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Mục tiêu tốt cần:",
+    "options": [
+     "cụ thể, khả thi",
+     "mơ hồ",
+     "vô hạn",
+     "không thể"
+    ],
+    "answer": 0,
+    "explain": "SMART."
+   },
+   {
+    "text": "Bước đầu xác định mục tiêu là:",
+    "options": [
+     "bán",
+     "sao chép",
+     "bỏ cuộc",
+     "hiểu bản thân"
+    ],
+    "answer": 3,
+    "explain": "Quy trình."
+   },
+   {
+    "text": "Kế hoạch giúp:",
+    "options": [
+     "quên mục tiêu",
+     "thực hiện mục tiêu",
+     "trốn",
+     "chán"
+    ],
+    "answer": 1,
+    "explain": "Kế hoạch."
+   },
+   {
+    "text": "Mục tiêu ngắn hạn là:",
+    "options": [
+     "vô tận",
+     "cả đời",
+     "đạt trong thời gian ngắn",
+     "không đạt"
+    ],
+    "answer": 2,
+    "explain": "Phân loại."
+   },
+   {
+    "text": "Gặp khó khăn cần:",
+    "options": [
+     "kiên trì, điều chỉnh",
+     "nản",
+     "bỏ cuộc",
+     "đổ lỗi"
+    ],
+    "answer": 0,
+    "explain": "Thái độ."
+   },
+   {
+    "text": "Việc đánh giá kết quả giúp:",
+    "options": [
+     "quên",
+     "bỏ",
+     "rút kinh nghiệm",
+     "chán"
+    ],
+    "answer": 2,
+    "explain": "Đánh giá."
+   },
+   {
+    "text": "Mục tiêu học tập ví dụ:",
+    "options": [
+     "chơi game nhiều",
+     "nghỉ học",
+     "ngủ",
+     "đạt điểm 8 môn Toán cuối kì"
+    ],
+    "answer": 3,
+    "explain": "Ví dụ."
+   }
+  ]
+ },
+ {
+  "id": 2807,
+  "subject": "Giáo dục công dân",
+  "name": "Bài 7. Phòng, chống bạo lực gia đình",
+  "term": 2,
+  "desc": "Giáo dục công dân 8",
+  "questions": [
+   {
+    "text": "Bạo lực gia đình là hành vi:",
+    "options": [
+     "gây tổn hại về thể chất, tinh thần trong gia đình",
+     "chia sẻ",
+     "yêu thương",
+     "giúp đỡ"
+    ],
+    "answer": 0,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Hình thức bạo lực gia đình gồm:",
+    "options": [
+     "thể chất, tinh thần, kinh tế",
+     "chỉ lời nói",
+     "chỉ thể chất",
+     "không có"
+    ],
+    "answer": 0,
+    "explain": "Hình thức."
+   },
+   {
+    "text": "Hậu quả bạo lực gia đình:",
+    "options": [
+     "vui",
+     "tổn thương, gia đình tan vỡ",
+     "tiến bộ",
+     "hạnh phúc"
+    ],
+    "answer": 1,
+    "explain": "Hậu quả."
+   },
+   {
+    "text": "Khi chứng kiến bạo lực nên:",
+    "options": [
+     "báo người thân, chính quyền, gọi 111",
+     "quay phim",
+     "cổ vũ",
+     "im lặng"
+    ],
+    "answer": 0,
+    "explain": "Số 111 bảo vệ trẻ em."
+   },
+   {
+    "text": "Luật Phòng, chống bạo lực gia đình có hiệu lực từ:",
+    "options": [
+     "2020",
+     "1990",
+     "1945",
+     "2008"
+    ],
+    "answer": 3,
+    "explain": "Luật."
+   },
+   {
+    "text": "Nguyên nhân thường gặp:",
+    "options": [
+     "rượu bia, mâu thuẫn, nhận thức sai",
+     "yêu thương",
+     "hợp tác",
+     "chia sẻ"
+    ],
+    "answer": 0,
+    "explain": "Nguyên nhân."
+   },
+   {
+    "text": "Cách phòng tránh:",
+    "options": [
+     "im lặng",
+     "yêu thương, tôn trọng, giải quyết hòa bình",
+     "chửi",
+     "đánh"
+    ],
+    "answer": 1,
+    "explain": "Phòng."
+   },
+   {
+    "text": "Trẻ em có quyền:",
+    "options": [
+     "phải làm việc nặng",
+     "được bảo vệ khỏi bạo lực",
+     "bị đánh",
+     "bỏ học"
+    ],
+    "answer": 1,
+    "explain": "Quyền."
+   }
+  ]
+ },
+ {
+  "id": 2808,
+  "subject": "Giáo dục công dân",
+  "name": "Bài 8. Lập kế hoạch chi tiêu",
+  "term": 2,
+  "desc": "Giáo dục công dân 8",
+  "questions": [
+   {
+    "text": "Lập kế hoạch chi tiêu giúp:",
+    "options": [
+     "lãng phí",
+     "tiêu nhiều",
+     "nợ",
+     "quản lí tiền hiệu quả"
+    ],
+    "answer": 3,
+    "explain": "Lợi ích."
+   },
+   {
+    "text": "Nên chi tiêu theo:",
+    "options": [
+     "thích gì mua nấy",
+     "nhu cầu thiết yếu trước",
+     "bạn bè",
+     "quảng cáo"
+    ],
+    "answer": 1,
+    "explain": "Nguyên tắc."
+   },
+   {
+    "text": "Khoản tiết kiệm là:",
+    "options": [
+     "mất",
+     "một phần thu nhập để dành",
+     "vay",
+     "tiêu hết"
+    ],
+    "answer": 1,
+    "explain": "Tiết kiệm."
+   },
+   {
+    "text": "Thu nhập của học sinh thường là:",
+    "options": [
+     "lãi",
+     "tiền tiêu vặt do gia đình cho",
+     "trúng thưởng",
+     "lương"
+    ],
+    "answer": 1,
+    "explain": "Thu."
+   },
+   {
+    "text": "Chi tiêu cần thiết ví dụ:",
+    "options": [
+     "đồ chơi đắt",
+     "game",
+     "sách vở, ăn uống",
+     "quà không cần"
+    ],
+    "answer": 2,
+    "explain": "Thiết yếu."
+   },
+   {
+    "text": "Việc ghi chép thu chi giúp:",
+    "options": [
+     "kiểm soát chi tiêu",
+     "tốn thời gian",
+     "quên",
+     "mệt"
+    ],
+    "answer": 0,
+    "explain": "Ghi chép."
+   },
+   {
+    "text": "Mua sắm theo cảm xúc dễ dẫn đến:",
+    "options": [
+     "mua đúng",
+     "tiết kiệm",
+     "chi tiêu lãng phí",
+     "giàu"
+    ],
+    "answer": 2,
+    "explain": "Hậu quả."
+   },
+   {
+    "text": "Khi có mục tiêu mua đồ lớn nên:",
+    "options": [
+     "vay nợ",
+     "bỏ",
+     "tiết kiệm dần",
+     "xin thêm"
+    ],
+    "answer": 2,
+    "explain": "Kế hoạch."
+   }
+  ]
+ },
+ {
+  "id": 2809,
+  "subject": "Giáo dục công dân",
+  "name": "Bài 9. Phòng ngừa tai nạn vũ khí, cháy, nổ và các chất độc hại",
+  "term": 2,
+  "desc": "Giáo dục công dân 8",
+  "questions": [
+   {
+    "text": "Vật nào có thể gây cháy nổ?",
+    "options": [
+     "đá",
+     "cát",
+     "xăng, gas",
+     "nước"
+    ],
+    "answer": 2,
+    "explain": "Chất cháy nổ."
+   },
+   {
+    "text": "Khi phát hiện đám cháy cần:",
+    "options": [
+     "báo 114, thoát hiểm",
+     "tự chữa mọi lúc",
+     "giấu",
+     "chạy lại"
+    ],
+    "answer": 0,
+    "explain": "Số 114."
+   },
+   {
+    "text": "Không được tự ý:",
+    "options": [
+     "mang pháo, vũ khí",
+     "học",
+     "chơi",
+     "đọc sách"
+    ],
+    "answer": 0,
+    "explain": "Cấm."
+   },
+   {
+    "text": "Chất độc hại như thuốc trừ sâu cần:",
+    "options": [
+     "ăn",
+     "cất cẩn thận, xa tầm tay trẻ",
+     "để bừa",
+     "đổ sông"
+    ],
+    "answer": 1,
+    "explain": "An toàn."
+   },
+   {
+    "text": "Khi có khói trong nhà nên:",
+    "options": [
+     "cúi thấp, che mũi miệng, thoát ra",
+     "đứng thẳng",
+     "chạy lên cao",
+     "ở lại"
+    ],
+    "answer": 0,
+    "explain": "Thoát hiểm."
+   },
+   {
+    "text": "Vũ khí, chất nổ trái phép:",
+    "options": [
+     "được phép",
+     "tốt",
+     "không sao",
+     "bị pháp luật nghiêm cấm"
+    ],
+    "answer": 3,
+    "explain": "Pháp luật."
+   },
+   {
+    "text": "Phòng cháy là:",
+    "options": [
+     "kiểm tra điện, không để vật dễ cháy gần lửa",
+     "chơi lửa",
+     "bỏ qua",
+     "đốt rác"
+    ],
+    "answer": 0,
+    "explain": "Phòng."
+   },
+   {
+    "text": "Bình chữa cháy dùng khi:",
+    "options": [
+     "bất kì",
+     "đám cháy nhỏ mới phát",
+     "cháy lớn",
+     "không cháy"
+    ],
+    "answer": 1,
+    "explain": "Sử dụng."
+   }
+  ]
+ },
+ {
+  "id": 2810,
+  "subject": "Giáo dục công dân",
+  "name": "Bài 10. Quyền và nghĩa vụ lao động của công dân",
+  "term": 2,
+  "desc": "Giáo dục công dân 8",
+  "questions": [
+   {
+    "text": "Độ tuổi lao động tối thiểu của người lao động thông thường là:",
+    "options": [
+     "đủ 15 tuổi",
+     "10 tuổi",
+     "12 tuổi",
+     "18 tuổi bắt buộc"
+    ],
+    "answer": 0,
+    "explain": "Bộ luật Lao động."
+   },
+   {
+    "text": "Quyền của người lao động:",
+    "options": [
+     "bị ép",
+     "được trả lương, nghỉ ngơi, an toàn",
+     "làm quá giờ",
+     "không lương"
+    ],
+    "answer": 1,
+    "explain": "Quyền."
+   },
+   {
+    "text": "Nghĩa vụ của người lao động:",
+    "options": [
+     "gian lận",
+     "bỏ việc",
+     "trốn",
+     "chấp hành kỉ luật, hợp đồng"
+    ],
+    "answer": 3,
+    "explain": "Nghĩa vụ."
+   },
+   {
+    "text": "Hợp đồng lao động là:",
+    "options": [
+     "thỏa thuận giữa người lao động và người sử dụng",
+     "thẻ",
+     "lời hứa",
+     "giấy khen"
+    ],
+    "answer": 0,
+    "explain": "Khái niệm."
+   },
+   {
+    "text": "Cấm sử dụng lao động:",
+    "options": [
+     "trẻ em trái pháp luật",
+     "người lớn",
+     "tất cả",
+     "sinh viên"
+    ],
+    "answer": 0,
+    "explain": "Cấm."
+   },
+   {
+    "text": "Công dân có quyền:",
+    "options": [
+     "ép buộc",
+     "tự do lựa chọn nghề nghiệp",
+     "cấm làm",
+     "bị chọn"
+    ],
+    "answer": 1,
+    "explain": "Quyền."
+   },
+   {
+    "text": "Người lao động nữ được bảo vệ:",
+    "options": [
+     "bị đuổi",
+     "bị ép",
+     "thai sản",
+     "không"
+    ],
+    "answer": 2,
+    "explain": "Chính sách."
+   },
+   {
+    "text": "Làm việc thêm giờ cần:",
+    "options": [
+     "cấm",
+     "không trả",
+     "được thỏa thuận và trả thêm",
+     "ép buộc"
+    ],
+    "answer": 2,
+    "explain": "Quy định."
+   }
+  ]
+ }
+]
