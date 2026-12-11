@@ -1,0 +1,1069 @@
+[
+ {
+  "id": 2102,
+  "subject": "Hóa học",
+  "name": "Bài 2. Phản ứng hóa học",
+  "term": 1,
+  "desc": "Chương 1. Phản ứng hóa học",
+  "questions": [
+   {
+    "text": "Sự biến đổi nào là biến đổi hóa học?",
+    "options": [
+     "nước đá tan",
+     "đường tan trong nước",
+     "đốt cháy giấy",
+     "uốn cong dây thép"
+    ],
+    "answer": 2,
+    "explain": "Có chất mới tạo thành."
+   },
+   {
+    "text": "Chất ban đầu bị biến đổi trong phản ứng gọi là:",
+    "options": [
+     "sản phẩm",
+     "chất xúc tác",
+     "dung môi",
+     "chất phản ứng (chất tham gia)"
+    ],
+    "answer": 3,
+    "explain": "Chất phản ứng."
+   },
+   {
+    "text": "Chất mới sinh ra sau phản ứng gọi là:",
+    "options": [
+     "sản phẩm",
+     "chất phản ứng",
+     "dung dịch",
+     "chất xúc tác"
+    ],
+    "answer": 0,
+    "explain": "Sản phẩm."
+   },
+   {
+    "text": "Dấu hiệu nào cho thấy có phản ứng hóa học xảy ra?",
+    "options": [
+     "chỉ đổi hình dạng",
+     "tạo chất mới (có khí thoát ra, đổi màu, kết tủa...)",
+     "chỉ đổi trạng thái",
+     "chỉ đổi kích thước"
+    ],
+    "answer": 1,
+    "explain": "Tạo ra chất mới."
+   },
+   {
+    "text": "Phản ứng tỏa nhiệt là phản ứng:",
+    "options": [
+     "hấp thụ nhiệt từ môi trường",
+     "không có trao đổi nhiệt",
+     "giải phóng năng lượng dưới dạng nhiệt",
+     "chỉ xảy ra ở nhiệt độ thấp"
+    ],
+    "answer": 2,
+    "explain": "Nhiệt độ môi trường tăng."
+   },
+   {
+    "text": "Phản ứng nào là phản ứng tỏa nhiệt?",
+    "options": [
+     "nung đá vôi",
+     "đốt cháy cồn",
+     "quang hợp",
+     "điện phân nước"
+    ],
+    "answer": 1,
+    "explain": "Cháy tỏa nhiệt."
+   },
+   {
+    "text": "Phản ứng thu nhiệt là phản ứng:",
+    "options": [
+     "hấp thụ nhiệt từ môi trường",
+     "luôn gây cháy",
+     "luôn tạo khí",
+     "không cần năng lượng"
+    ],
+    "answer": 0,
+    "explain": "Cần cung cấp nhiệt."
+   },
+   {
+    "text": "Bản chất của phản ứng hóa học là sự:",
+    "options": [
+     "thay đổi trạng thái chất",
+     "thay đổi liên kết giữa các nguyên tử, tạo chất mới",
+     "tăng nhiệt độ",
+     "thay đổi hình dạng"
+    ],
+    "answer": 1,
+    "explain": "Liên kết bị phá vỡ và hình thành."
+   }
+  ]
+ },
+ {
+  "id": 2103,
+  "subject": "Hóa học",
+  "name": "Bài 3. Mol và tỉ khối chất khí",
+  "term": 1,
+  "desc": "Chương 1. Phản ứng hóa học",
+  "questions": [
+   {
+    "text": "1 mol chất chứa bao nhiêu hạt vi mô?",
+    "options": [
+     "6,022 × 10²³",
+     "6,022 × 10²²",
+     "3,011 × 10²³",
+     "1 × 10²³"
+    ],
+    "answer": 0,
+    "explain": "Số Avogadro."
+   },
+   {
+    "text": "Khối lượng mol của H₂O (H = 1, O = 16) là:",
+    "options": [
+     "16 g/mol",
+     "17 g/mol",
+     "18 g/mol",
+     "20 g/mol"
+    ],
+    "answer": 2,
+    "explain": "2 · 1 + 16 = 18."
+   },
+   {
+    "text": "Khối lượng mol của CO₂ (C = 12, O = 16) là:",
+    "options": [
+     "28 g/mol",
+     "44 g/mol",
+     "32 g/mol",
+     "12 g/mol"
+    ],
+    "answer": 1,
+    "explain": "12 + 2 · 16 = 44."
+   },
+   {
+    "text": "Số mol của 11,2 g sắt (Fe = 56) là:",
+    "options": [
+     "0,5 mol",
+     "0,1 mol",
+     "2 mol",
+     "0,2 mol"
+    ],
+    "answer": 3,
+    "explain": "11,2 : 56 = 0,2."
+   },
+   {
+    "text": "Ở 25 °C, 1 bar, 1 mol khí chiếm thể tích:",
+    "options": [
+     "22,4 lít",
+     "24,79 lít",
+     "18 lít",
+     "1 lít"
+    ],
+    "answer": 1,
+    "explain": "Thể tích mol ở điều kiện chuẩn."
+   },
+   {
+    "text": "Khí CO₂ nặng hơn khí H₂ bao nhiêu lần (M = 44 và 2)?",
+    "options": [
+     "44 lần",
+     "2 lần",
+     "22 lần",
+     "12 lần"
+    ],
+    "answer": 2,
+    "explain": "d = 44/2 = 22."
+   },
+   {
+    "text": "Khí nào nhẹ hơn không khí (M ≈ 29)?",
+    "options": [
+     "CO₂",
+     "O₂",
+     "Cl₂",
+     "H₂"
+    ],
+    "answer": 3,
+    "explain": "M của H₂ = 2."
+   },
+   {
+    "text": "Số mol của 24,79 lít khí ở 25 °C, 1 bar là:",
+    "options": [
+     "1 mol",
+     "2 mol",
+     "0,5 mol",
+     "24,79 mol"
+    ],
+    "answer": 0,
+    "explain": "V : 24,79 = 1."
+   }
+  ]
+ },
+ {
+  "id": 2104,
+  "subject": "Hóa học",
+  "name": "Bài 4. Dung dịch và nồng độ",
+  "term": 1,
+  "desc": "Chương 1. Phản ứng hóa học",
+  "questions": [
+   {
+    "text": "Dung dịch là hỗn hợp:",
+    "options": [
+     "không đồng nhất của hai chất rắn",
+     "đồng nhất của chất tan và dung môi",
+     "luôn có màu",
+     "luôn ở thể rắn"
+    ],
+    "answer": 1,
+    "explain": "Chất tan phân tán đều trong dung môi."
+   },
+   {
+    "text": "Độ tan của một chất trong nước ở nhiệt độ xác định là:",
+    "options": [
+     "số gam chất tan tối đa trong 100 g nước tạo dung dịch bão hòa",
+     "khối lượng nước",
+     "thể tích dung dịch",
+     "nồng độ mol"
+    ],
+    "answer": 0,
+    "explain": "Định nghĩa độ tan."
+   },
+   {
+    "text": "Nồng độ phần trăm cho biết:",
+    "options": [
+     "số mol chất tan trong 1 lít dung dịch",
+     "số gam chất tan trong 100 g dung dịch",
+     "thể tích dung môi",
+     "khối lượng mol"
+    ],
+    "answer": 1,
+    "explain": "C% = m_ct/m_dd · 100%."
+   },
+   {
+    "text": "Hòa tan 20 g muối vào 80 g nước. Nồng độ phần trăm là:",
+    "options": [
+     "25%",
+     "80%",
+     "20%",
+     "100%"
+    ],
+    "answer": 2,
+    "explain": "20/(20 + 80) = 20%."
+   },
+   {
+    "text": "Nồng độ mol cho biết:",
+    "options": [
+     "số gam chất tan trong 100 g dung dịch",
+     "số mol chất tan trong 1 lít dung dịch",
+     "khối lượng dung môi",
+     "thể tích khí"
+    ],
+    "answer": 1,
+    "explain": "C_M = n/V."
+   },
+   {
+    "text": "Hòa tan 0,5 mol NaCl vào nước được 250 mL dung dịch. Nồng độ mol là:",
+    "options": [
+     "2 M",
+     "0,5 M",
+     "1 M",
+     "0,125 M"
+    ],
+    "answer": 0,
+    "explain": "0,5 : 0,25 = 2."
+   },
+   {
+    "text": "Dung dịch bão hòa là dung dịch:",
+    "options": [
+     "chứa rất ít chất tan",
+     "không thể hòa tan thêm chất tan ở nhiệt độ đó",
+     "luôn đậm đặc nhất",
+     "không chứa nước"
+    ],
+    "answer": 1,
+    "explain": "Đã tan tối đa."
+   },
+   {
+    "text": "Khối lượng chất tan trong 200 g dung dịch NaOH 10% là:",
+    "options": [
+     "2 g",
+     "10 g",
+     "200 g",
+     "20 g"
+    ],
+    "answer": 3,
+    "explain": "200 · 10% = 20."
+   }
+  ]
+ },
+ {
+  "id": 2105,
+  "subject": "Hóa học",
+  "name": "Bài 5. Định luật bảo toàn khối lượng và phương trình hóa học",
+  "term": 1,
+  "desc": "Chương 1. Phản ứng hóa học",
+  "questions": [
+   {
+    "text": "Trong phản ứng hóa học, tổng khối lượng sản phẩm:",
+    "options": [
+     "lớn hơn tổng khối lượng chất phản ứng",
+     "nhỏ hơn tổng khối lượng chất phản ứng",
+     "bằng tổng khối lượng chất phản ứng",
+     "không liên quan"
+    ],
+    "answer": 2,
+    "explain": "Định luật bảo toàn khối lượng."
+   },
+   {
+    "text": "Đốt 12 g Mg trong O₂ được 20 g MgO. Khối lượng O₂ đã phản ứng là:",
+    "options": [
+     "32 g",
+     "8 g",
+     "12 g",
+     "20 g"
+    ],
+    "answer": 1,
+    "explain": "20 − 12 = 8."
+   },
+   {
+    "text": "Phương trình hóa học biểu diễn:",
+    "options": [
+     "tính chất vật lí",
+     "ngắn gọn phản ứng hóa học bằng công thức hóa học",
+     "thành phần dung dịch",
+     "cấu tạo nguyên tử"
+    ],
+    "answer": 1,
+    "explain": "Dùng công thức và hệ số."
+   },
+   {
+    "text": "Hệ số cân bằng của H₂ + O₂ → H₂O (số nguyên nhỏ nhất) là:",
+    "options": [
+     "2, 1, 2",
+     "1, 1, 1",
+     "1, 2, 2",
+     "2, 2, 1"
+    ],
+    "answer": 0,
+    "explain": "2H₂ + O₂ → 2H₂O."
+   },
+   {
+    "text": "Cân bằng Fe + O₂ → Fe₃O₄, hệ số của Fe, O₂, Fe₃O₄ lần lượt:",
+    "options": [
+     "1, 1, 1",
+     "2, 3, 1",
+     "3, 2, 1",
+     "3, 4, 2"
+    ],
+    "answer": 2,
+    "explain": "3Fe + 2O₂ → Fe₃O₄."
+   },
+   {
+    "text": "Hệ số đặt trước công thức hóa học trong PTHH cho biết:",
+    "options": [
+     "khối lượng mol",
+     "tỉ lệ số phân tử (số mol) các chất",
+     "màu sắc chất",
+     "trạng thái chất"
+    ],
+    "answer": 1,
+    "explain": "Tỉ lệ các chất tham gia và tạo thành."
+   },
+   {
+    "text": "Cho 2Na + 2H₂O → 2NaOH + H₂. Sản phẩm gồm:",
+    "options": [
+     "Na và H₂O",
+     "NaOH và H₂",
+     "chỉ NaOH",
+     "Na và H₂"
+    ],
+    "answer": 1,
+    "explain": "Chất ở vế phải."
+   },
+   {
+    "text": "Bước đầu tiên khi lập PTHH là:",
+    "options": [
+     "cân bằng hệ số",
+     "tính khối lượng",
+     "viết sơ đồ phản ứng với công thức của các chất",
+     "kết luận"
+    ],
+    "answer": 2,
+    "explain": "Viết sơ đồ trước rồi cân bằng."
+   }
+  ]
+ },
+ {
+  "id": 2106,
+  "subject": "Hóa học",
+  "name": "Bài 6. Tính theo phương trình hóa học",
+  "term": 1,
+  "desc": "Chương 1. Phản ứng hóa học",
+  "questions": [
+   {
+    "text": "Cho 2H₂ + O₂ → 2H₂O. Tỉ lệ số mol H₂ : O₂ phản ứng là:",
+    "options": [
+     "1 : 1",
+     "1 : 2",
+     "2 : 1",
+     "2 : 2"
+    ],
+    "answer": 2,
+    "explain": "Theo hệ số."
+   },
+   {
+    "text": "Đốt cháy hoàn toàn 0,2 mol H₂ cần bao nhiêu mol O₂?",
+    "options": [
+     "0,2 mol",
+     "0,4 mol",
+     "0,1 mol",
+     "0,05 mol"
+    ],
+    "answer": 2,
+    "explain": "n(O₂) = 0,2 : 2."
+   },
+   {
+    "text": "CaCO₃ → CaO + CO₂. Nung 1 mol CaCO₃ thu được bao nhiêu mol CO₂?",
+    "options": [
+     "1 mol",
+     "2 mol",
+     "0,5 mol",
+     "0 mol"
+    ],
+    "answer": 0,
+    "explain": "Hệ số tỉ lệ 1 : 1."
+   },
+   {
+    "text": "Hiệu suất phản ứng là tỉ số giữa:",
+    "options": [
+     "khối lượng chất phản ứng và sản phẩm",
+     "lượng sản phẩm thực tế và lượng sản phẩm lí thuyết (nhân 100%)",
+     "thể tích và khối lượng",
+     "nhiệt độ và áp suất"
+    ],
+    "answer": 1,
+    "explain": "H = thực tế / lí thuyết · 100%."
+   },
+   {
+    "text": "Lượng sản phẩm lí thuyết 10 g, thực tế thu 8 g. Hiệu suất là:",
+    "options": [
+     "125%",
+     "18%",
+     "8%",
+     "80%"
+    ],
+    "answer": 3,
+    "explain": "8/10 · 100%."
+   },
+   {
+    "text": "Zn + 2HCl → ZnCl₂ + H₂. 0,1 mol Zn phản ứng đủ thu bao nhiêu mol H₂?",
+    "options": [
+     "0,1 mol",
+     "0,2 mol",
+     "0,05 mol",
+     "1 mol"
+    ],
+    "answer": 0,
+    "explain": "Tỉ lệ 1 : 1."
+   },
+   {
+    "text": "0,25 mol khí ở 25 °C, 1 bar có thể tích khoảng (24,79 L/mol):",
+    "options": [
+     "12,4 lít",
+     "3,1 lít",
+     "6,2 lít",
+     "24,8 lít"
+    ],
+    "answer": 2,
+    "explain": "0,25 · 24,79 ≈ 6,2."
+   },
+   {
+    "text": "Khi tính theo PTHH, cần dựa vào:",
+    "options": [
+     "màu sắc chất",
+     "tỉ lệ số mol các chất theo hệ số trong phương trình",
+     "trạng thái chất",
+     "tên gọi chất"
+    ],
+    "answer": 1,
+    "explain": "Hệ số cho tỉ lệ mol."
+   }
+  ]
+ },
+ {
+  "id": 2107,
+  "subject": "Hóa học",
+  "name": "Bài 7. Tốc độ phản ứng và chất xúc tác",
+  "term": 1,
+  "desc": "Chương 1. Phản ứng hóa học",
+  "questions": [
+   {
+    "text": "Tốc độ phản ứng cho biết:",
+    "options": [
+     "khối lượng chất",
+     "mức độ nhanh hay chậm của phản ứng",
+     "màu sắc sản phẩm",
+     "số nguyên tử"
+    ],
+    "answer": 1,
+    "explain": "Đại lượng đặc trưng cho sự nhanh chậm."
+   },
+   {
+    "text": "Yếu tố làm tăng tốc độ phản ứng là:",
+    "options": [
+     "giảm nhiệt độ",
+     "tăng nhiệt độ",
+     "giảm nồng độ",
+     "giảm diện tích tiếp xúc"
+    ],
+    "answer": 1,
+    "explain": "Nhiệt độ cao thì phản ứng nhanh hơn."
+   },
+   {
+    "text": "Khi tăng nồng độ chất phản ứng, tốc độ phản ứng thường:",
+    "options": [
+     "giảm",
+     "không đổi",
+     "tăng",
+     "bằng 0"
+    ],
+    "answer": 2,
+    "explain": "Va chạm nhiều hơn."
+   },
+   {
+    "text": "Chất xúc tác là chất:",
+    "options": [
+     "bị tiêu hao hoàn toàn",
+     "làm thay đổi tốc độ phản ứng nhưng không bị mất đi sau phản ứng",
+     "luôn làm phản ứng chậm lại",
+     "là sản phẩm của phản ứng"
+    ],
+    "answer": 1,
+    "explain": "Được tái tạo sau phản ứng."
+   },
+   {
+    "text": "Nghiền nhỏ chất rắn làm tốc độ phản ứng:",
+    "options": [
+     "tăng",
+     "giảm",
+     "không đổi",
+     "dừng lại"
+    ],
+    "answer": 0,
+    "explain": "Tăng diện tích tiếp xúc."
+   },
+   {
+    "text": "Tủ lạnh giữ thực phẩm lâu hỏng vì ở nhiệt độ thấp:",
+    "options": [
+     "phản ứng làm hỏng thức ăn xảy ra chậm hơn",
+     "thức ăn bị khô",
+     "vi khuẩn mạnh lên",
+     "thức ăn biến thành nước"
+    ],
+    "answer": 0,
+    "explain": "Nhiệt độ thấp làm giảm tốc độ phản ứng."
+   },
+   {
+    "text": "Enzyme trong cơ thể là:",
+    "options": [
+     "chất xúc tác sinh học",
+     "chất độc",
+     "chất dinh dưỡng",
+     "khí"
+    ],
+    "answer": 0,
+    "explain": "Xúc tác cho các phản ứng sinh hóa."
+   },
+   {
+    "text": "Dùng men để làm sữa chua, ủ rượu là ứng dụng của:",
+    "options": [
+     "áp suất",
+     "chất xúc tác (enzyme)",
+     "điện phân",
+     "nhiệt phân"
+    ],
+    "answer": 1,
+    "explain": "Enzyme từ vi sinh vật."
+   }
+  ]
+ },
+ {
+  "id": 2108,
+  "subject": "Hóa học",
+  "name": "Bài 8. Acid",
+  "term": 1,
+  "desc": "Chương 2. Một số hợp chất thông dụng",
+  "questions": [
+   {
+    "text": "Dung dịch acid làm quỳ tím chuyển sang màu:",
+    "options": [
+     "xanh",
+     "đỏ",
+     "vàng",
+     "không đổi màu"
+    ],
+    "answer": 1,
+    "explain": "Acid làm quỳ tím hóa đỏ."
+   },
+   {
+    "text": "Công thức của acid hydrochloric là:",
+    "options": [
+     "H₂SO₄",
+     "HNO₃",
+     "HCl",
+     "NaOH"
+    ],
+    "answer": 2,
+    "explain": "HCl."
+   },
+   {
+    "text": "Acid tác dụng với kim loại (như Zn, Fe) tạo ra:",
+    "options": [
+     "muối và khí hydrogen",
+     "base và nước",
+     "oxide và nước",
+     "chỉ muối"
+    ],
+    "answer": 0,
+    "explain": "Ví dụ Zn + 2HCl → ZnCl₂ + H₂."
+   },
+   {
+    "text": "Acid tác dụng với base tạo ra:",
+    "options": [
+     "oxide",
+     "muối và nước",
+     "kim loại",
+     "khí"
+    ],
+    "answer": 1,
+    "explain": "Phản ứng trung hòa."
+   },
+   {
+    "text": "Dung dịch acid có pH:",
+    "options": [
+     "bằng 7",
+     "lớn hơn 7",
+     "nhỏ hơn 7",
+     "bằng 14"
+    ],
+    "answer": 2,
+    "explain": "pH < 7."
+   },
+   {
+    "text": "Acid có trong dịch vị dạ dày người là:",
+    "options": [
+     "H₂SO₄",
+     "HCl",
+     "HNO₃",
+     "CH₃COOH"
+    ],
+    "answer": 1,
+    "explain": "Acid hydrochloric."
+   },
+   {
+    "text": "Acid sulfuric đặc cần dùng cẩn thận vì:",
+    "options": [
+     "dễ bay hơi",
+     "ăn mòn mạnh và gây bỏng",
+     "có mùi thơm",
+     "không tan trong nước"
+    ],
+    "answer": 1,
+    "explain": "Gây bỏng nặng."
+   },
+   {
+    "text": "Công thức của acid sulfuric là:",
+    "options": [
+     "HCl",
+     "H₂S",
+     "H₂SO₃",
+     "H₂SO₄"
+    ],
+    "answer": 3,
+    "explain": "H₂SO₄."
+   }
+  ]
+ },
+ {
+  "id": 2109,
+  "subject": "Hóa học",
+  "name": "Bài 9. Base. Thang pH",
+  "term": 1,
+  "desc": "Chương 2. Một số hợp chất thông dụng",
+  "questions": [
+   {
+    "text": "Dung dịch base làm quỳ tím chuyển sang màu:",
+    "options": [
+     "đỏ",
+     "xanh",
+     "vàng",
+     "không màu"
+    ],
+    "answer": 1,
+    "explain": "Base làm quỳ tím hóa xanh."
+   },
+   {
+    "text": "Công thức của sodium hydroxide là:",
+    "options": [
+     "NaCl",
+     "NaOH",
+     "Na₂O",
+     "HCl"
+    ],
+    "answer": 1,
+    "explain": "NaOH."
+   },
+   {
+    "text": "Thang pH dùng để biểu thị:",
+    "options": [
+     "nhiệt độ",
+     "khối lượng",
+     "độ acid hoặc độ base của dung dịch",
+     "thể tích"
+    ],
+    "answer": 2,
+    "explain": "Từ 0 đến 14."
+   },
+   {
+    "text": "Dung dịch có pH = 7 là dung dịch:",
+    "options": [
+     "acid",
+     "base",
+     "trung tính",
+     "muối"
+    ],
+    "answer": 2,
+    "explain": "Nước tinh khiết có pH = 7."
+   },
+   {
+    "text": "Dung dịch có pH > 7 là:",
+    "options": [
+     "acid",
+     "base (kiềm)",
+     "trung tính",
+     "không xác định"
+    ],
+    "answer": 1,
+    "explain": "pH lớn hơn 7 là tính base."
+   },
+   {
+    "text": "Chất nào có tính base?",
+    "options": [
+     "nước chanh",
+     "giấm ăn",
+     "nước vôi trong",
+     "dịch vị dạ dày"
+    ],
+    "answer": 2,
+    "explain": "Ca(OH)₂ là base."
+   },
+   {
+    "text": "Phản ứng giữa acid và base gọi là:",
+    "options": [
+     "phản ứng thế",
+     "phản ứng phân hủy",
+     "phản ứng cháy",
+     "phản ứng trung hòa"
+    ],
+    "answer": 3,
+    "explain": "Tạo muối và nước."
+   },
+   {
+    "text": "Giấy chỉ thị pH dùng để:",
+    "options": [
+     "đo khối lượng",
+     "xác định giá trị pH gần đúng của dung dịch",
+     "đo nhiệt độ",
+     "đo thể tích"
+    ],
+    "answer": 1,
+    "explain": "So màu với bảng chuẩn."
+   }
+  ]
+ },
+ {
+  "id": 2110,
+  "subject": "Hóa học",
+  "name": "Bài 10. Oxide",
+  "term": 1,
+  "desc": "Chương 2. Một số hợp chất thông dụng",
+  "questions": [
+   {
+    "text": "Oxide là hợp chất của oxygen với:",
+    "options": [
+     "hydrogen",
+     "một nguyên tố khác",
+     "hai nguyên tố khác",
+     "kim loại và phi kim cùng lúc"
+    ],
+    "answer": 1,
+    "explain": "Gồm hai nguyên tố, một là oxygen."
+   },
+   {
+    "text": "Công thức của carbon dioxide là:",
+    "options": [
+     "CO",
+     "CO₂",
+     "C₂O",
+     "CH₄"
+    ],
+    "answer": 1,
+    "explain": "CO₂."
+   },
+   {
+    "text": "Oxide nào là oxide acid?",
+    "options": [
+     "CaO",
+     "Na₂O",
+     "MgO",
+     "CO₂"
+    ],
+    "answer": 3,
+    "explain": "Oxide của phi kim thường là oxide acid."
+   },
+   {
+    "text": "Oxide nào là oxide base?",
+    "options": [
+     "CaO",
+     "SO₂",
+     "CO₂",
+     "P₂O₅"
+    ],
+    "answer": 0,
+    "explain": "Oxide của kim loại."
+   },
+   {
+    "text": "CaO tác dụng với nước tạo ra:",
+    "options": [
+     "CaCO₃",
+     "Ca(OH)₂",
+     "CaCl₂",
+     "Ca"
+    ],
+    "answer": 1,
+    "explain": "CaO + H₂O → Ca(OH)₂."
+   },
+   {
+    "text": "Khí SO₂ thải ra môi trường là nguyên nhân gây:",
+    "options": [
+     "hiệu ứng nhà kính duy nhất",
+     "thủng tầng ozone",
+     "mưa acid",
+     "sương mù quang hóa"
+    ],
+    "answer": 2,
+    "explain": "SO₂ tạo acid trong nước mưa."
+   },
+   {
+    "text": "Oxide acid tác dụng với dung dịch base tạo ra:",
+    "options": [
+     "muối và nước",
+     "acid và nước",
+     "kim loại",
+     "khí hydrogen"
+    ],
+    "answer": 0,
+    "explain": "Ví dụ CO₂ + 2NaOH → Na₂CO₃ + H₂O."
+   },
+   {
+    "text": "Vôi sống có thành phần chính là:",
+    "options": [
+     "Ca(OH)₂",
+     "CaCO₃",
+     "CaO",
+     "CaSO₄"
+    ],
+    "answer": 2,
+    "explain": "CaO."
+   }
+  ]
+ },
+ {
+  "id": 2111,
+  "subject": "Hóa học",
+  "name": "Bài 11. Muối",
+  "term": 1,
+  "desc": "Chương 2. Một số hợp chất thông dụng",
+  "questions": [
+   {
+    "text": "Muối là hợp chất tạo bởi:",
+    "options": [
+     "cation kim loại (hoặc NH₄⁺) và anion gốc acid",
+     "hai kim loại",
+     "hai phi kim",
+     "chỉ gốc acid"
+    ],
+    "answer": 0,
+    "explain": "Ví dụ NaCl."
+   },
+   {
+    "text": "NaCl có tên gọi là:",
+    "options": [
+     "sodium chloride (muối ăn)",
+     "sodium carbonate",
+     "calcium chloride",
+     "sodium sulfate"
+    ],
+    "answer": 0,
+    "explain": "Muối ăn."
+   },
+   {
+    "text": "Muối nào tan được trong nước?",
+    "options": [
+     "CaCO₃",
+     "BaSO₄",
+     "AgCl",
+     "NaCl"
+    ],
+    "answer": 3,
+    "explain": "Muối sodium đều tan."
+   },
+   {
+    "text": "Muối tác dụng với kim loại hoạt động hơn tạo ra:",
+    "options": [
+     "acid mới",
+     "muối mới và kim loại mới",
+     "base và nước",
+     "chỉ khí"
+    ],
+    "answer": 1,
+    "explain": "Ví dụ Fe + CuSO₄ → FeSO₄ + Cu."
+   },
+   {
+    "text": "NaCl + AgNO₃ → AgCl↓ + NaNO₃. Chất kết tủa là:",
+    "options": [
+     "NaCl",
+     "AgNO₃",
+     "NaNO₃",
+     "AgCl"
+    ],
+    "answer": 3,
+    "explain": "AgCl không tan, màu trắng."
+   },
+   {
+    "text": "CaCO₃ là thành phần chính của:",
+    "options": [
+     "muối ăn",
+     "đá vôi",
+     "thạch cao",
+     "cát"
+    ],
+    "answer": 1,
+    "explain": "Đá vôi, vỏ sò."
+   },
+   {
+    "text": "Muối ăn được dùng để:",
+    "options": [
+     "làm gia vị, bảo quản thực phẩm",
+     "làm nhiên liệu",
+     "tạo khí hydrogen",
+     "làm acid"
+    ],
+    "answer": 0,
+    "explain": "Ứng dụng của NaCl."
+   },
+   {
+    "text": "Dung dịch CuSO₄ có màu:",
+    "options": [
+     "xanh lam",
+     "đỏ",
+     "vàng",
+     "không màu"
+    ],
+    "answer": 0,
+    "explain": "Muối đồng(II) thường có màu xanh lam."
+   }
+  ]
+ },
+ {
+  "id": 2112,
+  "subject": "Hóa học",
+  "name": "Bài 12. Phân bón hóa học",
+  "term": 1,
+  "desc": "Chương 2. Một số hợp chất thông dụng",
+  "questions": [
+   {
+    "text": "Các nguyên tố dinh dưỡng chủ yếu cây cần nhiều là:",
+    "options": [
+     "C, H, O",
+     "N, P, K",
+     "Fe, Cu, Zn",
+     "Na, Cl, S"
+    ],
+    "answer": 1,
+    "explain": "Đạm, lân, kali."
+   },
+   {
+    "text": "Phân đạm cung cấp nguyên tố:",
+    "options": [
+     "phosphorus",
+     "potassium",
+     "nitrogen",
+     "calcium"
+    ],
+    "answer": 2,
+    "explain": "Nitrogen (N)."
+   },
+   {
+    "text": "Phân lân cung cấp nguyên tố:",
+    "options": [
+     "phosphorus (P)",
+     "nitrogen",
+     "potassium",
+     "sulfur"
+    ],
+    "answer": 0,
+    "explain": "Phosphorus."
+   },
+   {
+    "text": "Phân kali cung cấp nguyên tố:",
+    "options": [
+     "nitrogen",
+     "phosphorus",
+     "potassium (K)",
+     "iron"
+    ],
+    "answer": 2,
+    "explain": "Potassium."
+   },
+   {
+    "text": "Urea CO(NH₂)₂ là loại phân:",
+    "options": [
+     "lân",
+     "kali",
+     "vi lượng",
+     "đạm"
+    ],
+    "answer": 3,
+    "explain": "Chứa nhiều nitrogen."
+   },
+   {
+    "text": "Phân NPK chứa:",
+    "options": [
+     "chỉ nitrogen",
+     "cả ba nguyên tố N, P, K",
+     "chỉ phosphorus",
+     "chỉ potassium"
+    ],
+    "answer": 1,
+    "explain": "Phân hỗn hợp."
+   },
+   {
+    "text": "Bón quá nhiều phân hóa học có thể gây:",
+    "options": [
+     "ô nhiễm đất và nguồn nước",
+     "đất tốt hơn mãi mãi",
+     "cây không cần nước",
+     "mưa nhiều"
+    ],
+    "answer": 0,
+    "explain": "Cần bón đúng liều."
+   },
+   {
+    "text": "Phân đạm giúp cây:",
+    "options": [
+     "ra hoa to nhất",
+     "chống sâu bệnh",
+     "phát triển thân, lá xanh tốt",
+     "rễ dài"
+    ],
+    "answer": 2,
+    "explain": "Kích thích sinh trưởng thân lá."
+   }
+  ]
+ }
+]

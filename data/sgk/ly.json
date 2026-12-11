@@ -1,0 +1,1651 @@
+[
+ {
+  "id": 2113,
+  "subject": "Vật lý",
+  "name": "Bài 13. Khối lượng riêng",
+  "term": 1,
+  "desc": "Chương 3. Khối lượng riêng và áp suất",
+  "questions": [
+   {
+    "text": "Khối lượng riêng của một chất được tính bằng:",
+    "options": [
+     "thể tích chia khối lượng",
+     "khối lượng chia thể tích",
+     "khối lượng nhân thể tích",
+     "khối lượng cộng thể tích"
+    ],
+    "answer": 1,
+    "explain": "D = m/V."
+   },
+   {
+    "text": "Đơn vị khối lượng riêng trong hệ SI là:",
+    "options": [
+     "kg/m³",
+     "g/cm",
+     "N/m²",
+     "kg·m"
+    ],
+    "answer": 0,
+    "explain": "Kilôgam trên mét khối."
+   },
+   {
+    "text": "Khối lượng riêng của nước xấp xỉ:",
+    "options": [
+     "100 kg/m³",
+     "10 000 kg/m³",
+     "1000 kg/m³",
+     "1 kg/m³"
+    ],
+    "answer": 2,
+    "explain": "1 g/cm³ = 1000 kg/m³."
+   },
+   {
+    "text": "Vật có khối lượng 200 g, thể tích 100 cm³. Khối lượng riêng là:",
+    "options": [
+     "0,5 g/cm³",
+     "2 g/cm³",
+     "20 g/cm³",
+     "300 g/cm³"
+    ],
+    "answer": 1,
+    "explain": "200 : 100 = 2."
+   },
+   {
+    "text": "Khối sắt thể tích 2 m³, khối lượng riêng 7800 kg/m³. Khối lượng là:",
+    "options": [
+     "3900 kg",
+     "7802 kg",
+     "15 600 kg",
+     "31 200 kg"
+    ],
+    "answer": 2,
+    "explain": "m = D · V."
+   },
+   {
+    "text": "Hai vật cùng thể tích, vật có khối lượng riêng lớn hơn thì có:",
+    "options": [
+     "khối lượng nhỏ hơn",
+     "khối lượng bằng nhau",
+     "trọng lượng bằng 0",
+     "khối lượng lớn hơn"
+    ],
+    "answer": 3,
+    "explain": "m = D · V."
+   },
+   {
+    "text": "Dầu ăn nổi trên mặt nước vì:",
+    "options": [
+     "dầu có khối lượng riêng nhỏ hơn nước",
+     "dầu nặng hơn nước",
+     "dầu có thể tích lớn hơn",
+     "dầu có màu vàng"
+    ],
+    "answer": 0,
+    "explain": "Chất nhẹ hơn nổi lên."
+   },
+   {
+    "text": "1 g/cm³ bằng:",
+    "options": [
+     "1 kg/m³",
+     "100 kg/m³",
+     "10 kg/m³",
+     "1000 kg/m³"
+    ],
+    "answer": 3,
+    "explain": "Đổi đơn vị."
+   }
+  ]
+ },
+ {
+  "id": 2114,
+  "subject": "Vật lý",
+  "name": "Bài 14. Thực hành xác định khối lượng riêng",
+  "term": 1,
+  "desc": "Chương 3. Khối lượng riêng và áp suất",
+  "questions": [
+   {
+    "text": "Để xác định khối lượng riêng của vật cần đo:",
+    "options": [
+     "chỉ khối lượng",
+     "khối lượng và thể tích",
+     "chỉ thể tích",
+     "nhiệt độ"
+    ],
+    "answer": 1,
+    "explain": "D = m/V."
+   },
+   {
+    "text": "Dụng cụ đo khối lượng là:",
+    "options": [
+     "cân",
+     "thước",
+     "nhiệt kế",
+     "lực kế"
+    ],
+    "answer": 0,
+    "explain": "Cân."
+   },
+   {
+    "text": "Dụng cụ đo thể tích chất lỏng là:",
+    "options": [
+     "cân",
+     "thước dây",
+     "ống đong",
+     "ampe kế"
+    ],
+    "answer": 2,
+    "explain": "Ống đong có vạch chia."
+   },
+   {
+    "text": "Thể tích vật rắn không thấm nước, hình dạng bất kì có thể đo bằng:",
+    "options": [
+     "đo chu vi",
+     "ống đong và nước (đo phần nước dâng lên)",
+     "cân",
+     "nhiệt kế"
+    ],
+    "answer": 1,
+    "explain": "Thể tích nước dâng bằng thể tích vật."
+   },
+   {
+    "text": "Công thức tính khối lượng riêng:",
+    "options": [
+     "D = V/m",
+     "D = m·V",
+     "D = m + V",
+     "D = m/V"
+    ],
+    "answer": 3,
+    "explain": "Khối lượng chia thể tích."
+   },
+   {
+    "text": "Để giảm sai số khi đo, ta nên:",
+    "options": [
+     "đo một lần",
+     "đo nhiều lần rồi lấy giá trị trung bình",
+     "bỏ qua đơn vị",
+     "ước lượng bằng mắt"
+    ],
+    "answer": 1,
+    "explain": "Lấy trung bình."
+   },
+   {
+    "text": "Khi đọc thể tích trên ống đong, mắt cần đặt:",
+    "options": [
+     "cao hơn mực chất lỏng",
+     "thấp hơn mực chất lỏng",
+     "ngang với mực chất lỏng (đáy mặt khum)",
+     "tùy ý"
+    ],
+    "answer": 2,
+    "explain": "Tránh sai số do nhìn lệch."
+   },
+   {
+    "text": "Nước ban đầu 50 mL, sau khi thả vật vào là 70 mL. Thể tích vật là:",
+    "options": [
+     "120 mL",
+     "20 mL",
+     "50 mL",
+     "70 mL"
+    ],
+    "answer": 1,
+    "explain": "70 − 50 = 20."
+   }
+  ]
+ },
+ {
+  "id": 2115,
+  "subject": "Vật lý",
+  "name": "Bài 15. Áp suất trên một bề mặt",
+  "term": 1,
+  "desc": "Chương 3. Khối lượng riêng và áp suất",
+  "questions": [
+   {
+    "text": "Áp suất là:",
+    "options": [
+     "lực tác dụng lên vật",
+     "độ lớn của áp lực trên một đơn vị diện tích bị ép",
+     "khối lượng của vật",
+     "thể tích của vật"
+    ],
+    "answer": 1,
+    "explain": "p = F/S."
+   },
+   {
+    "text": "Công thức tính áp suất:",
+    "options": [
+     "p = F·S",
+     "p = S/F",
+     "p = F/S",
+     "p = F + S"
+    ],
+    "answer": 2,
+    "explain": "Áp lực chia diện tích."
+   },
+   {
+    "text": "Đơn vị áp suất trong SI là:",
+    "options": [
+     "pascal (Pa)",
+     "niutơn (N)",
+     "jun (J)",
+     "oát (W)"
+    ],
+    "answer": 0,
+    "explain": "1 Pa = 1 N/m²."
+   },
+   {
+    "text": "1 Pa bằng:",
+    "options": [
+     "1 N·m",
+     "1 N/m",
+     "1 N/m²",
+     "1 kg/m³"
+    ],
+    "answer": 2,
+    "explain": "Niutơn trên mét vuông."
+   },
+   {
+    "text": "Vật tác dụng áp lực 200 N lên diện tích 0,5 m². Áp suất là:",
+    "options": [
+     "100 Pa",
+     "400 Pa",
+     "40 Pa",
+     "200 Pa"
+    ],
+    "answer": 1,
+    "explain": "200 : 0,5 = 400."
+   },
+   {
+    "text": "Muốn tăng áp suất ta có thể:",
+    "options": [
+     "tăng diện tích bị ép",
+     "giảm áp lực",
+     "giảm diện tích bị ép",
+     "tăng khối lượng riêng"
+    ],
+    "answer": 2,
+    "explain": "p tỉ lệ nghịch với S."
+   },
+   {
+    "text": "Lưỡi dao sắc cắt dễ hơn vì:",
+    "options": [
+     "dao nặng hơn",
+     "diện tích tiếp xúc nhỏ làm áp suất lớn",
+     "dao có màu sáng",
+     "dao ít ma sát"
+    ],
+    "answer": 1,
+    "explain": "S nhỏ thì p lớn."
+   },
+   {
+    "text": "Xe tăng dùng bánh xích rộng bản để:",
+    "options": [
+     "tăng áp suất lên mặt đất",
+     "giảm áp suất lên mặt đất",
+     "đi nhanh hơn",
+     "giảm khối lượng"
+    ],
+    "answer": 1,
+    "explain": "Tăng diện tích tiếp xúc."
+   }
+  ]
+ },
+ {
+  "id": 2116,
+  "subject": "Vật lý",
+  "name": "Bài 16. Áp suất chất lỏng. Áp suất khí quyển",
+  "term": 1,
+  "desc": "Chương 3. Khối lượng riêng và áp suất",
+  "questions": [
+   {
+    "text": "Chất lỏng gây áp suất lên:",
+    "options": [
+     "chỉ đáy bình",
+     "chỉ thành bình",
+     "chỉ mặt thoáng",
+     "đáy bình, thành bình và các vật trong lòng nó"
+    ],
+    "answer": 3,
+    "explain": "Theo mọi phương."
+   },
+   {
+    "text": "Áp suất chất lỏng tăng khi:",
+    "options": [
+     "độ sâu giảm",
+     "độ sâu tăng",
+     "thể tích bình tăng",
+     "bình rộng hơn"
+    ],
+    "answer": 1,
+    "explain": "p = d · h."
+   },
+   {
+    "text": "Công thức áp suất chất lỏng:",
+    "options": [
+     "p = d · h",
+     "p = d/h",
+     "p = h/d",
+     "p = d + h"
+    ],
+    "answer": 0,
+    "explain": "d là trọng lượng riêng, h là độ sâu."
+   },
+   {
+    "text": "Áp suất ở độ sâu 2 m trong nước (d = 10 000 N/m³) là:",
+    "options": [
+     "5000 Pa",
+     "20 Pa",
+     "10 000 Pa",
+     "20 000 Pa"
+    ],
+    "answer": 3,
+    "explain": "10 000 · 2."
+   },
+   {
+    "text": "Áp suất khí quyển do:",
+    "options": [
+     "lớp không khí bao quanh Trái Đất gây ra",
+     "nước biển",
+     "Mặt Trời",
+     "lõi Trái Đất"
+    ],
+    "answer": 0,
+    "explain": "Trọng lượng của không khí."
+   },
+   {
+    "text": "Thí nghiệm nổi tiếng đo áp suất khí quyển là của:",
+    "options": [
+     "Archimedes",
+     "Ohm",
+     "Torricelli",
+     "Newton"
+    ],
+    "answer": 2,
+    "explain": "Ống thủy ngân của Torricelli."
+   },
+   {
+    "text": "Càng lên cao, áp suất khí quyển:",
+    "options": [
+     "tăng",
+     "không đổi",
+     "luôn bằng 0",
+     "giảm"
+    ],
+    "answer": 3,
+    "explain": "Không khí càng loãng."
+   },
+   {
+    "text": "Trong bình thông nhau chứa cùng một chất lỏng đứng yên, mực chất lỏng các nhánh:",
+    "options": [
+     "ở cùng một độ cao",
+     "nhánh nhỏ cao hơn",
+     "nhánh lớn cao hơn",
+     "luôn khác nhau"
+    ],
+    "answer": 0,
+    "explain": "Áp suất cùng độ sâu bằng nhau."
+   }
+  ]
+ },
+ {
+  "id": 2117,
+  "subject": "Vật lý",
+  "name": "Bài 17. Lực đẩy Archimedes",
+  "term": 1,
+  "desc": "Chương 3. Khối lượng riêng và áp suất",
+  "questions": [
+   {
+    "text": "Lực đẩy Archimedes có phương và chiều:",
+    "options": [
+     "thẳng đứng, hướng từ dưới lên",
+     "nằm ngang",
+     "thẳng đứng, hướng xuống",
+     "tùy ý"
+    ],
+    "answer": 0,
+    "explain": "Cùng chiều với hướng nổi."
+   },
+   {
+    "text": "Độ lớn lực đẩy Archimedes bằng:",
+    "options": [
+     "khối lượng của vật",
+     "trọng lượng của phần chất lỏng bị vật chiếm chỗ",
+     "thể tích của vật",
+     "áp suất chất lỏng"
+    ],
+    "answer": 1,
+    "explain": "Định luật Archimedes."
+   },
+   {
+    "text": "Công thức lực đẩy Archimedes:",
+    "options": [
+     "F = d · h",
+     "F = P · V",
+     "F = d · V",
+     "F = m · V"
+    ],
+    "answer": 2,
+    "explain": "d là trọng lượng riêng chất lỏng, V là thể tích chiếm chỗ."
+   },
+   {
+    "text": "Vật nổi lên khi:",
+    "options": [
+     "lực đẩy nhỏ hơn trọng lượng",
+     "lực đẩy bằng 0",
+     "trọng lượng bằng 0",
+     "lực đẩy lớn hơn trọng lượng"
+    ],
+    "answer": 3,
+    "explain": "F_A > P."
+   },
+   {
+    "text": "Vật chìm xuống khi:",
+    "options": [
+     "trọng lượng lớn hơn lực đẩy Archimedes",
+     "lực đẩy lớn hơn trọng lượng",
+     "lực đẩy bằng trọng lượng",
+     "thể tích bằng 0"
+    ],
+    "answer": 0,
+    "explain": "P > F_A."
+   },
+   {
+    "text": "Vật lơ lửng trong chất lỏng khi:",
+    "options": [
+     "P lớn hơn F_A",
+     "P nhỏ hơn F_A",
+     "P bằng F_A",
+     "không có lực đẩy"
+    ],
+    "answer": 2,
+    "explain": "Hai lực cân bằng."
+   },
+   {
+    "text": "Vật nổi trên mặt chất lỏng khi khối lượng riêng của vật:",
+    "options": [
+     "lớn hơn chất lỏng",
+     "nhỏ hơn chất lỏng",
+     "bằng không",
+     "không so sánh được"
+    ],
+    "answer": 1,
+    "explain": "Vật nhẹ hơn chất lỏng."
+   },
+   {
+    "text": "Vật thể tích 0,002 m³ chìm hoàn toàn trong nước (d = 10 000 N/m³). Lực đẩy là:",
+    "options": [
+     "20 N",
+     "2 N",
+     "200 N",
+     "5 N"
+    ],
+    "answer": 0,
+    "explain": "10 000 · 0,002."
+   }
+  ]
+ },
+ {
+  "id": 2118,
+  "subject": "Vật lý",
+  "name": "Bài 18. Tác dụng làm quay của lực. Moment lực",
+  "term": 1,
+  "desc": "Chương 4. Tác dụng làm quay của lực",
+  "questions": [
+   {
+    "text": "Tác dụng làm quay của lực phụ thuộc vào:",
+    "options": [
+     "chỉ độ lớn lực",
+     "độ lớn của lực và khoảng cách từ trục quay đến giá của lực",
+     "chỉ màu của vật",
+     "chỉ khối lượng vật"
+    ],
+    "answer": 1,
+    "explain": "Moment lực."
+   },
+   {
+    "text": "Công thức moment lực:",
+    "options": [
+     "M = F/d",
+     "M = F + d",
+     "M = d/F",
+     "M = F · d"
+    ],
+    "answer": 3,
+    "explain": "Lực nhân cánh tay đòn."
+   },
+   {
+    "text": "Đơn vị của moment lực:",
+    "options": [
+     "N·m",
+     "N",
+     "m",
+     "Pa"
+    ],
+    "answer": 0,
+    "explain": "Niutơn mét."
+   },
+   {
+    "text": "Lực 10 N, cánh tay đòn 0,5 m. Moment lực bằng:",
+    "options": [
+     "20 N·m",
+     "5 N·m",
+     "10,5 N·m",
+     "0,05 N·m"
+    ],
+    "answer": 1,
+    "explain": "10 · 0,5."
+   },
+   {
+    "text": "Để mở cửa dễ hơn, nên đẩy ở vị trí:",
+    "options": [
+     "gần bản lề",
+     "sát trục quay",
+     "xa trục quay (xa bản lề)",
+     "không quan trọng"
+    ],
+    "answer": 2,
+    "explain": "Tăng cánh tay đòn."
+   },
+   {
+    "text": "Cánh tay đòn của lực là:",
+    "options": [
+     "chiều dài của lực",
+     "khoảng cách từ trục quay đến giá của lực",
+     "độ lớn của lực",
+     "khối lượng vật"
+    ],
+    "answer": 1,
+    "explain": "Khoảng cách vuông góc."
+   },
+   {
+    "text": "Vật quay quanh trục cố định cân bằng khi:",
+    "options": [
+     "chỉ có một lực tác dụng",
+     "tổng moment theo chiều kim đồng hồ bằng tổng moment ngược chiều",
+     "không có lực nào",
+     "các lực bằng nhau"
+    ],
+    "answer": 1,
+    "explain": "Quy tắc moment."
+   },
+   {
+    "text": "Cờ lê dài giúp vặn ốc dễ hơn vì:",
+    "options": [
+     "giảm cánh tay đòn",
+     "giảm lực ma sát",
+     "làm ốc nhỏ lại",
+     "tăng cánh tay đòn nên tăng moment lực"
+    ],
+    "answer": 3,
+    "explain": "Cùng lực, d lớn thì M lớn."
+   }
+  ]
+ },
+ {
+  "id": 2119,
+  "subject": "Vật lý",
+  "name": "Bài 19. Đòn bẩy và ứng dụng",
+  "term": 1,
+  "desc": "Chương 4. Tác dụng làm quay của lực",
+  "questions": [
+   {
+    "text": "Điểm tựa của đòn bẩy là:",
+    "options": [
+     "điểm đặt lực",
+     "điểm đặt của vật nặng",
+     "điểm mà quanh đó đòn bẩy có thể quay",
+     "đầu thanh"
+    ],
+    "answer": 2,
+    "explain": "Trục quay của đòn bẩy."
+   },
+   {
+    "text": "Đòn bẩy cho lợi về lực khi:",
+    "options": [
+     "cánh tay đòn của lực tác dụng lớn hơn cánh tay đòn của vật nặng",
+     "hai cánh tay đòn bằng nhau",
+     "cánh tay đòn của lực nhỏ hơn",
+     "thanh làm bằng gỗ"
+    ],
+    "answer": 0,
+    "explain": "F · d1 = P · d2."
+   },
+   {
+    "text": "Dụng cụ nào ứng dụng đòn bẩy?",
+    "options": [
+     "kéo",
+     "nhiệt kế",
+     "pin",
+     "bóng đèn"
+    ],
+    "answer": 0,
+    "explain": "Kéo gồm hai đòn bẩy."
+   },
+   {
+    "text": "Bập bênh cân bằng khi:",
+    "options": [
+     "hai bạn cùng cao",
+     "moment của hai bên bằng nhau",
+     "hai bạn cùng tuổi",
+     "ván dày"
+    ],
+    "answer": 1,
+    "explain": "Moment hai bên bằng nhau."
+   },
+   {
+    "text": "Đòn bẩy có OA = 40 cm (lực), OB = 10 cm (vật). Lực tối thiểu nâng vật 100 N là:",
+    "options": [
+     "10 N",
+     "40 N",
+     "400 N",
+     "25 N"
+    ],
+    "answer": 3,
+    "explain": "F · 40 = 100 · 10."
+   },
+   {
+    "text": "Đòn bẩy không cho lợi về công, nghĩa là:",
+    "options": [
+     "lợi bao nhiêu lần về lực thì thiệt bấy nhiêu lần về đường đi",
+     "luôn lợi cả lực và đường đi",
+     "luôn thiệt về lực",
+     "công bằng 0"
+    ],
+    "answer": 0,
+    "explain": "Bảo toàn công."
+   },
+   {
+    "text": "Kìm cắt dây thép có cán dài để:",
+    "options": [
+     "đẹp hơn",
+     "tăng cánh tay đòn, cắt dễ hơn",
+     "giảm cân nặng",
+     "giảm ma sát"
+    ],
+    "answer": 1,
+    "explain": "Cánh tay đòn lớn."
+   },
+   {
+    "text": "Khi dùng đòn bẩy để nâng vật, ta muốn tiết kiệm sức thì:",
+    "options": [
+     "đặt điểm tựa gần tay hơn",
+     "không cần điểm tựa",
+     "đặt điểm tựa gần vật hơn",
+     "dùng thanh mềm"
+    ],
+    "answer": 2,
+    "explain": "Tăng tỉ lệ cánh tay đòn."
+   }
+  ]
+ },
+ {
+  "id": 2120,
+  "subject": "Vật lý",
+  "name": "Bài 20. Hiện tượng nhiễm điện do cọ xát",
+  "term": 2,
+  "desc": "Chương 5. Điện",
+  "questions": [
+   {
+    "text": "Cọ xát thước nhựa vào len rồi đưa lại gần mẩu giấy vụn, thước hút giấy vì:",
+    "options": [
+     "thước bị nhiễm điện",
+     "thước nóng lên",
+     "thước nhẹ hơn",
+     "giấy bị nhiễm từ"
+    ],
+    "answer": 0,
+    "explain": "Vật nhiễm điện hút vật nhẹ."
+   },
+   {
+    "text": "Có mấy loại điện tích?",
+    "options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "answer": 2,
+    "explain": "Điện tích dương và điện tích âm."
+   },
+   {
+    "text": "Hai vật nhiễm điện cùng loại thì:",
+    "options": [
+     "hút nhau",
+     "đẩy nhau",
+     "không tác dụng",
+     "luôn trung hòa"
+    ],
+    "answer": 1,
+    "explain": "Cùng dấu đẩy nhau."
+   },
+   {
+    "text": "Hai vật nhiễm điện khác loại thì:",
+    "options": [
+     "đẩy nhau",
+     "không tương tác",
+     "hút nhau",
+     "cùng bay lên"
+    ],
+    "answer": 2,
+    "explain": "Khác dấu hút nhau."
+   },
+   {
+    "text": "Vật nhiễm điện âm là vật:",
+    "options": [
+     "thiếu electron",
+     "thừa electron",
+     "thừa proton",
+     "thiếu neutron"
+    ],
+    "answer": 1,
+    "explain": "Nhận thêm electron."
+   },
+   {
+    "text": "Nguyên tử trung hòa về điện vì:",
+    "options": [
+     "không có electron",
+     "số proton bằng số electron",
+     "chỉ có neutron",
+     "có nhiều proton"
+    ],
+    "answer": 1,
+    "explain": "Điện tích dương và âm bằng nhau."
+   },
+   {
+    "text": "Khi cọ xát, vật nhiễm điện do:",
+    "options": [
+     "tạo ra thêm proton",
+     "electron chuyển từ vật này sang vật kia",
+     "nhiệt độ tăng",
+     "khối lượng thay đổi lớn"
+    ],
+    "answer": 1,
+    "explain": "Dịch chuyển electron."
+   },
+   {
+    "text": "Thanh thủy tinh cọ xát với lụa nhiễm điện:",
+    "options": [
+     "âm",
+     "dương",
+     "không nhiễm điện",
+     "cả hai loại"
+    ],
+    "answer": 1,
+    "explain": "Thủy tinh mất electron."
+   }
+  ]
+ },
+ {
+  "id": 2121,
+  "subject": "Vật lý",
+  "name": "Bài 21. Dòng điện, nguồn điện",
+  "term": 2,
+  "desc": "Chương 5. Điện",
+  "questions": [
+   {
+    "text": "Dòng điện là dòng:",
+    "options": [
+     "các điện tích dịch chuyển có hướng",
+     "các hạt đứng yên",
+     "các nguyên tử bay tự do",
+     "ánh sáng"
+    ],
+    "answer": 0,
+    "explain": "Định nghĩa."
+   },
+   {
+    "text": "Dòng điện trong kim loại là dòng chuyển dời có hướng của:",
+    "options": [
+     "proton",
+     "các ion dương",
+     "các electron tự do",
+     "neutron"
+    ],
+    "answer": 2,
+    "explain": "Electron tự do."
+   },
+   {
+    "text": "Nguồn điện có tác dụng:",
+    "options": [
+     "tiêu thụ điện",
+     "tạo ra và duy trì dòng điện trong mạch",
+     "cách điện",
+     "tạo ra nhiệt"
+    ],
+    "answer": 1,
+    "explain": "Cung cấp dòng điện."
+   },
+   {
+    "text": "Vật nào là nguồn điện?",
+    "options": [
+     "bóng đèn",
+     "công tắc",
+     "dây dẫn",
+     "pin"
+    ],
+    "answer": 3,
+    "explain": "Pin, acquy."
+   },
+   {
+    "text": "Cực dương của pin có kí hiệu:",
+    "options": [
+     "−",
+     "+",
+     "0",
+     "×"
+    ],
+    "answer": 1,
+    "explain": "Dấu cộng."
+   },
+   {
+    "text": "Chiều quy ước của dòng điện đi ra từ:",
+    "options": [
+     "cực âm của nguồn",
+     "cực dương của nguồn",
+     "giữa nguồn",
+     "bóng đèn"
+    ],
+    "answer": 1,
+    "explain": "Từ cực dương qua mạch ngoài."
+   },
+   {
+    "text": "Vật dẫn điện là vật:",
+    "options": [
+     "không cho dòng điện đi qua",
+     "cho dòng điện đi qua",
+     "luôn là chất lỏng",
+     "luôn nhẹ"
+    ],
+    "answer": 1,
+    "explain": "Ví dụ kim loại."
+   },
+   {
+    "text": "Vật nào là vật cách điện?",
+    "options": [
+     "đồng",
+     "nhôm",
+     "nước muối",
+     "nhựa"
+    ],
+    "answer": 3,
+    "explain": "Không cho dòng điện đi qua."
+   }
+  ]
+ },
+ {
+  "id": 2122,
+  "subject": "Vật lý",
+  "name": "Bài 22. Mạch điện đơn giản",
+  "term": 2,
+  "desc": "Chương 5. Điện",
+  "questions": [
+   {
+    "text": "Mạch điện đơn giản gồm:",
+    "options": [
+     "chỉ có pin",
+     "nguồn điện, vật tiêu thụ điện, dây nối và công tắc",
+     "chỉ có đèn",
+     "chỉ có dây"
+    ],
+    "answer": 1,
+    "explain": "Các bộ phận cơ bản."
+   },
+   {
+    "text": "Muốn đèn sáng, mạch điện phải:",
+    "options": [
+     "kín",
+     "hở",
+     "không có nguồn",
+     "không có dây"
+    ],
+    "answer": 0,
+    "explain": "Mạch kín có dòng điện."
+   },
+   {
+    "text": "Khi công tắc mở thì:",
+    "options": [
+     "mạch kín, đèn sáng",
+     "mạch hở, không có dòng điện",
+     "đèn sáng hơn",
+     "pin hỏng"
+    ],
+    "answer": 1,
+    "explain": "Dòng điện bị ngắt."
+   },
+   {
+    "text": "Trong mạch nối tiếp, dòng điện qua mỗi bóng đèn:",
+    "options": [
+     "khác nhau",
+     "bằng không",
+     "bằng nhau",
+     "lớn dần"
+    ],
+    "answer": 2,
+    "explain": "Cường độ như nhau."
+   },
+   {
+    "text": "Công tắc dùng để:",
+    "options": [
+     "tăng điện áp",
+     "đóng hoặc ngắt mạch",
+     "đo dòng điện",
+     "tạo điện"
+    ],
+    "answer": 1,
+    "explain": "Điều khiển mạch."
+   },
+   {
+    "text": "Sơ đồ mạch điện là:",
+    "options": [
+     "bảng giá",
+     "ảnh chụp mạch",
+     "hình vẽ biểu diễn mạch điện bằng các kí hiệu",
+     "tên các dụng cụ"
+    ],
+    "answer": 2,
+    "explain": "Dùng kí hiệu quy ước."
+   },
+   {
+    "text": "Dụng cụ nào là vật tiêu thụ điện?",
+    "options": [
+     "bóng đèn",
+     "pin",
+     "công tắc",
+     "dây dẫn"
+    ],
+    "answer": 0,
+    "explain": "Biến điện năng thành dạng khác."
+   },
+   {
+    "text": "Một bóng đèn trong mạch nối tiếp bị cháy thì các bóng còn lại:",
+    "options": [
+     "sáng hơn",
+     "sáng như cũ",
+     "không sáng",
+     "nhấp nháy"
+    ],
+    "answer": 2,
+    "explain": "Mạch bị hở."
+   }
+  ]
+ },
+ {
+  "id": 2123,
+  "subject": "Vật lý",
+  "name": "Bài 23. Tác dụng của dòng điện",
+  "term": 2,
+  "desc": "Chương 5. Điện",
+  "questions": [
+   {
+    "text": "Tác dụng nhiệt của dòng điện ứng dụng trong:",
+    "options": [
+     "bàn là",
+     "pin",
+     "la bàn",
+     "nam châm vĩnh cửu"
+    ],
+    "answer": 0,
+    "explain": "Dây điện trở nóng lên."
+   },
+   {
+    "text": "Tác dụng phát sáng của dòng điện thể hiện ở:",
+    "options": [
+     "nồi cơm điện",
+     "bóng đèn",
+     "quạt điện",
+     "máy giặt"
+    ],
+    "answer": 1,
+    "explain": "Đèn phát sáng."
+   },
+   {
+    "text": "Tác dụng từ của dòng điện ứng dụng trong:",
+    "options": [
+     "bàn là",
+     "bóng đèn dây tóc",
+     "nam châm điện, chuông điện",
+     "ấm đun nước"
+    ],
+    "answer": 2,
+    "explain": "Cuộn dây có dòng điện hút sắt."
+   },
+   {
+    "text": "Tác dụng hóa học của dòng điện ứng dụng trong:",
+    "options": [
+     "quạt điện",
+     "mạ điện",
+     "nồi cơm điện",
+     "đèn pin"
+    ],
+    "answer": 1,
+    "explain": "Mạ kim loại."
+   },
+   {
+    "text": "Tác dụng sinh lí của dòng điện:",
+    "options": [
+     "làm co giật cơ, có thể gây nguy hiểm cho người",
+     "luôn có lợi",
+     "không ảnh hưởng",
+     "làm tăng chiều cao"
+    ],
+    "answer": 0,
+    "explain": "Điện giật."
+   },
+   {
+    "text": "Dòng điện chạy qua dây tóc bóng đèn làm dây tóc:",
+    "options": [
+     "lạnh đi",
+     "nóng lên và phát sáng",
+     "co lại",
+     "đổi màu vĩnh viễn"
+    ],
+    "answer": 1,
+    "explain": "Tác dụng nhiệt và phát sáng."
+   },
+   {
+    "text": "Nam châm điện gồm:",
+    "options": [
+     "một thanh nhựa",
+     "một sợi dây thẳng",
+     "cuộn dây có lõi sắt non",
+     "một pin"
+    ],
+    "answer": 2,
+    "explain": "Cuộn dây quấn quanh lõi sắt non."
+   },
+   {
+    "text": "Để sử dụng điện an toàn, ta cần:",
+    "options": [
+     "chạm tay ướt vào ổ điện",
+     "dùng dây có vỏ cách điện và không chạm tay ướt",
+     "tự sửa khi đang có điện",
+     "cắm nhiều thiết bị vào một ổ"
+    ],
+    "answer": 1,
+    "explain": "Quy tắc an toàn điện."
+   }
+  ]
+ },
+ {
+  "id": 2124,
+  "subject": "Vật lý",
+  "name": "Bài 24. Cường độ dòng điện và hiệu điện thế",
+  "term": 2,
+  "desc": "Chương 5. Điện",
+  "questions": [
+   {
+    "text": "Đơn vị của cường độ dòng điện là:",
+    "options": [
+     "vôn (V)",
+     "ôm (Ω)",
+     "ampe (A)",
+     "jun (J)"
+    ],
+    "answer": 2,
+    "explain": "Kí hiệu A."
+   },
+   {
+    "text": "Dụng cụ đo cường độ dòng điện là:",
+    "options": [
+     "ampe kế",
+     "vôn kế",
+     "nhiệt kế",
+     "lực kế"
+    ],
+    "answer": 0,
+    "explain": "Ampe kế."
+   },
+   {
+    "text": "Đơn vị của hiệu điện thế là:",
+    "options": [
+     "ampe",
+     "vôn",
+     "oát",
+     "niutơn"
+    ],
+    "answer": 1,
+    "explain": "Kí hiệu V."
+   },
+   {
+    "text": "Dụng cụ đo hiệu điện thế là:",
+    "options": [
+     "ampe kế",
+     "cân",
+     "vôn kế",
+     "nhiệt kế"
+    ],
+    "answer": 2,
+    "explain": "Vôn kế."
+   },
+   {
+    "text": "Ampe kế được mắc với vật cần đo:",
+    "options": [
+     "song song",
+     "nối tiếp",
+     "tùy ý",
+     "không cần mắc"
+    ],
+    "answer": 1,
+    "explain": "Cho dòng điện đi qua ampe kế."
+   },
+   {
+    "text": "Vôn kế được mắc với vật cần đo:",
+    "options": [
+     "nối tiếp",
+     "không mắc",
+     "song song",
+     "chỉ ở nguồn"
+    ],
+    "answer": 2,
+    "explain": "Đo hiệu điện thế giữa hai đầu."
+   },
+   {
+    "text": "1 A bằng:",
+    "options": [
+     "10 mA",
+     "100 mA",
+     "1000 mA",
+     "1 mA"
+    ],
+    "answer": 2,
+    "explain": "1 A = 1000 mA."
+   },
+   {
+    "text": "Giữa hai cực của một pin 1,5 V (mạch hở) có hiệu điện thế:",
+    "options": [
+     "1,5 V",
+     "0 V",
+     "3 V",
+     "15 V"
+    ],
+    "answer": 0,
+    "explain": "Số vôn ghi trên pin."
+   }
+  ]
+ },
+ {
+  "id": 2125,
+  "subject": "Vật lý",
+  "name": "Bài 25. Thực hành đo cường độ dòng điện và hiệu điện thế",
+  "term": 2,
+  "desc": "Chương 5. Điện",
+  "questions": [
+   {
+    "text": "Giới hạn đo (GHĐ) của dụng cụ là:",
+    "options": [
+     "giá trị nhỏ nhất đo được",
+     "giá trị lớn nhất mà dụng cụ có thể đo",
+     "số vạch chia",
+     "màu của dụng cụ"
+    ],
+    "answer": 1,
+    "explain": "Giá trị tối đa."
+   },
+   {
+    "text": "Độ chia nhỏ nhất (ĐCNN) là:",
+    "options": [
+     "giá trị lớn nhất",
+     "giá trị của một độ chia nhỏ nhất trên thang đo",
+     "số chữ số",
+     "kích thước dụng cụ"
+    ],
+    "answer": 1,
+    "explain": "Cho biết độ chính xác."
+   },
+   {
+    "text": "Chốt dương của ampe kế phải nối về phía:",
+    "options": [
+     "cực âm của nguồn",
+     "cực dương của nguồn",
+     "bóng đèn bất kì",
+     "công tắc"
+    ],
+    "answer": 1,
+    "explain": "Đúng chiều dòng điện."
+   },
+   {
+    "text": "Vôn kế phải mắc:",
+    "options": [
+     "nối tiếp với vật cần đo",
+     "song song hai đầu vật cần đo",
+     "trong nguồn",
+     "không cần mắc"
+    ],
+    "answer": 1,
+    "explain": "Song song."
+   },
+   {
+    "text": "Khi chưa biết giá trị cần đo, nên chọn thang đo:",
+    "options": [
+     "nhỏ nhất",
+     "trung bình",
+     "không dùng",
+     "lớn nhất trước"
+    ],
+    "answer": 3,
+    "explain": "Tránh làm hỏng dụng cụ."
+   },
+   {
+    "text": "Khi đọc số chỉ, mắt nhìn:",
+    "options": [
+     "chếch một bên",
+     "vuông góc với mặt số",
+     "từ trên cao",
+     "nhắm mắt"
+    ],
+    "answer": 1,
+    "explain": "Tránh sai số thị sai."
+   },
+   {
+    "text": "Trong mạch nối tiếp, số chỉ ampe kế đặt ở các vị trí khác nhau:",
+    "options": [
+     "như nhau",
+     "giảm dần",
+     "tăng dần",
+     "luôn khác nhau"
+    ],
+    "answer": 0,
+    "explain": "Cường độ dòng điện như nhau."
+   },
+   {
+    "text": "Trước khi đo cần:",
+    "options": [
+     "tháo hết dây",
+     "chọn dụng cụ và thang đo phù hợp, kiểm tra kim chỉ số 0",
+     "đảo cực nguồn",
+     "nối tắt nguồn"
+    ],
+    "answer": 1,
+    "explain": "Chuẩn bị đúng cách."
+   }
+  ]
+ },
+ {
+  "id": 2126,
+  "subject": "Vật lý",
+  "name": "Bài 26. Năng lượng nhiệt và nhiệt năng",
+  "term": 2,
+  "desc": "Chương 6. Nhiệt",
+  "questions": [
+   {
+    "text": "Nhiệt năng của vật là:",
+    "options": [
+     "thế năng của vật",
+     "tổng động năng của các phân tử cấu tạo nên vật",
+     "khối lượng vật",
+     "thể tích vật"
+    ],
+    "answer": 1,
+    "explain": "Chuyển động nhiệt của phân tử."
+   },
+   {
+    "text": "Nhiệt độ của vật càng cao thì các phân tử chuyển động:",
+    "options": [
+     "càng chậm",
+     "không đổi",
+     "dừng lại",
+     "càng nhanh"
+    ],
+    "answer": 3,
+    "explain": "Nhiệt độ tỉ lệ với động năng phân tử."
+   },
+   {
+    "text": "Đơn vị của nhiệt năng là:",
+    "options": [
+     "N",
+     "Pa",
+     "J",
+     "A"
+    ],
+    "answer": 2,
+    "explain": "Jun."
+   },
+   {
+    "text": "Có thể làm thay đổi nhiệt năng bằng cách:",
+    "options": [
+     "thực hiện công và truyền nhiệt",
+     "chỉ đổi màu",
+     "chỉ đổi hình dạng",
+     "chỉ đổi tên"
+    ],
+    "answer": 0,
+    "explain": "Hai cách."
+   },
+   {
+    "text": "Cọ xát hai bàn tay làm tay nóng lên là thay đổi nhiệt năng bằng:",
+    "options": [
+     "truyền nhiệt",
+     "thực hiện công",
+     "bức xạ",
+     "đối lưu"
+    ],
+    "answer": 1,
+    "explain": "Ma sát sinh nhiệt."
+   },
+   {
+    "text": "Nhiệt lượng là:",
+    "options": [
+     "phần nhiệt năng vật nhận thêm hay mất bớt đi trong quá trình truyền nhiệt",
+     "nhiệt độ của vật",
+     "khối lượng vật",
+     "thể tích vật"
+    ],
+    "answer": 0,
+    "explain": "Số đo năng lượng truyền."
+   },
+   {
+    "text": "Đơn vị của nhiệt lượng là:",
+    "options": [
+     "jun (J)",
+     "oát (W)",
+     "°C",
+     "pascal"
+    ],
+    "answer": 0,
+    "explain": "Jun."
+   },
+   {
+    "text": "Cốc nước nóng để lâu nguội dần vì:",
+    "options": [
+     "nước biến mất",
+     "truyền nhiệt cho môi trường xung quanh",
+     "nước ngừng chuyển động",
+     "cốc nặng"
+    ],
+    "answer": 1,
+    "explain": "Nhiệt truyền từ nóng sang lạnh."
+   }
+  ]
+ },
+ {
+  "id": 2127,
+  "subject": "Vật lý",
+  "name": "Bài 27. Thực hành đo năng lượng nhiệt bằng Joulemeter",
+  "term": 2,
+  "desc": "Chương 6. Nhiệt",
+  "questions": [
+   {
+    "text": "Joulemeter dùng để đo:",
+    "options": [
+     "áp suất",
+     "năng lượng (điện/nhiệt)",
+     "khối lượng",
+     "thể tích"
+    ],
+    "answer": 1,
+    "explain": "Đo năng lượng tính bằng jun."
+   },
+   {
+    "text": "Đơn vị năng lượng là:",
+    "options": [
+     "jun",
+     "niutơn",
+     "pascal",
+     "vôn"
+    ],
+    "answer": 0,
+    "explain": "J."
+   },
+   {
+    "text": "Công thức nhiệt lượng Q = m·c·Δt, trong đó c là:",
+    "options": [
+     "khối lượng",
+     "nhiệt độ",
+     "nhiệt dung riêng",
+     "thể tích"
+    ],
+    "answer": 2,
+    "explain": "Đặc trưng cho chất."
+   },
+   {
+    "text": "Nhiệt dung riêng của nước khoảng:",
+    "options": [
+     "420 J/kg.K",
+     "4200 J/kg.K",
+     "42 J/kg.K",
+     "42 000 J/kg.K"
+    ],
+    "answer": 1,
+    "explain": "Giá trị lớn nên nước trữ nhiệt tốt."
+   },
+   {
+    "text": "Muốn đun nóng 1 kg nước thêm 1 °C cần khoảng:",
+    "options": [
+     "42 J",
+     "420 J",
+     "4200 J",
+     "42 000 J"
+    ],
+    "answer": 2,
+    "explain": "Bằng nhiệt dung riêng."
+   },
+   {
+    "text": "Khi đun nước bằng ấm điện, điện năng chuyển hóa chủ yếu thành:",
+    "options": [
+     "nhiệt năng",
+     "quang năng",
+     "cơ năng",
+     "hóa năng"
+    ],
+    "answer": 0,
+    "explain": "Tác dụng nhiệt."
+   },
+   {
+    "text": "Để kết quả đo chính xác hơn, nên:",
+    "options": [
+     "để hở bình",
+     "cách nhiệt tốt cho bình và đo nhiều lần",
+     "đo một lần",
+     "không khuấy"
+    ],
+    "answer": 1,
+    "explain": "Giảm mất nhiệt, giảm sai số."
+   },
+   {
+    "text": "Công suất P = A/t có đơn vị là:",
+    "options": [
+     "J",
+     "W",
+     "N",
+     "V"
+    ],
+    "answer": 1,
+    "explain": "Oát (jun trên giây)."
+   }
+  ]
+ },
+ {
+  "id": 2128,
+  "subject": "Vật lý",
+  "name": "Bài 28. Sự truyền nhiệt",
+  "term": 2,
+  "desc": "Chương 6. Nhiệt",
+  "questions": [
+   {
+    "text": "Có mấy hình thức truyền nhiệt?",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "1"
+    ],
+    "answer": 1,
+    "explain": "Dẫn nhiệt, đối lưu, bức xạ nhiệt."
+   },
+   {
+    "text": "Dẫn nhiệt xảy ra chủ yếu ở:",
+    "options": [
+     "chất khí",
+     "chân không",
+     "chất rắn",
+     "chất lỏng"
+    ],
+    "answer": 2,
+    "explain": "Nhiệt truyền qua vật rắn."
+   },
+   {
+    "text": "Đối lưu xảy ra ở:",
+    "options": [
+     "chất lỏng và chất khí",
+     "chỉ chất rắn",
+     "chân không",
+     "chỉ kim loại"
+    ],
+    "answer": 0,
+    "explain": "Dòng chất lỏng, khí mang nhiệt."
+   },
+   {
+    "text": "Bức xạ nhiệt là:",
+    "options": [
+     "truyền nhiệt qua chất rắn",
+     "truyền nhiệt bằng các tia nhiệt, có thể qua chân không",
+     "truyền nhiệt bằng dòng đối lưu",
+     "không truyền nhiệt"
+    ],
+    "answer": 1,
+    "explain": "Ví dụ nhiệt Mặt Trời."
+   },
+   {
+    "text": "Nhiệt từ Mặt Trời đến Trái Đất chủ yếu bằng:",
+    "options": [
+     "dẫn nhiệt",
+     "đối lưu",
+     "bức xạ nhiệt",
+     "ma sát"
+    ],
+    "answer": 2,
+    "explain": "Không gian gần như chân không."
+   },
+   {
+    "text": "Chất nào dẫn nhiệt tốt?",
+    "options": [
+     "gỗ",
+     "len",
+     "không khí",
+     "kim loại"
+    ],
+    "answer": 3,
+    "explain": "Đồng, nhôm dẫn nhiệt tốt."
+   },
+   {
+    "text": "Chất nào dẫn nhiệt kém?",
+    "options": [
+     "gỗ",
+     "đồng",
+     "bạc",
+     "nhôm"
+    ],
+    "answer": 0,
+    "explain": "Dùng làm vật cách nhiệt."
+   },
+   {
+    "text": "Đun nước ở đáy ấm, nước nóng nổi lên là hiện tượng:",
+    "options": [
+     "bức xạ",
+     "dẫn nhiệt",
+     "đối lưu",
+     "nhiễm điện"
+    ],
+    "answer": 2,
+    "explain": "Dòng đối lưu."
+   }
+  ]
+ },
+ {
+  "id": 2129,
+  "subject": "Vật lý",
+  "name": "Bài 29. Sự nở vì nhiệt",
+  "term": 2,
+  "desc": "Chương 6. Nhiệt",
+  "questions": [
+   {
+    "text": "Khi nhiệt độ tăng, chất rắn thường:",
+    "options": [
+     "co lại",
+     "nở ra",
+     "không đổi",
+     "biến mất"
+    ],
+    "answer": 1,
+    "explain": "Sự nở vì nhiệt."
+   },
+   {
+    "text": "Khi lạnh đi, chất lỏng thường:",
+    "options": [
+     "nở ra",
+     "co lại",
+     "không đổi",
+     "bay hơi hết"
+    ],
+    "answer": 1,
+    "explain": "Co lại."
+   },
+   {
+    "text": "Chất khí nở vì nhiệt:",
+    "options": [
+     "ít hơn chất rắn",
+     "không nở",
+     "bằng chất rắn",
+     "nhiều hơn chất lỏng và chất rắn"
+    ],
+    "answer": 3,
+    "explain": "Khí nở nhiều nhất."
+   },
+   {
+    "text": "Ứng dụng của sự nở vì nhiệt trong:",
+    "options": [
+     "nhiệt kế",
+     "la bàn",
+     "pin",
+     "kính lúp"
+    ],
+    "answer": 0,
+    "explain": "Chất lỏng nở trong ống."
+   },
+   {
+    "text": "Đường ray xe lửa có khe hở nhỏ giữa các thanh vì:",
+    "options": [
+     "để dễ chặt",
+     "để thanh ray nở ra khi nóng",
+     "để tiết kiệm",
+     "để thoát nước"
+    ],
+    "answer": 1,
+    "explain": "Tránh cong vênh."
+   },
+   {
+    "text": "Nhiệt kế thủy ngân hoạt động dựa trên:",
+    "options": [
+     "sự nở vì nhiệt của thủy ngân",
+     "lực đẩy Archimedes",
+     "áp suất khí quyển",
+     "tác dụng từ"
+    ],
+    "answer": 0,
+    "explain": "Thủy ngân nở khi nóng."
+   },
+   {
+    "text": "Quả bóng bàn bị móp nhúng vào nước nóng phồng lên vì:",
+    "options": [
+     "nước vào bóng",
+     "không khí trong bóng nở ra",
+     "bóng co lại",
+     "vỏ bóng tan"
+    ],
+    "answer": 1,
+    "explain": "Khí nở khi nóng."
+   },
+   {
+    "text": "Chai nước ngọt đầy không nên để ngoài nắng vì:",
+    "options": [
+     "nước ngọt biến chất ngay",
+     "chất lỏng và khí nở ra có thể làm nổ chai",
+     "chai nhẹ đi",
+     "nắp tự mở"
+    ],
+    "answer": 1,
+    "explain": "Nở vì nhiệt gây áp suất."
+   }
+  ]
+ }
+]

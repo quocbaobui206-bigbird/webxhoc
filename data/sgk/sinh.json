@@ -1,0 +1,1748 @@
+[
+ {
+  "id": 2130,
+  "subject": "Sinh học",
+  "name": "Bài 30. Khái quát về cơ thể người",
+  "term": 2,
+  "desc": "Chương 7. Sinh học cơ thể người",
+  "questions": [
+   {
+    "text": "Cơ thể người gồm mấy phần chính?",
+    "options": [
+     "2",
+     "4",
+     "3 (đầu, thân, tay và chân)",
+     "5"
+    ],
+    "answer": 2,
+    "explain": "Đầu, thân và tay chân."
+   },
+   {
+    "text": "Khoang ngực và khoang bụng được ngăn cách bởi:",
+    "options": [
+     "xương sườn",
+     "cơ hoành",
+     "cột sống",
+     "da"
+    ],
+    "answer": 1,
+    "explain": "Cơ hoành."
+   },
+   {
+    "text": "Đơn vị cấu tạo và chức năng của cơ thể là:",
+    "options": [
+     "cơ quan",
+     "mô",
+     "hệ cơ quan",
+     "tế bào"
+    ],
+    "answer": 3,
+    "explain": "Tế bào."
+   },
+   {
+    "text": "Mô là:",
+    "options": [
+     "tập hợp các tế bào chuyên hóa giống nhau cùng thực hiện một chức năng",
+     "một cơ quan",
+     "một hệ cơ quan",
+     "một tế bào đơn lẻ"
+    ],
+    "answer": 0,
+    "explain": "Định nghĩa mô."
+   },
+   {
+    "text": "Các loại mô chính ở người là:",
+    "options": [
+     "mô biểu bì, mô liên kết, mô cơ, mô thần kinh",
+     "chỉ mô cơ",
+     "chỉ mô xương",
+     "mô gỗ, mô vỏ"
+    ],
+    "answer": 0,
+    "explain": "Bốn loại mô."
+   },
+   {
+    "text": "Hệ cơ quan là:",
+    "options": [
+     "một tế bào",
+     "tập hợp các cơ quan cùng phối hợp thực hiện một chức năng",
+     "một mô",
+     "một nguyên tố"
+    ],
+    "answer": 1,
+    "explain": "Ví dụ hệ tiêu hóa."
+   },
+   {
+    "text": "Cơ quan nằm trong khoang ngực là:",
+    "options": [
+     "dạ dày và gan",
+     "thận và ruột",
+     "tim và phổi",
+     "bàng quang"
+    ],
+    "answer": 2,
+    "explain": "Tim và phổi."
+   },
+   {
+    "text": "Hệ cơ quan điều khiển và điều hòa hoạt động của cơ thể là:",
+    "options": [
+     "hệ tiêu hóa",
+     "hệ vận động",
+     "hệ bài tiết",
+     "hệ thần kinh"
+    ],
+    "answer": 3,
+    "explain": "Hệ thần kinh (cùng hệ nội tiết)."
+   }
+  ]
+ },
+ {
+  "id": 2131,
+  "subject": "Sinh học",
+  "name": "Bài 31. Hệ vận động ở người",
+  "term": 2,
+  "desc": "Chương 7. Sinh học cơ thể người",
+  "questions": [
+   {
+    "text": "Hệ vận động gồm:",
+    "options": [
+     "xương và cơ",
+     "tim và phổi",
+     "dạ dày và ruột",
+     "não và tủy"
+    ],
+    "answer": 0,
+    "explain": "Xương và cơ."
+   },
+   {
+    "text": "Chức năng của bộ xương là:",
+    "options": [
+     "chỉ tiêu hóa",
+     "nâng đỡ, bảo vệ cơ thể và cùng cơ giúp vận động",
+     "chỉ dự trữ nước",
+     "chỉ tạo máu"
+    ],
+    "answer": 1,
+    "explain": "Khung nâng đỡ."
+   },
+   {
+    "text": "Khi cơ co thì:",
+    "options": [
+     "cơ dài ra",
+     "cơ không đổi",
+     "cơ ngắn lại và to bề ngang",
+     "cơ biến mất"
+    ],
+    "answer": 2,
+    "explain": "Cơ co làm xương chuyển động."
+   },
+   {
+    "text": "Loại khớp cử động linh hoạt là:",
+    "options": [
+     "khớp bất động",
+     "khớp bán động",
+     "khớp sọ",
+     "khớp động"
+    ],
+    "answer": 3,
+    "explain": "Ví dụ khớp gối, khớp vai."
+   },
+   {
+    "text": "Cơ thể người trưởng thành có khoảng bao nhiêu xương?",
+    "options": [
+     "206",
+     "106",
+     "306",
+     "56"
+    ],
+    "answer": 0,
+    "explain": "Khoảng 206 xương."
+   },
+   {
+    "text": "Để xương chắc khỏe cần bổ sung:",
+    "options": [
+     "nhiều đường",
+     "canxi và vitamin D",
+     "chỉ nước ngọt",
+     "chất béo bão hòa"
+    ],
+    "answer": 1,
+    "explain": "Canxi, vitamin D."
+   },
+   {
+    "text": "Cơ giúp gập cẳng tay vào cánh tay là:",
+    "options": [
+     "cơ hoành",
+     "cơ mông",
+     "cơ nhị đầu",
+     "cơ bụng"
+    ],
+    "answer": 2,
+    "explain": "Cơ nhị đầu cánh tay co."
+   },
+   {
+    "text": "Thói quen nào giúp phòng cong vẹo cột sống?",
+    "options": [
+     "ngồi học đúng tư thế",
+     "ngồi cong lưng",
+     "mang cặp một bên nặng",
+     "nằm nghiêng đọc sách"
+    ],
+    "answer": 0,
+    "explain": "Giữ tư thế đúng."
+   }
+  ]
+ },
+ {
+  "id": 2132,
+  "subject": "Sinh học",
+  "name": "Bài 32. Dinh dưỡng và tiêu hóa ở người",
+  "term": 2,
+  "desc": "Chương 7. Sinh học cơ thể người",
+  "questions": [
+   {
+    "text": "Nhóm chất cung cấp nhiều năng lượng nhất theo khối lượng là:",
+    "options": [
+     "nước",
+     "lipid (chất béo)",
+     "chất khoáng",
+     "vitamin"
+    ],
+    "answer": 1,
+    "explain": "Khoảng 9 kcal/g."
+   },
+   {
+    "text": "Tiêu hóa là quá trình:",
+    "options": [
+     "hấp thụ oxygen",
+     "thải nước tiểu",
+     "biến đổi thức ăn thành chất đơn giản mà cơ thể hấp thụ được",
+     "tạo máu"
+    ],
+    "answer": 2,
+    "explain": "Biến đổi cơ học và hóa học."
+   },
+   {
+    "text": "Tinh bột bắt đầu được tiêu hóa hóa học ở:",
+    "options": [
+     "dạ dày",
+     "ruột già",
+     "gan",
+     "khoang miệng"
+    ],
+    "answer": 3,
+    "explain": "Enzyme amylase trong nước bọt."
+   },
+   {
+    "text": "Dịch vị trong dạ dày chứa:",
+    "options": [
+     "HCl và enzyme pepsin",
+     "chỉ nước",
+     "mật",
+     "insulin"
+    ],
+    "answer": 0,
+    "explain": "Tiêu hóa protein."
+   },
+   {
+    "text": "Sự hấp thụ chất dinh dưỡng diễn ra chủ yếu ở:",
+    "options": [
+     "thực quản",
+     "miệng",
+     "ruột non",
+     "ruột già"
+    ],
+    "answer": 2,
+    "explain": "Ruột non có nhiều nếp gấp và lông ruột."
+   },
+   {
+    "text": "Gan tiết ra:",
+    "options": [
+     "dịch vị",
+     "dịch mật",
+     "insulin",
+     "nước bọt"
+    ],
+    "answer": 1,
+    "explain": "Mật giúp tiêu hóa lipid."
+   },
+   {
+    "text": "Chất xơ có vai trò:",
+    "options": [
+     "giúp nhuận tràng, tốt cho tiêu hóa",
+     "cung cấp nhiều năng lượng",
+     "tạo xương",
+     "tạo máu"
+    ],
+    "answer": 0,
+    "explain": "Hỗ trợ nhu động ruột."
+   },
+   {
+    "text": "Để phòng ngộ độc thực phẩm cần:",
+    "options": [
+     "ăn thức ăn ôi thiu",
+     "ăn chín, uống sôi, rửa tay trước khi ăn",
+     "uống nước lã",
+     "không rửa rau"
+    ],
+    "answer": 1,
+    "explain": "Vệ sinh an toàn thực phẩm."
+   }
+  ]
+ },
+ {
+  "id": 2133,
+  "subject": "Sinh học",
+  "name": "Bài 33. Máu và hệ tuần hoàn của cơ thể người",
+  "term": 2,
+  "desc": "Chương 7. Sinh học cơ thể người",
+  "questions": [
+   {
+    "text": "Máu gồm:",
+    "options": [
+     "huyết tương và các tế bào máu",
+     "chỉ hồng cầu",
+     "chỉ nước",
+     "chỉ bạch cầu"
+    ],
+    "answer": 0,
+    "explain": "Huyết tương và tế bào máu."
+   },
+   {
+    "text": "Hồng cầu có chức năng chính là:",
+    "options": [
+     "chống vi khuẩn",
+     "đông máu",
+     "tiêu hóa thức ăn",
+     "vận chuyển oxygen và carbon dioxide"
+    ],
+    "answer": 3,
+    "explain": "Nhờ hemoglobin."
+   },
+   {
+    "text": "Bạch cầu có chức năng:",
+    "options": [
+     "vận chuyển oxygen",
+     "bảo vệ cơ thể",
+     "tạo xương",
+     "làm đông máu"
+    ],
+    "answer": 1,
+    "explain": "Tiêu diệt vi khuẩn, virus."
+   },
+   {
+    "text": "Tiểu cầu tham gia:",
+    "options": [
+     "hô hấp",
+     "tiêu hóa",
+     "đông máu",
+     "miễn dịch bằng kháng thể"
+    ],
+    "answer": 2,
+    "explain": "Cầm máu."
+   },
+   {
+    "text": "Tim người có mấy ngăn?",
+    "options": [
+     "4",
+     "2",
+     "3",
+     "5"
+    ],
+    "answer": 0,
+    "explain": "2 tâm nhĩ và 2 tâm thất."
+   },
+   {
+    "text": "Loại mạch máu có van là:",
+    "options": [
+     "động mạch",
+     "mao mạch",
+     "tĩnh mạch",
+     "tất cả đều có"
+    ],
+    "answer": 2,
+    "explain": "Van ngăn máu chảy ngược."
+   },
+   {
+    "text": "Máu từ tim đi nuôi cơ thể theo:",
+    "options": [
+     "tĩnh mạch",
+     "động mạch",
+     "mao mạch phổi",
+     "ống bạch huyết"
+    ],
+    "answer": 1,
+    "explain": "Động mạch dẫn máu ra khỏi tim."
+   },
+   {
+    "text": "Nhóm máu có cả kháng nguyên A và B là:",
+    "options": [
+     "O",
+     "A",
+     "B",
+     "AB"
+    ],
+    "answer": 3,
+    "explain": "Nhóm AB."
+   }
+  ]
+ },
+ {
+  "id": 2134,
+  "subject": "Sinh học",
+  "name": "Bài 34. Hệ hô hấp ở người",
+  "term": 2,
+  "desc": "Chương 7. Sinh học cơ thể người",
+  "questions": [
+   {
+    "text": "Hệ hô hấp gồm đường dẫn khí và:",
+    "options": [
+     "dạ dày",
+     "phổi",
+     "thận",
+     "gan"
+    ],
+    "answer": 1,
+    "explain": "Cơ quan trao đổi khí."
+   },
+   {
+    "text": "Trao đổi khí ở phổi diễn ra tại:",
+    "options": [
+     "khí quản",
+     "phế quản",
+     "thanh quản",
+     "phế nang"
+    ],
+    "answer": 3,
+    "explain": "Phế nang có thành mỏng."
+   },
+   {
+    "text": "Cơ tham gia chính vào cử động hô hấp là:",
+    "options": [
+     "cơ hoành và cơ liên sườn",
+     "cơ bụng",
+     "cơ mông",
+     "cơ cẳng chân"
+    ],
+    "answer": 0,
+    "explain": "Làm thay đổi thể tích lồng ngực."
+   },
+   {
+    "text": "Khi hít vào, cơ hoành:",
+    "options": [
+     "giãn và cong lên",
+     "co và hạ xuống",
+     "không đổi",
+     "biến mất"
+    ],
+    "answer": 1,
+    "explain": "Lồng ngực mở rộng."
+   },
+   {
+    "text": "Khí thở ra có nhiều hơn khí hít vào:",
+    "options": [
+     "oxygen",
+     "nitrogen",
+     "carbon dioxide",
+     "hydrogen"
+    ],
+    "answer": 2,
+    "explain": "Sản phẩm của hô hấp tế bào."
+   },
+   {
+    "text": "Tác nhân gây hại cho hệ hô hấp là:",
+    "options": [
+     "không khí sạch",
+     "khói thuốc lá",
+     "rau xanh",
+     "nước lọc"
+    ],
+    "answer": 1,
+    "explain": "Khói thuốc chứa nhiều chất độc."
+   },
+   {
+    "text": "Thanh quản có chức năng:",
+    "options": [
+     "tiêu hóa",
+     "phát âm và dẫn khí",
+     "lọc máu",
+     "tạo máu"
+    ],
+    "answer": 1,
+    "explain": "Có dây thanh âm."
+   },
+   {
+    "text": "Biện pháp bảo vệ hệ hô hấp:",
+    "options": [
+     "hút thuốc",
+     "trồng cây xanh, đeo khẩu trang ở nơi nhiều bụi",
+     "đốt rác",
+     "nhốt kín cửa"
+    ],
+    "answer": 1,
+    "explain": "Giữ không khí trong lành."
+   }
+  ]
+ },
+ {
+  "id": 2135,
+  "subject": "Sinh học",
+  "name": "Bài 35. Hệ bài tiết ở người",
+  "term": 2,
+  "desc": "Chương 7. Sinh học cơ thể người",
+  "questions": [
+   {
+    "text": "Cơ quan bài tiết nước tiểu chủ yếu là:",
+    "options": [
+     "gan",
+     "thận",
+     "phổi",
+     "dạ dày"
+    ],
+    "answer": 1,
+    "explain": "Hai quả thận."
+   },
+   {
+    "text": "Đơn vị chức năng của thận là:",
+    "options": [
+     "nephron (đơn vị thận)",
+     "phế nang",
+     "nơron",
+     "tế bào gan"
+    ],
+    "answer": 0,
+    "explain": "Lọc máu tạo nước tiểu."
+   },
+   {
+    "text": "Nước tiểu chứa tạm thời ở:",
+    "options": [
+     "thận",
+     "bóng đái",
+     "niệu quản",
+     "ruột"
+    ],
+    "answer": 1,
+    "explain": "Bóng đái."
+   },
+   {
+    "text": "Ống dẫn nước tiểu từ thận xuống bóng đái là:",
+    "options": [
+     "niệu đạo",
+     "thực quản",
+     "khí quản",
+     "niệu quản"
+    ],
+    "answer": 3,
+    "explain": "Niệu quản."
+   },
+   {
+    "text": "Chất thải chủ yếu trong nước tiểu là:",
+    "options": [
+     "urê, nước, muối khoáng dư",
+     "glucose",
+     "hồng cầu",
+     "protein"
+    ],
+    "answer": 0,
+    "explain": "Chất thải của chuyển hóa."
+   },
+   {
+    "text": "Biện pháp bảo vệ hệ bài tiết là:",
+    "options": [
+     "nhịn tiểu lâu",
+     "uống đủ nước, không nhịn tiểu",
+     "ăn quá mặn",
+     "ít uống nước"
+    ],
+    "answer": 1,
+    "explain": "Giúp thận lọc tốt."
+   },
+   {
+    "text": "Ngoài thận, cơ quan bài tiết khác là:",
+    "options": [
+     "tim",
+     "tai",
+     "da (mồ hôi) và phổi",
+     "mắt"
+    ],
+    "answer": 2,
+    "explain": "Da thải mồ hôi, phổi thải CO₂."
+   },
+   {
+    "text": "Nước tiểu được thải ra ngoài qua:",
+    "options": [
+     "niệu đạo",
+     "niệu quản",
+     "khí quản",
+     "thực quản"
+    ],
+    "answer": 0,
+    "explain": "Niệu đạo."
+   }
+  ]
+ },
+ {
+  "id": 2136,
+  "subject": "Sinh học",
+  "name": "Bài 36. Điều hòa môi trường trong của cơ thể người",
+  "term": 2,
+  "desc": "Chương 7. Sinh học cơ thể người",
+  "questions": [
+   {
+    "text": "Môi trường trong của cơ thể gồm:",
+    "options": [
+     "không khí",
+     "máu, nước mô và bạch huyết",
+     "đất",
+     "nước biển"
+    ],
+    "answer": 1,
+    "explain": "Bao quanh tế bào."
+   },
+   {
+    "text": "Cân bằng môi trường trong là:",
+    "options": [
+     "luôn thay đổi",
+     "duy trì ổn định các điều kiện lí hóa",
+     "luôn tăng",
+     "luôn giảm"
+    ],
+    "answer": 1,
+    "explain": "Ổn định để tế bào hoạt động bình thường."
+   },
+   {
+    "text": "Hormone điều hòa đường huyết do tuyến tụy tiết là:",
+    "options": [
+     "adrenaline",
+     "thyroxine",
+     "insulin",
+     "testosterone"
+    ],
+    "answer": 2,
+    "explain": "Insulin hạ đường huyết."
+   },
+   {
+    "text": "Khi nồng độ glucose trong máu tăng cao, tuyến tụy tiết:",
+    "options": [
+     "insulin",
+     "adrenaline",
+     "không tiết gì",
+     "estrogen"
+    ],
+    "answer": 0,
+    "explain": "Insulin làm giảm glucose."
+   },
+   {
+    "text": "Bệnh tiểu đường liên quan đến thiếu hoặc kém hiệu quả của:",
+    "options": [
+     "hemoglobin",
+     "insulin",
+     "pepsin",
+     "amylase"
+    ],
+    "answer": 1,
+    "explain": "Insulin."
+   },
+   {
+    "text": "Thận góp phần điều hòa:",
+    "options": [
+     "lượng nước và muối khoáng trong cơ thể",
+     "chiều cao",
+     "màu da",
+     "tốc độ mọc tóc"
+    ],
+    "answer": 0,
+    "explain": "Lọc máu, cân bằng nước."
+   },
+   {
+    "text": "Nước mô có nguồn gốc từ:",
+    "options": [
+     "nước bọt",
+     "huyết tương thấm qua thành mao mạch",
+     "nước tiểu",
+     "dịch vị"
+    ],
+    "answer": 1,
+    "explain": "Thấm ra từ máu."
+   },
+   {
+    "text": "Mồ hôi giúp cơ thể:",
+    "options": [
+     "tăng cân",
+     "giữ nhiệt",
+     "thải nhiệt và một số chất thải",
+     "tạo xương"
+    ],
+    "answer": 2,
+    "explain": "Điều hòa thân nhiệt."
+   }
+  ]
+ },
+ {
+  "id": 2137,
+  "subject": "Sinh học",
+  "name": "Bài 37. Hệ thần kinh và các giác quan ở người",
+  "term": 2,
+  "desc": "Chương 7. Sinh học cơ thể người",
+  "questions": [
+   {
+    "text": "Hệ thần kinh gồm:",
+    "options": [
+     "chỉ não",
+     "bộ phận trung ương và bộ phận ngoại biên",
+     "chỉ tủy sống",
+     "chỉ dây thần kinh"
+    ],
+    "answer": 1,
+    "explain": "Trung ương và ngoại biên."
+   },
+   {
+    "text": "Bộ phận thần kinh trung ương gồm:",
+    "options": [
+     "não và tủy sống",
+     "dây thần kinh và hạch",
+     "tim và phổi",
+     "tai và mắt"
+    ],
+    "answer": 0,
+    "explain": "Não và tủy sống."
+   },
+   {
+    "text": "Đơn vị cấu tạo của hệ thần kinh là:",
+    "options": [
+     "tế bào gan",
+     "nơron",
+     "hồng cầu",
+     "phế nang"
+    ],
+    "answer": 1,
+    "explain": "Tế bào thần kinh."
+   },
+   {
+    "text": "Phản xạ là:",
+    "options": [
+     "một loại bệnh",
+     "phản ứng của cơ thể trả lời kích thích thông qua hệ thần kinh",
+     "sự lớn lên",
+     "sự tiêu hóa"
+    ],
+    "answer": 1,
+    "explain": "Đáp ứng lại kích thích."
+   },
+   {
+    "text": "Cung phản xạ gồm mấy thành phần?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "answer": 2,
+    "explain": "Thụ quan, dẫn truyền hướng tâm, trung ương, dẫn truyền li tâm, cơ quan đáp ứng."
+   },
+   {
+    "text": "Cơ quan thụ cảm thị giác là:",
+    "options": [
+     "tai",
+     "mũi",
+     "lưỡi",
+     "mắt"
+    ],
+    "answer": 3,
+    "explain": "Mắt."
+   },
+   {
+    "text": "Ở người cận thị, ảnh của vật hiện ở:",
+    "options": [
+     "trước võng mạc",
+     "đúng võng mạc",
+     "sau võng mạc",
+     "ngoài mắt"
+    ],
+    "answer": 0,
+    "explain": "Mắt nhìn xa không rõ."
+   },
+   {
+    "text": "Bộ phận tiếp nhận âm thanh là:",
+    "options": [
+     "da",
+     "ốc tai",
+     "mống mắt",
+     "lưỡi"
+    ],
+    "answer": 1,
+    "explain": "Ốc tai trong tai trong."
+   }
+  ]
+ },
+ {
+  "id": 2138,
+  "subject": "Sinh học",
+  "name": "Bài 38. Hệ nội tiết ở người",
+  "term": 2,
+  "desc": "Chương 7. Sinh học cơ thể người",
+  "questions": [
+   {
+    "text": "Tuyến nội tiết tiết ra:",
+    "options": [
+     "hormone đổ trực tiếp vào máu",
+     "enzyme vào ống tiêu hóa",
+     "mồ hôi",
+     "nước bọt"
+    ],
+    "answer": 0,
+    "explain": "Không có ống dẫn."
+   },
+   {
+    "text": "Tuyến yên nằm ở:",
+    "options": [
+     "cổ",
+     "dưới não (nền sọ)",
+     "bụng",
+     "ngực"
+    ],
+    "answer": 1,
+    "explain": "Nền sọ."
+   },
+   {
+    "text": "Hormone insulin do tuyến nào tiết ra?",
+    "options": [
+     "tuyến giáp",
+     "tuyến yên",
+     "tuyến tụy",
+     "tuyến thượng thận"
+    ],
+    "answer": 2,
+    "explain": "Tuyến tụy."
+   },
+   {
+    "text": "Tuyến giáp cần nguyên tố nào để tạo hormone?",
+    "options": [
+     "sắt",
+     "canxi",
+     "kali",
+     "iodine"
+    ],
+    "answer": 3,
+    "explain": "Iodine."
+   },
+   {
+    "text": "Hormone testosterone do cơ quan nào tiết?",
+    "options": [
+     "tinh hoàn",
+     "buồng trứng",
+     "tuyến yên",
+     "gan"
+    ],
+    "answer": 0,
+    "explain": "Hormone sinh dục nam."
+   },
+   {
+    "text": "Hormone estrogen do cơ quan nào tiết?",
+    "options": [
+     "tinh hoàn",
+     "buồng trứng",
+     "thận",
+     "tụy"
+    ],
+    "answer": 1,
+    "explain": "Hormone sinh dục nữ."
+   },
+   {
+    "text": "Hormone tăng trưởng (GH) do tuyến nào tiết?",
+    "options": [
+     "tuyến giáp",
+     "tuyến tụy",
+     "tuyến yên",
+     "tuyến ức"
+    ],
+    "answer": 2,
+    "explain": "Tuyến yên."
+   },
+   {
+    "text": "Bệnh bướu cổ do thiếu:",
+    "options": [
+     "sắt",
+     "canxi",
+     "vitamin C",
+     "iodine"
+    ],
+    "answer": 3,
+    "explain": "Thiếu iodine."
+   }
+  ]
+ },
+ {
+  "id": 2139,
+  "subject": "Sinh học",
+  "name": "Bài 39. Da và điều hòa thân nhiệt ở người",
+  "term": 2,
+  "desc": "Chương 7. Sinh học cơ thể người",
+  "questions": [
+   {
+    "text": "Lớp ngoài cùng của da là:",
+    "options": [
+     "biểu bì",
+     "hạ bì",
+     "mỡ dưới da",
+     "cơ"
+    ],
+    "answer": 0,
+    "explain": "Biểu bì."
+   },
+   {
+    "text": "Chức năng của da là:",
+    "options": [
+     "chỉ tiêu hóa",
+     "bảo vệ, cảm giác, bài tiết, điều hòa thân nhiệt",
+     "chỉ tạo máu",
+     "chỉ hô hấp"
+    ],
+    "answer": 1,
+    "explain": "Nhiều chức năng."
+   },
+   {
+    "text": "Thân nhiệt bình thường của người khoảng:",
+    "options": [
+     "30 °C",
+     "35 °C",
+     "37 °C",
+     "42 °C"
+    ],
+    "answer": 2,
+    "explain": "Khoảng 37 °C."
+   },
+   {
+    "text": "Khi trời nóng, cơ thể điều hòa thân nhiệt bằng cách:",
+    "options": [
+     "co mạch máu dưới da",
+     "run cơ",
+     "dựng lông",
+     "giãn mạch máu dưới da và tiết mồ hôi"
+    ],
+    "answer": 3,
+    "explain": "Tăng thải nhiệt."
+   },
+   {
+    "text": "Khi trời lạnh, cơ thể:",
+    "options": [
+     "co mạch, run cơ để giữ và sinh nhiệt",
+     "giãn mạch mạnh",
+     "tiết nhiều mồ hôi",
+     "không phản ứng"
+    ],
+    "answer": 0,
+    "explain": "Giữ ấm."
+   },
+   {
+    "text": "Mụn trứng cá liên quan đến:",
+    "options": [
+     "tuyến mồ hôi",
+     "tuyến bã nhờn",
+     "tuyến nước bọt",
+     "tuyến giáp"
+    ],
+    "answer": 1,
+    "explain": "Tuyến bã tiết nhiều dầu."
+   },
+   {
+    "text": "Để bảo vệ da nên:",
+    "options": [
+     "tắm rửa thường xuyên, giữ da sạch",
+     "nặn mụn bằng tay bẩn",
+     "dùng chung khăn",
+     "không tắm"
+    ],
+    "answer": 0,
+    "explain": "Vệ sinh da."
+   },
+   {
+    "text": "Bỏng độ 1 chỉ gây tổn thương lớp:",
+    "options": [
+     "cơ",
+     "biểu bì",
+     "xương",
+     "mỡ"
+    ],
+    "answer": 1,
+    "explain": "Da đỏ, đau rát."
+   }
+  ]
+ },
+ {
+  "id": 2140,
+  "subject": "Sinh học",
+  "name": "Bài 40. Sinh sản ở người",
+  "term": 2,
+  "desc": "Chương 7. Sinh học cơ thể người",
+  "questions": [
+   {
+    "text": "Cơ quan sản xuất tinh trùng là:",
+    "options": [
+     "buồng trứng",
+     "tử cung",
+     "tinh hoàn",
+     "ống dẫn trứng"
+    ],
+    "answer": 2,
+    "explain": "Tinh hoàn."
+   },
+   {
+    "text": "Buồng trứng sinh ra:",
+    "options": [
+     "trứng",
+     "tinh trùng",
+     "máu",
+     "mật"
+    ],
+    "answer": 0,
+    "explain": "Tế bào trứng."
+   },
+   {
+    "text": "Thụ tinh thường xảy ra ở:",
+    "options": [
+     "tử cung",
+     "âm đạo",
+     "bóng đái",
+     "ống dẫn trứng"
+    ],
+    "answer": 3,
+    "explain": "Ống dẫn trứng."
+   },
+   {
+    "text": "Thai phát triển trong:",
+    "options": [
+     "buồng trứng",
+     "tử cung",
+     "ống dẫn trứng",
+     "bóng đái"
+    ],
+    "answer": 1,
+    "explain": "Tử cung."
+   },
+   {
+    "text": "Thời gian mang thai khoảng:",
+    "options": [
+     "3 tháng",
+     "6 tháng",
+     "9 tháng",
+     "12 tháng"
+    ],
+    "answer": 2,
+    "explain": "Khoảng 9 tháng 10 ngày."
+   },
+   {
+    "text": "Hợp tử được tạo thành khi:",
+    "options": [
+     "hai trứng kết hợp",
+     "tinh trùng kết hợp với trứng",
+     "hai tinh trùng kết hợp",
+     "trứng rụng"
+    ],
+    "answer": 1,
+    "explain": "Quá trình thụ tinh."
+   },
+   {
+    "text": "Tuổi dậy thì có đặc điểm:",
+    "options": [
+     "cơ thể không thay đổi",
+     "xuất hiện đặc điểm sinh dục thứ cấp, phát triển nhanh",
+     "ngừng lớn",
+     "không có thay đổi tâm lí"
+    ],
+    "answer": 1,
+    "explain": "Biến đổi về thể chất và tâm lí."
+   },
+   {
+    "text": "Biện pháp tránh thai an toàn, phổ biến là:",
+    "options": [
+     "bao cao su",
+     "nhịn ăn",
+     "uống nước đá",
+     "tập thể dục"
+    ],
+    "answer": 0,
+    "explain": "Kế hoạch hóa gia đình."
+   }
+  ]
+ },
+ {
+  "id": 2141,
+  "subject": "Sinh học",
+  "name": "Bài 41. Môi trường và các nhân tố sinh thái",
+  "term": 2,
+  "desc": "Chương 8. Sinh vật và môi trường",
+  "questions": [
+   {
+    "text": "Nhân tố sinh thái vô sinh là:",
+    "options": [
+     "con người",
+     "cây xanh",
+     "ánh sáng",
+     "động vật"
+    ],
+    "answer": 2,
+    "explain": "Không có sự sống."
+   },
+   {
+    "text": "Nhân tố sinh thái hữu sinh là:",
+    "options": [
+     "nhiệt độ",
+     "độ ẩm",
+     "ánh sáng",
+     "các sinh vật khác và con người"
+    ],
+    "answer": 3,
+    "explain": "Thuộc về sinh vật."
+   },
+   {
+    "text": "Môi trường sống của sinh vật gồm:",
+    "options": [
+     "chỉ đất",
+     "chỉ nước",
+     "chỉ không khí",
+     "đất, nước, không khí và sinh vật"
+    ],
+    "answer": 3,
+    "explain": "Bốn loại môi trường."
+   },
+   {
+    "text": "Giới hạn sinh thái là:",
+    "options": [
+     "khoảng giá trị của một nhân tố sinh thái mà sinh vật có thể tồn tại",
+     "kích thước tối đa",
+     "số lượng loài",
+     "tuổi thọ"
+    ],
+    "answer": 0,
+    "explain": "Khoảng chịu đựng."
+   },
+   {
+    "text": "Cây ưa sáng thường sống ở:",
+    "options": [
+     "dưới tán rừng rậm",
+     "trong hang tối",
+     "nơi có nhiều ánh sáng",
+     "dưới đáy sâu"
+    ],
+    "answer": 2,
+    "explain": "Cần nhiều ánh sáng."
+   },
+   {
+    "text": "Nhiệt độ là nhân tố:",
+    "options": [
+     "hữu sinh",
+     "vô sinh",
+     "không phải nhân tố",
+     "sinh vật"
+    ],
+    "answer": 1,
+    "explain": "Nhân tố vô sinh."
+   },
+   {
+    "text": "Cá rô phi sống được trong khoảng 5–42 °C. Các giá trị 5 °C và 42 °C là:",
+    "options": [
+     "giới hạn dưới và giới hạn trên",
+     "điểm cực thuận",
+     "điểm gây chết hoàn toàn khi lớn",
+     "nhiệt độ trung bình"
+    ],
+    "answer": 0,
+    "explain": "Giới hạn sinh thái."
+   },
+   {
+    "text": "Mối quan hệ giữa sinh vật và môi trường là:",
+    "options": [
+     "một chiều",
+     "không có",
+     "tác động qua lại",
+     "chỉ có ở động vật"
+    ],
+    "answer": 2,
+    "explain": "Môi trường ảnh hưởng sinh vật và ngược lại."
+   }
+  ]
+ },
+ {
+  "id": 2142,
+  "subject": "Sinh học",
+  "name": "Bài 42. Quần thể sinh vật",
+  "term": 2,
+  "desc": "Chương 8. Sinh vật và môi trường",
+  "questions": [
+   {
+    "text": "Quần thể sinh vật là tập hợp các cá thể:",
+    "options": [
+     "khác loài sống chung",
+     "cùng loài, cùng sống trong một khu vực và có khả năng sinh sản",
+     "bất kì",
+     "chỉ là thực vật"
+    ],
+    "answer": 1,
+    "explain": "Định nghĩa."
+   },
+   {
+    "text": "Ví dụ về quần thể là:",
+    "options": [
+     "tất cả cá trong hồ",
+     "cây cỏ và bò trong đồng",
+     "đàn voi trong một khu rừng",
+     "rừng và suối"
+    ],
+    "answer": 2,
+    "explain": "Cùng loài, cùng nơi."
+   },
+   {
+    "text": "Đặc trưng cơ bản của quần thể là:",
+    "options": [
+     "màu sắc",
+     "hình dạng lá",
+     "tên loài",
+     "mật độ, tỉ lệ giới tính, thành phần nhóm tuổi"
+    ],
+    "answer": 3,
+    "explain": "Các đặc trưng."
+   },
+   {
+    "text": "Mật độ quần thể là:",
+    "options": [
+     "số lượng cá thể trên một đơn vị diện tích hoặc thể tích",
+     "tổng khối lượng",
+     "tuổi trung bình",
+     "chiều cao trung bình"
+    ],
+    "answer": 0,
+    "explain": "Cá thể/km² hoặc cá thể/m³."
+   },
+   {
+    "text": "Tỉ lệ giới tính là tỉ lệ giữa:",
+    "options": [
+     "số cá thể non và già",
+     "số lượng cá thể đực và cái",
+     "cây và động vật",
+     "loài này và loài khác"
+    ],
+    "answer": 1,
+    "explain": "Đực : cái."
+   },
+   {
+    "text": "Kích thước quần thể thay đổi do:",
+    "options": [
+     "chỉ do gió",
+     "sinh sản, tử vong, nhập cư, di cư",
+     "chỉ do mưa",
+     "chỉ do con người"
+    ],
+    "answer": 1,
+    "explain": "Bốn yếu tố."
+   },
+   {
+    "text": "Khi mật độ quá cao thường xảy ra:",
+    "options": [
+     "cạnh tranh về thức ăn, nơi ở",
+     "tăng hợp tác tuyệt đối",
+     "không có tác động",
+     "tăng nguồn sống"
+    ],
+    "answer": 0,
+    "explain": "Cạnh tranh cùng loài."
+   },
+   {
+    "text": "Nhóm tuổi trước sinh sản gồm:",
+    "options": [
+     "cá thể già",
+     "cá thể đã sinh sản",
+     "cá thể non, chưa sinh sản",
+     "tất cả cá thể"
+    ],
+    "answer": 2,
+    "explain": "Đang lớn."
+   }
+  ]
+ },
+ {
+  "id": 2143,
+  "subject": "Sinh học",
+  "name": "Bài 43. Quần xã sinh vật",
+  "term": 2,
+  "desc": "Chương 8. Sinh vật và môi trường",
+  "questions": [
+   {
+    "text": "Quần xã sinh vật là:",
+    "options": [
+     "một cá thể",
+     "tập hợp các quần thể khác loài cùng sống trong một không gian",
+     "một quần thể",
+     "môi trường vô sinh"
+    ],
+    "answer": 1,
+    "explain": "Nhiều loài cùng sống."
+   },
+   {
+    "text": "Quan hệ cộng sinh là quan hệ:",
+    "options": [
+     "một bên có lợi, bên kia bị hại",
+     "hai bên cùng có lợi và gắn bó chặt chẽ",
+     "hai bên cùng bị hại",
+     "không ảnh hưởng nhau"
+    ],
+    "answer": 1,
+    "explain": "Ví dụ nấm và tảo trong địa y."
+   },
+   {
+    "text": "Quan hệ sư tử và hươu là quan hệ:",
+    "options": [
+     "cộng sinh",
+     "hội sinh",
+     "vật ăn thịt – con mồi",
+     "kí sinh"
+    ],
+    "answer": 2,
+    "explain": "Một loài ăn thịt loài kia."
+   },
+   {
+    "text": "Cây tầm gửi sống trên thân cây gỗ là quan hệ:",
+    "options": [
+     "cạnh tranh",
+     "kí sinh",
+     "cộng sinh",
+     "hợp tác"
+    ],
+    "answer": 1,
+    "explain": "Lấy chất dinh dưỡng của vật chủ."
+   },
+   {
+    "text": "Độ đa dạng của quần xã được thể hiện qua:",
+    "options": [
+     "số lượng loài và số lượng cá thể mỗi loài",
+     "màu sắc loài",
+     "kích thước loài",
+     "tuổi thọ"
+    ],
+    "answer": 0,
+    "explain": "Thành phần loài."
+   },
+   {
+    "text": "Cá ép sống bám trên cá lớn để di chuyển là quan hệ:",
+    "options": [
+     "kí sinh",
+     "hội sinh",
+     "vật ăn thịt",
+     "cạnh tranh"
+    ],
+    "answer": 1,
+    "explain": "Một bên có lợi, bên kia không bị hại."
+   },
+   {
+    "text": "Hai loài cùng tranh giành thức ăn thuộc quan hệ:",
+    "options": [
+     "cạnh tranh",
+     "cộng sinh",
+     "hội sinh",
+     "kí sinh"
+    ],
+    "answer": 0,
+    "explain": "Cạnh tranh khác loài."
+   },
+   {
+    "text": "Rừng ngập mặn, rạn san hô có độ đa dạng:",
+    "options": [
+     "rất thấp",
+     "cao",
+     "bằng 0",
+     "không xác định"
+    ],
+    "answer": 1,
+    "explain": "Nhiều loài."
+   }
+  ]
+ },
+ {
+  "id": 2144,
+  "subject": "Sinh học",
+  "name": "Bài 44. Hệ sinh thái",
+  "term": 2,
+  "desc": "Chương 8. Sinh vật và môi trường",
+  "questions": [
+   {
+    "text": "Hệ sinh thái gồm:",
+    "options": [
+     "chỉ quần thể",
+     "chỉ môi trường",
+     "quần xã và môi trường sống (sinh cảnh)",
+     "chỉ động vật"
+    ],
+    "answer": 2,
+    "explain": "Quần xã + sinh cảnh."
+   },
+   {
+    "text": "Sinh vật sản xuất là:",
+    "options": [
+     "động vật ăn cỏ",
+     "nấm",
+     "thực vật",
+     "vi khuẩn"
+    ],
+    "answer": 2,
+    "explain": "Tự tổng hợp chất hữu cơ."
+   },
+   {
+    "text": "Sinh vật tiêu thụ là:",
+    "options": [
+     "thực vật",
+     "động vật",
+     "nấm men",
+     "tảo"
+    ],
+    "answer": 1,
+    "explain": "Ăn sinh vật khác."
+   },
+   {
+    "text": "Sinh vật phân giải là:",
+    "options": [
+     "cây xanh",
+     "sư tử",
+     "vi khuẩn, nấm",
+     "chim"
+    ],
+    "answer": 2,
+    "explain": "Phân hủy chất hữu cơ."
+   },
+   {
+    "text": "Chuỗi cỏ → châu chấu → ếch → rắn. Sinh vật tiêu thụ bậc 1 là:",
+    "options": [
+     "cỏ",
+     "châu chấu",
+     "ếch",
+     "rắn"
+    ],
+    "answer": 1,
+    "explain": "Ăn sinh vật sản xuất."
+   },
+   {
+    "text": "Lưới thức ăn là:",
+    "options": [
+     "một chuỗi thức ăn duy nhất",
+     "nhiều chuỗi thức ăn có các mắt xích chung",
+     "chỉ có thực vật",
+     "chỉ có động vật"
+    ],
+    "answer": 1,
+    "explain": "Các chuỗi đan xen."
+   },
+   {
+    "text": "Nguồn năng lượng ban đầu cho hệ sinh thái là:",
+    "options": [
+     "nhiệt từ lòng đất",
+     "gió",
+     "ánh sáng Mặt Trời",
+     "nước"
+    ],
+    "answer": 2,
+    "explain": "Thực vật quang hợp."
+   },
+   {
+    "text": "Hệ sinh thái nhân tạo là:",
+    "options": [
+     "rừng nguyên sinh",
+     "ruộng lúa",
+     "đại dương",
+     "núi lửa"
+    ],
+    "answer": 1,
+    "explain": "Do con người tạo ra."
+   }
+  ]
+ },
+ {
+  "id": 2145,
+  "subject": "Sinh học",
+  "name": "Bài 45. Sinh quyển",
+  "term": 2,
+  "desc": "Chương 8. Sinh vật và môi trường",
+  "questions": [
+   {
+    "text": "Sinh quyển là:",
+    "options": [
+     "chỉ lớp đất",
+     "toàn bộ sinh vật cùng môi trường sống trên Trái Đất",
+     "chỉ biển",
+     "chỉ không khí"
+    ],
+    "answer": 1,
+    "explain": "Phần Trái Đất có sự sống."
+   },
+   {
+    "text": "Khu sinh học trên cạn là:",
+    "options": [
+     "rừng mưa nhiệt đới",
+     "biển",
+     "đại dương",
+     "sông"
+    ],
+    "answer": 0,
+    "explain": "Ví dụ rừng, sa mạc, thảo nguyên."
+   },
+   {
+    "text": "Rừng mưa nhiệt đới thường nằm ở vùng:",
+    "options": [
+     "cực",
+     "ôn đới",
+     "xích đạo và nhiệt đới",
+     "núi băng"
+    ],
+    "answer": 2,
+    "explain": "Nóng, ẩm, mưa nhiều."
+   },
+   {
+    "text": "Sa mạc có đặc trưng:",
+    "options": [
+     "mưa nhiều",
+     "khô hạn, ít mưa",
+     "nhiều sông",
+     "luôn lạnh"
+    ],
+    "answer": 1,
+    "explain": "Lượng mưa rất thấp."
+   },
+   {
+    "text": "Khu sinh học nước mặn là:",
+    "options": [
+     "ao",
+     "sông",
+     "hồ nước ngọt",
+     "biển"
+    ],
+    "answer": 3,
+    "explain": "Biển và đại dương."
+   },
+   {
+    "text": "Sinh quyển bao gồm:",
+    "options": [
+     "chỉ nước",
+     "lớp đất, nước, không khí có sinh vật sinh sống",
+     "chỉ lòng đất",
+     "chỉ tầng cao khí quyển"
+    ],
+    "answer": 1,
+    "explain": "Các lớp có sự sống."
+   },
+   {
+    "text": "Tác động của con người đến sinh quyển có thể là:",
+    "options": [
+     "khai thác quá mức, xả thải",
+     "không có tác động",
+     "chỉ có lợi",
+     "chỉ làm tăng sinh vật"
+    ],
+    "answer": 0,
+    "explain": "Gây suy giảm đa dạng sinh học."
+   },
+   {
+    "text": "Thảo nguyên đặc trưng bởi:",
+    "options": [
+     "rừng cây cao",
+     "băng tuyết",
+     "cỏ là chủ yếu",
+     "biển"
+    ],
+    "answer": 2,
+    "explain": "Đồng cỏ rộng."
+   }
+  ]
+ },
+ {
+  "id": 2146,
+  "subject": "Sinh học",
+  "name": "Bài 46. Cân bằng tự nhiên",
+  "term": 2,
+  "desc": "Chương 8. Sinh vật và môi trường",
+  "questions": [
+   {
+    "text": "Cân bằng tự nhiên là:",
+    "options": [
+     "trạng thái ổn định tương đối của quần thể, quần xã, hệ sinh thái",
+     "trạng thái luôn thay đổi mạnh",
+     "không có sinh vật",
+     "chỉ có ở sa mạc"
+    ],
+    "answer": 0,
+    "explain": "Có khả năng tự điều chỉnh."
+   },
+   {
+    "text": "Nguyên nhân phá vỡ cân bằng tự nhiên là:",
+    "options": [
+     "chỉ do gió nhẹ",
+     "thiên tai và hoạt động của con người",
+     "do ánh sáng",
+     "không có nguyên nhân"
+    ],
+    "answer": 1,
+    "explain": "Cháy rừng, khai thác bừa bãi."
+   },
+   {
+    "text": "Khi số lượng sâu tăng, số lượng chim ăn sâu sẽ:",
+    "options": [
+     "giảm ngay",
+     "không đổi",
+     "tăng (sau đó sâu giảm)",
+     "biến mất"
+    ],
+    "answer": 2,
+    "explain": "Điều chỉnh số lượng."
+   },
+   {
+    "text": "Biện pháp bảo vệ cân bằng tự nhiên là:",
+    "options": [
+     "săn bắt trái phép",
+     "bảo vệ rừng, không săn bắt trái phép",
+     "phá rừng",
+     "xả rác"
+    ],
+    "answer": 1,
+    "explain": "Bảo vệ đa dạng sinh học."
+   },
+   {
+    "text": "Phá rừng có thể gây:",
+    "options": [
+     "xói mòn, lũ lụt, mất đa dạng sinh học",
+     "tăng đa dạng sinh học",
+     "giảm CO₂",
+     "tăng đất màu"
+    ],
+    "answer": 0,
+    "explain": "Tác hại lớn."
+   },
+   {
+    "text": "Hệ sinh thái ổn định nhờ:",
+    "options": [
+     "khả năng tự điều chỉnh",
+     "gió",
+     "mưa",
+     "sự can thiệp liên tục"
+    ],
+    "answer": 0,
+    "explain": "Cơ chế tự điều chỉnh."
+   },
+   {
+    "text": "Biến đổi khí hậu liên quan chủ yếu đến:",
+    "options": [
+     "tăng khí nhà kính",
+     "tăng oxygen",
+     "giảm CO₂",
+     "tăng cây xanh"
+    ],
+    "answer": 0,
+    "explain": "CO₂ và CH₄ tăng."
+   },
+   {
+    "text": "Đa dạng sinh học cao giúp hệ sinh thái:",
+    "options": [
+     "kém ổn định",
+     "ổn định hơn",
+     "không thay đổi",
+     "biến mất"
+    ],
+    "answer": 1,
+    "explain": "Nhiều loài, mạng lưới thức ăn phức tạp."
+   }
+  ]
+ },
+ {
+  "id": 2147,
+  "subject": "Sinh học",
+  "name": "Bài 47. Bảo vệ môi trường",
+  "term": 2,
+  "desc": "Chương 8. Sinh vật và môi trường",
+  "questions": [
+   {
+    "text": "Ô nhiễm môi trường là:",
+    "options": [
+     "sự thay đổi tính chất môi trường gây hại cho sinh vật và con người",
+     "môi trường sạch",
+     "sự phát triển của cây",
+     "sự thay đổi mùa"
+    ],
+    "answer": 0,
+    "explain": "Gây hại."
+   },
+   {
+    "text": "Nguồn gây ô nhiễm không khí là:",
+    "options": [
+     "khói xe, khí thải nhà máy",
+     "cây xanh",
+     "nước mưa",
+     "gió nhẹ"
+    ],
+    "answer": 0,
+    "explain": "Khí thải công nghiệp và giao thông."
+   },
+   {
+    "text": "Khí nhà kính chủ yếu là:",
+    "options": [
+     "O₂",
+     "N₂",
+     "He",
+     "CO₂"
+    ],
+    "answer": 3,
+    "explain": "Carbon dioxide."
+   },
+   {
+    "text": "Rác thải nhựa:",
+    "options": [
+     "phân hủy rất chậm",
+     "phân hủy nhanh",
+     "tự biến mất",
+     "tốt cho đất"
+    ],
+    "answer": 0,
+    "explain": "Tồn tại hàng trăm năm."
+   },
+   {
+    "text": "Nguyên tắc 3R là:",
+    "options": [
+     "Giảm thiểu – Tái sử dụng – Tái chế",
+     "Mua – Bán – Đổi",
+     "Đốt – Chôn – Thải",
+     "Dùng – Vứt – Mua"
+    ],
+    "answer": 0,
+    "explain": "Reduce, Reuse, Recycle."
+   },
+   {
+    "text": "Hành động bảo vệ môi trường là:",
+    "options": [
+     "xả rác ra sông",
+     "phân loại rác, tiết kiệm điện nước",
+     "đốt rác bừa bãi",
+     "phá rừng"
+    ],
+    "answer": 1,
+    "explain": "Hành động thiết thực."
+   },
+   {
+    "text": "Mưa acid chủ yếu do:",
+    "options": [
+     "CO₂ và N₂",
+     "SO₂ và NO₂ trong khí thải",
+     "O₂",
+     "H₂"
+    ],
+    "answer": 1,
+    "explain": "Tạo acid trong nước mưa."
+   },
+   {
+    "text": "Trồng cây xanh giúp:",
+    "options": [
+     "tăng khói bụi",
+     "giảm oxygen",
+     "cải thiện không khí, hấp thụ CO₂",
+     "làm đất xấu"
+    ],
+    "answer": 2,
+    "explain": "Quang hợp."
+   }
+  ]
+ }
+]

@@ -1,0 +1,99 @@
+[
+ {
+  "id": 2101,
+  "subject": "Khoa học",
+  "name": "Bài 1. Sử dụng một số hóa chất, thiết bị cơ bản trong phòng thí nghiệm",
+  "term": 1,
+  "desc": "Mở đầu",
+  "questions": [
+   {
+    "text": "Biển cảnh báo hình đầu lâu xương chéo cho biết hóa chất:",
+    "options": [
+     "độc, nguy hiểm đến tính mạng",
+     "dễ cháy",
+     "ăn mòn",
+     "gây nổ"
+    ],
+    "answer": 0,
+    "explain": "Biển báo hóa chất độc."
+   },
+   {
+    "text": "Dụng cụ dùng để đong thể tích chất lỏng khá chính xác là:",
+    "options": [
+     "cốc thủy tinh",
+     "bình tam giác",
+     "ống đong",
+     "đũa thủy tinh"
+    ],
+    "answer": 2,
+    "explain": "Ống đong có vạch chia thể tích."
+   },
+   {
+    "text": "Dụng cụ tạo ngọn lửa để đun nóng trong phòng thí nghiệm là:",
+    "options": [
+     "kẹp gỗ",
+     "đèn cồn",
+     "ống hút",
+     "giá đỡ"
+    ],
+    "answer": 1,
+    "explain": "Đèn cồn."
+   },
+   {
+    "text": "Khi pha loãng acid sulfuric đặc, cần:",
+    "options": [
+     "rót nước vào acid",
+     "trộn nhanh hai chất",
+     "đun nóng acid trước",
+     "rót từ từ acid vào nước và khuấy đều"
+    ],
+    "answer": 3,
+    "explain": "Tránh acid bắn do tỏa nhiệt mạnh."
+   },
+   {
+    "text": "Khi đun ống nghiệm chứa chất lỏng, miệng ống nghiệm cần hướng:",
+    "options": [
+     "về phía mặt mình",
+     "về phía bạn bên cạnh",
+     "về phía không có người",
+     "thẳng đứng lên trên"
+    ],
+    "answer": 2,
+    "explain": "Tránh chất lỏng bắn vào người."
+   },
+   {
+    "text": "Kí hiệu hóa chất ăn mòn cảnh báo:",
+    "options": [
+     "chất có thể gây bỏng, hủy hoại da và kim loại",
+     "chất dễ cháy",
+     "chất có mùi thơm",
+     "chất không nguy hiểm"
+    ],
+    "answer": 0,
+    "explain": "Cần đeo găng và kính bảo hộ."
+   },
+   {
+    "text": "Sau thí nghiệm, hóa chất thừa cần:",
+    "options": [
+     "đổ lại lọ ban đầu",
+     "đổ xuống cống",
+     "thu gom vào bình chứa theo quy định",
+     "mang về nhà"
+    ],
+    "answer": 2,
+    "explain": "Không làm nhiễm bẩn và ô nhiễm."
+   },
+   {
+    "text": "Dụng cụ lấy một lượng nhỏ chất lỏng và nhỏ từng giọt là:",
+    "options": [
+     "ống hút nhỏ giọt",
+     "ống đong",
+     "cốc có mỏ",
+     "phễu"
+    ],
+    "answer": 0,
+    "explain": "Ống hút nhỏ giọt."
+   }
+  ]
+ }
+]
