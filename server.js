@@ -49,8 +49,32 @@ if (!db.prepare('PRAGMA table_info(lessons)').all().some(c => c.name === 'source
   }
 }
 
-const qLessons = db.prepare('SELECT id,subject,name,level,description,source FROM lessons ORDER BY id');
+const qLessons = db.prepare("SELECT id,subject,name,level,description,source FROM lessons ORDER BY CASE WHEN source='sgk' THEN 0 ELSE 1 END, id");
 const qQuestions = db.prepare('SELECT lesson_id,text,options,answer,explanation FROM questions ORDER BY lesson_id,position');
+// Bài theo sách giáo khoa (data/sgk/*.json): luôn đồng bộ theo file, không bị thay sau khi làm xong
+{
+  const dir = path.join(__dirname, 'data', 'sgk');
+  const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort() : [];
+  const selL = db.prepare('SELECT id FROM lessons WHERE id=?');
+  const insL = db.prepare("INSERT INTO lessons(id,subject,name,level,description,source) VALUES(?,?,?,?,?,'sgk')");
+  const updL = db.prepare("UPDATE lessons SET subject=?,name=?,level=?,description=?,source='sgk' WHERE id=?");
+  const delQ = db.prepare('DELETE FROM questions WHERE lesson_id=?');
+  const insQ = db.prepare('INSERT INTO questions(lesson_id,position,text,options,answer,explanation) VALUES(?,?,?,?,?,?)');
+  let n = 0;
+  db.exec('BEGIN');
+  for (const f of files) {
+    for (const l of JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'))) {
+      const level = 'Học kì ' + l.term;
+      if (selL.get(l.id)) updL.run(l.subject, l.name, level, l.desc, l.id); else insL.run(l.id, l.subject, l.name, level, l.desc);
+      delQ.run(l.id);
+      l.questions.forEach((q, i) => insQ.run(l.id, i, q.text, JSON.stringify(q.options), q.answer, q.explain ?? ''));
+      n++;
+    }
+  }
+  db.exec('COMMIT');
+  if (n) console.log(`Đồng bộ ${n} bài sách giáo khoa`);
+}
+
 const qLesson = db.prepare('SELECT total FROM (SELECT COUNT(*) total FROM questions WHERE lesson_id=?) WHERE total>0');
 const insAttempt = db.prepare('INSERT INTO attempts(lesson_id,score,total,pct) VALUES(?,?,?,?)');
 const qStats = db.prepare('SELECT COUNT(*) attempts, COALESCE(MAX(pct),0) best FROM attempts');
@@ -182,6 +206,7 @@ http.createServer(async (req, res) => {
     if (rep && req.method === 'POST') {
       const row = qSource.get(+rep[1]);
       if (!row) return json(res, 404, { error: 'Không có bài này.' });
+      if (row.source === 'sgk') return json(res, 400, { error: 'Bài sách giáo khoa không bị thay.' });
       try { return json(res, 200, await makeWebLesson(row.subject, +rep[1])); } catch (e) { console.error(e.message); return json(res, 502, { error: 'Không lấy được bài từ web, thử lại sau vài giây.' }); }
     }
     if (url.pathname === '/api/attempts' && req.method === 'POST') {

@@ -1,0 +1,3785 @@
+[
+ {
+  "id": 2001,
+  "subject": "Toán",
+  "name": "Bài 1. Đơn thức",
+  "term": 1,
+  "desc": "Chương 1. Đa thức",
+  "questions": [
+   {
+    "text": "Biểu thức nào sau đây là đơn thức?",
+    "options": [
+     "x + y",
+     "3x²y",
+     "1/x",
+     "2x − 1"
+    ],
+    "answer": 1,
+    "explain": "Đơn thức là tích của các số và các biến."
+   },
+   {
+    "text": "Hệ số của đơn thức −5x²y³ là:",
+    "options": [
+     "5",
+     "−5",
+     "2",
+     "3"
+    ],
+    "answer": 1,
+    "explain": "Hệ số là thừa số số."
+   },
+   {
+    "text": "Bậc của đơn thức 7x³y² là:",
+    "options": [
+     "3",
+     "2",
+     "5",
+     "7"
+    ],
+    "answer": 2,
+    "explain": "Tổng số mũ các biến: 3 + 2 = 5."
+   },
+   {
+    "text": "Phần biến của đơn thức −4ab² là:",
+    "options": [
+     "ab²",
+     "−4",
+     "−4a",
+     "b²"
+    ],
+    "answer": 0,
+    "explain": "Phần biến là phần còn lại sau khi bỏ hệ số."
+   },
+   {
+    "text": "Hai đơn thức nào sau đây đồng dạng?",
+    "options": [
+     "3xy và 3x²y",
+     "2x²y và −5x²y",
+     "x và y",
+     "2x² và 2x³"
+    ],
+    "answer": 1,
+    "explain": "Đồng dạng: cùng phần biến, hệ số khác 0."
+   },
+   {
+    "text": "Tổng 3x²y + 5x²y bằng:",
+    "options": [
+     "15x²y",
+     "2x²y",
+     "8x²y",
+     "8x⁴y²"
+    ],
+    "answer": 2,
+    "explain": "Cộng các hệ số, giữ nguyên phần biến."
+   },
+   {
+    "text": "Tích 2x · (−3x²) bằng:",
+    "options": [
+     "−6x³",
+     "−6x²",
+     "6x³",
+     "−x³"
+    ],
+    "answer": 0,
+    "explain": "2 · (−3) = −6; x · x² = x³."
+   },
+   {
+    "text": "Bậc của đơn thức là hằng số khác 0 (ví dụ 5) là:",
+    "options": [
+     "1",
+     "5",
+     "0",
+     "không xác định"
+    ],
+    "answer": 2,
+    "explain": "Số khác 0 là đơn thức bậc 0."
+   }
+  ]
+ },
+ {
+  "id": 2002,
+  "subject": "Toán",
+  "name": "Bài 2. Đa thức",
+  "term": 1,
+  "desc": "Chương 1. Đa thức",
+  "questions": [
+   {
+    "text": "Đa thức là:",
+    "options": [
+     "tổng của những đơn thức",
+     "tích của những đơn thức",
+     "một đơn thức duy nhất",
+     "hiệu của hai số"
+    ],
+    "answer": 0,
+    "explain": "Mỗi đơn thức là một hạng tử."
+   },
+   {
+    "text": "Bậc của đa thức x³ + 2x²y² − 5 là:",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "2"
+    ],
+    "answer": 1,
+    "explain": "Hạng tử 2x²y² có bậc 4 là cao nhất."
+   },
+   {
+    "text": "Thu gọn 3x² + 2x − x² + 5x được:",
+    "options": [
+     "4x² + 7x",
+     "2x² + 7x",
+     "2x² + 3x",
+     "2x² − 7x"
+    ],
+    "answer": 1,
+    "explain": "3x² − x² = 2x²; 2x + 5x = 7x."
+   },
+   {
+    "text": "Giá trị của đa thức x² − 2x + 1 tại x = 3 là:",
+    "options": [
+     "2",
+     "6",
+     "4",
+     "16"
+    ],
+    "answer": 2,
+    "explain": "9 − 6 + 1 = 4."
+   },
+   {
+    "text": "Hệ số tự do của đa thức 2x³ − x + 7 là:",
+    "options": [
+     "2",
+     "−1",
+     "0",
+     "7"
+    ],
+    "answer": 3,
+    "explain": "Hạng tử không chứa biến là 7."
+   },
+   {
+    "text": "Đa thức nào sau đây là đa thức một biến?",
+    "options": [
+     "x² + 3y",
+     "2x³ − x + 1",
+     "xy + 1",
+     "a + b"
+    ],
+    "answer": 1,
+    "explain": "Chỉ chứa biến x."
+   },
+   {
+    "text": "Các hạng tử của đa thức 4x² − 3x + 2 là:",
+    "options": [
+     "4x, 3x, 2",
+     "4, −3, 2",
+     "4x², −3x, 2",
+     "x², x, 1"
+    ],
+    "answer": 2,
+    "explain": "Mỗi đơn thức trong tổng là một hạng tử."
+   },
+   {
+    "text": "Đa thức x² − 4 có bao nhiêu hạng tử?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "answer": 1,
+    "explain": "Gồm x² và −4."
+   }
+  ]
+ },
+ {
+  "id": 2003,
+  "subject": "Toán",
+  "name": "Bài 3. Phép cộng và phép trừ đa thức",
+  "term": 1,
+  "desc": "Chương 1. Đa thức",
+  "questions": [
+   {
+    "text": "(x² + 2x) + (3x² − x) bằng:",
+    "options": [
+     "4x² + x",
+     "4x² + 3x",
+     "2x² + x",
+     "3x² + x"
+    ],
+    "answer": 0,
+    "explain": "Cộng các hạng tử đồng dạng."
+   },
+   {
+    "text": "(5x − 3) − (2x − 1) bằng:",
+    "options": [
+     "3x − 4",
+     "3x − 2",
+     "7x − 4",
+     "3x + 2"
+    ],
+    "answer": 1,
+    "explain": "5x − 3 − 2x + 1 = 3x − 2."
+   },
+   {
+    "text": "Khi bỏ dấu ngoặc có dấu '−' đứng trước thì:",
+    "options": [
+     "giữ nguyên dấu các hạng tử",
+     "chỉ đổi dấu hạng tử đầu",
+     "đổi dấu tất cả các hạng tử trong ngoặc",
+     "chỉ đổi dấu hạng tử cuối"
+    ],
+    "answer": 2,
+    "explain": "Quy tắc dấu ngoặc."
+   },
+   {
+    "text": "A = x² + y², B = x² − y². Khi đó A + B bằng:",
+    "options": [
+     "2y²",
+     "2x²",
+     "0",
+     "2x² + 2y²"
+    ],
+    "answer": 1,
+    "explain": "y² và −y² triệt tiêu."
+   },
+   {
+    "text": "A = 2x + 1 và B = x − 3. A − B bằng:",
+    "options": [
+     "x − 2",
+     "x + 4",
+     "3x − 2",
+     "x + 2"
+    ],
+    "answer": 1,
+    "explain": "2x + 1 − x + 3 = x + 4."
+   },
+   {
+    "text": "(x² − 3x + 2) + (−x² + 3x + 5) bằng:",
+    "options": [
+     "0",
+     "2x² + 7",
+     "7",
+     "−6x + 7"
+    ],
+    "answer": 2,
+    "explain": "Các hạng tử chứa x triệt tiêu."
+   },
+   {
+    "text": "Muốn cộng hai đa thức, ta:",
+    "options": [
+     "nhân các hệ số với nhau",
+     "bỏ ngoặc rồi nhóm và cộng các hạng tử đồng dạng",
+     "cộng các bậc",
+     "chia các hệ số"
+    ],
+    "answer": 1,
+    "explain": "Đó là các bước cộng đa thức."
+   },
+   {
+    "text": "(4x² − 2x) − (x² − 2x) bằng:",
+    "options": [
+     "5x²",
+     "3x²",
+     "3x² − 4x",
+     "3x² + 4x"
+    ],
+    "answer": 1,
+    "explain": "−2x + 2x = 0."
+   }
+  ]
+ },
+ {
+  "id": 2004,
+  "subject": "Toán",
+  "name": "Bài 4. Phép nhân đa thức",
+  "term": 1,
+  "desc": "Chương 1. Đa thức",
+  "questions": [
+   {
+    "text": "x(x + 3) bằng:",
+    "options": [
+     "x² + 3",
+     "x² + 3x",
+     "2x + 3",
+     "x + 3x"
+    ],
+    "answer": 1,
+    "explain": "Nhân x với từng hạng tử."
+   },
+   {
+    "text": "(x + 2)(x − 2) bằng:",
+    "options": [
+     "x² + 4",
+     "x² − 2",
+     "x² − 4",
+     "x² − 4x"
+    ],
+    "answer": 2,
+    "explain": "Hằng đẳng thức hiệu hai bình phương."
+   },
+   {
+    "text": "(2x − 1)(x + 3) bằng:",
+    "options": [
+     "2x² + 7x − 3",
+     "2x² + 5x − 3",
+     "2x² − 5x − 3",
+     "2x² + 5x + 3"
+    ],
+    "answer": 1,
+    "explain": "2x² + 6x − x − 3."
+   },
+   {
+    "text": "−3x · (2x² − x) bằng:",
+    "options": [
+     "−6x³ − 3x²",
+     "6x³ − 3x²",
+     "−6x³ + 3x²",
+     "−6x² + 3x"
+    ],
+    "answer": 2,
+    "explain": "(−3x)(2x²) = −6x³; (−3x)(−x) = 3x²."
+   },
+   {
+    "text": "(x − 1)(x² + x + 1) bằng:",
+    "options": [
+     "x³ + 1",
+     "x³ − x",
+     "x³ + x² − 1",
+     "x³ − 1"
+    ],
+    "answer": 3,
+    "explain": "Các hạng tử trung gian triệt tiêu."
+   },
+   {
+    "text": "Muốn nhân một đơn thức với một đa thức, ta:",
+    "options": [
+     "nhân đơn thức với từng hạng tử của đa thức rồi cộng các tích",
+     "cộng đơn thức vào từng hạng tử",
+     "chia đơn thức cho đa thức",
+     "chỉ nhân với hạng tử đầu"
+    ],
+    "answer": 0,
+    "explain": "Quy tắc nhân."
+   },
+   {
+    "text": "(x + y)(x − y) − x² bằng:",
+    "options": [
+     "y²",
+     "2x² − y²",
+     "−y²",
+     "−2y²"
+    ],
+    "answer": 2,
+    "explain": "x² − y² − x² = −y²."
+   },
+   {
+    "text": "Thu gọn (x + 1)(x + 2) − x(x + 3):",
+    "options": [
+     "2x + 2",
+     "x + 2",
+     "0",
+     "2"
+    ],
+    "answer": 3,
+    "explain": "x² + 3x + 2 − x² − 3x = 2."
+   }
+  ]
+ },
+ {
+  "id": 2005,
+  "subject": "Toán",
+  "name": "Bài 5. Phép chia đa thức cho đơn thức",
+  "term": 1,
+  "desc": "Chương 1. Đa thức",
+  "questions": [
+   {
+    "text": "x⁵ : x² bằng:",
+    "options": [
+     "x⁷",
+     "x³",
+     "x¹⁰",
+     "x²"
+    ],
+    "answer": 1,
+    "explain": "Trừ số mũ: 5 − 2 = 3."
+   },
+   {
+    "text": "6x³ : 2x bằng:",
+    "options": [
+     "4x²",
+     "3x⁴",
+     "3x²",
+     "3x"
+    ],
+    "answer": 2,
+    "explain": "6 : 2 = 3; x³ : x = x²."
+   },
+   {
+    "text": "(4x² − 2x) : 2x bằng:",
+    "options": [
+     "2x + 1",
+     "2x − 1",
+     "2x² − 1",
+     "2x − 2x"
+    ],
+    "answer": 1,
+    "explain": "Chia từng hạng tử cho 2x."
+   },
+   {
+    "text": "(9x³y² − 6x²y) : 3xy bằng:",
+    "options": [
+     "3x²y + 2x",
+     "3x²y² − 2x",
+     "3x²y − 2x",
+     "6x²y − 2x"
+    ],
+    "answer": 2,
+    "explain": "9x³y² : 3xy = 3x²y; 6x²y : 3xy = 2x."
+   },
+   {
+    "text": "Đa thức A chia hết cho đơn thức B khi:",
+    "options": [
+     "A có bậc nhỏ hơn B",
+     "mỗi hạng tử của A chia hết cho B",
+     "A và B cùng bậc",
+     "A có nhiều hạng tử hơn B"
+    ],
+    "answer": 1,
+    "explain": "Điều kiện chia hết."
+   },
+   {
+    "text": "x⁰ (x ≠ 0) bằng:",
+    "options": [
+     "0",
+     "x",
+     "1",
+     "không xác định"
+    ],
+    "answer": 2,
+    "explain": "Mọi số khác 0 mũ 0 bằng 1."
+   },
+   {
+    "text": "(15x⁴ − 10x³ + 5x²) : 5x² bằng:",
+    "options": [
+     "3x² − 2x + 1",
+     "3x² − 2x + 5",
+     "3x² − 2x",
+     "10x² − 5x + 1"
+    ],
+    "answer": 0,
+    "explain": "Chia từng hạng tử cho 5x²."
+   },
+   {
+    "text": "−12x³y : (−4xy) bằng:",
+    "options": [
+     "−3x²",
+     "3x",
+     "8x²",
+     "3x²"
+    ],
+    "answer": 3,
+    "explain": "(−12) : (−4) = 3; x³y : xy = x²."
+   }
+  ]
+ },
+ {
+  "id": 2006,
+  "subject": "Toán",
+  "name": "Bài 6. Hiệu hai bình phương. Bình phương của một tổng hay một hiệu",
+  "term": 1,
+  "desc": "Chương 2. Hằng đẳng thức đáng nhớ và ứng dụng",
+  "questions": [
+   {
+    "text": "(x + 3)² bằng:",
+    "options": [
+     "x² + 9",
+     "x² + 3x + 9",
+     "x² + 6x + 9",
+     "x² − 6x + 9"
+    ],
+    "answer": 2,
+    "explain": "(a + b)² = a² + 2ab + b²."
+   },
+   {
+    "text": "(2x − 1)² bằng:",
+    "options": [
+     "4x² − 4x + 1",
+     "4x² − 1",
+     "2x² − 4x + 1",
+     "4x² + 4x + 1"
+    ],
+    "answer": 0,
+    "explain": "(a − b)² = a² − 2ab + b²."
+   },
+   {
+    "text": "x² − 25 phân tích thành:",
+    "options": [
+     "(x − 5)²",
+     "(x + 5)²",
+     "(x − 25)(x + 1)",
+     "(x − 5)(x + 5)"
+    ],
+    "answer": 3,
+    "explain": "a² − b² = (a − b)(a + b)."
+   },
+   {
+    "text": "Công thức nào đúng?",
+    "options": [
+     "(a − b)² = a² − b²",
+     "(a − b)² = a² − 2ab + b²",
+     "(a − b)² = a² + 2ab + b²",
+     "(a − b)² = a² − ab + b²"
+    ],
+    "answer": 1,
+    "explain": "Bình phương của một hiệu."
+   },
+   {
+    "text": "9x² − 16y² phân tích thành:",
+    "options": [
+     "(3x − 4y)(3x + 4y)",
+     "(3x − 4y)²",
+     "(9x − 16y)(x + y)",
+     "(3x + 4y)²"
+    ],
+    "answer": 0,
+    "explain": "(3x)² − (4y)²."
+   },
+   {
+    "text": "x² + 10x + 25 bằng:",
+    "options": [
+     "(x − 5)²",
+     "(x + 25)²",
+     "(x + 5)²",
+     "(x + 10)²"
+    ],
+    "answer": 2,
+    "explain": "x² + 2·x·5 + 5²."
+   },
+   {
+    "text": "Tính nhanh 101²:",
+    "options": [
+     "10201",
+     "10001",
+     "10200",
+     "10101"
+    ],
+    "answer": 0,
+    "explain": "(100 + 1)² = 10000 + 200 + 1."
+   },
+   {
+    "text": "Tính nhanh 99² − 1:",
+    "options": [
+     "9801",
+     "9800",
+     "9799",
+     "9900"
+    ],
+    "answer": 1,
+    "explain": "(99 − 1)(99 + 1) = 98 · 100."
+   }
+  ]
+ },
+ {
+  "id": 2007,
+  "subject": "Toán",
+  "name": "Bài 7. Lập phương của một tổng. Lập phương của một hiệu",
+  "term": 1,
+  "desc": "Chương 2. Hằng đẳng thức đáng nhớ và ứng dụng",
+  "questions": [
+   {
+    "text": "(x + 1)³ bằng:",
+    "options": [
+     "x³ + 3x² + 3x + 1",
+     "x³ + 1",
+     "x³ + 3x + 1",
+     "x³ + x² + x + 1"
+    ],
+    "answer": 0,
+    "explain": "(a + b)³ = a³ + 3a²b + 3ab² + b³."
+   },
+   {
+    "text": "(x − 2)³ bằng:",
+    "options": [
+     "x³ − 8",
+     "x³ − 6x² + 12x − 8",
+     "x³ − 2x² + 4x − 8",
+     "x³ + 6x² + 12x + 8"
+    ],
+    "answer": 1,
+    "explain": "(a − b)³ = a³ − 3a²b + 3ab² − b³."
+   },
+   {
+    "text": "Khai triển (a + b)³ có bao nhiêu hạng tử?",
+    "options": [
+     "3",
+     "2",
+     "4",
+     "6"
+    ],
+    "answer": 2,
+    "explain": "a³, 3a²b, 3ab², b³."
+   },
+   {
+    "text": "(2x + 1)³ bằng:",
+    "options": [
+     "8x³ + 12x² + 6x + 1",
+     "2x³ + 6x² + 6x + 1",
+     "8x³ + 6x² + 6x + 1",
+     "8x³ + 1"
+    ],
+    "answer": 0,
+    "explain": "(2x)³ + 3(2x)²·1 + 3·2x·1² + 1."
+   },
+   {
+    "text": "x³ + 6x² + 12x + 8 bằng:",
+    "options": [
+     "(x + 8)³",
+     "(x + 2)³",
+     "(x + 4)³",
+     "(x − 2)³"
+    ],
+    "answer": 1,
+    "explain": "Dạng (x + 2)³."
+   },
+   {
+    "text": "(3 − x)³ bằng:",
+    "options": [
+     "27 − 27x + 9x² − x³",
+     "27 + 27x + 9x² + x³",
+     "27 − x³",
+     "9 − 9x + 3x² − x³"
+    ],
+    "answer": 0,
+    "explain": "Áp dụng (a − b)³ với a = 3, b = x."
+   },
+   {
+    "text": "(a − b)³ bằng:",
+    "options": [
+     "a³ − b³",
+     "a³ − 3a²b + 3ab² − b³",
+     "a³ + 3a²b + 3ab² − b³",
+     "a³ − 3a²b − 3ab² − b³"
+    ],
+    "answer": 1,
+    "explain": "Dấu đan xen + − + −."
+   },
+   {
+    "text": "Tính nhanh 11³:",
+    "options": [
+     "1331",
+     "1221",
+     "1111",
+     "1001"
+    ],
+    "answer": 0,
+    "explain": "(10 + 1)³ = 1000 + 300 + 30 + 1."
+   }
+  ]
+ },
+ {
+  "id": 2008,
+  "subject": "Toán",
+  "name": "Bài 8. Tổng và hiệu hai lập phương",
+  "term": 1,
+  "desc": "Chương 2. Hằng đẳng thức đáng nhớ và ứng dụng",
+  "questions": [
+   {
+    "text": "a³ + b³ bằng:",
+    "options": [
+     "(a + b)(a² − ab + b²)",
+     "(a + b)(a² + ab + b²)",
+     "(a + b)³",
+     "(a − b)(a² + ab + b²)"
+    ],
+    "answer": 0,
+    "explain": "Hằng đẳng thức tổng hai lập phương."
+   },
+   {
+    "text": "a³ − b³ bằng:",
+    "options": [
+     "(a − b)³",
+     "(a − b)(a² − ab + b²)",
+     "(a − b)(a² + ab + b²)",
+     "(a + b)(a² − ab + b²)"
+    ],
+    "answer": 2,
+    "explain": "Hằng đẳng thức hiệu hai lập phương."
+   },
+   {
+    "text": "x³ + 8 phân tích thành:",
+    "options": [
+     "(x + 2)(x² + 2x + 4)",
+     "(x + 2)³",
+     "(x + 2)(x² − 2x + 4)",
+     "(x − 2)(x² + 2x + 4)"
+    ],
+    "answer": 2,
+    "explain": "x³ + 2³."
+   },
+   {
+    "text": "x³ − 27 phân tích thành:",
+    "options": [
+     "(x − 3)(x² + 3x + 9)",
+     "(x − 3)(x² − 3x + 9)",
+     "(x − 3)³",
+     "(x + 3)(x² − 3x + 9)"
+    ],
+    "answer": 0,
+    "explain": "x³ − 3³."
+   },
+   {
+    "text": "(x + 1)(x² − x + 1) bằng:",
+    "options": [
+     "x³ − 1",
+     "x³ + 1",
+     "(x + 1)³",
+     "x³ + x"
+    ],
+    "answer": 1,
+    "explain": "Tổng hai lập phương."
+   },
+   {
+    "text": "(x − 2)(x² + 2x + 4) bằng:",
+    "options": [
+     "x³ + 8",
+     "(x − 2)³",
+     "x³ − 8",
+     "x³ − 4"
+    ],
+    "answer": 2,
+    "explain": "Hiệu hai lập phương."
+   },
+   {
+    "text": "8x³ − 1 phân tích thành:",
+    "options": [
+     "(2x − 1)(4x² + 2x + 1)",
+     "(2x − 1)³",
+     "(2x − 1)(4x² − 2x + 1)",
+     "(8x − 1)(x² + x + 1)"
+    ],
+    "answer": 0,
+    "explain": "(2x)³ − 1³."
+   },
+   {
+    "text": "Giá trị của (x − 1)(x² + x + 1) tại x = 3 là:",
+    "options": [
+     "28",
+     "26",
+     "24",
+     "27"
+    ],
+    "answer": 1,
+    "explain": "x³ − 1 = 27 − 1 = 26."
+   }
+  ]
+ },
+ {
+  "id": 2009,
+  "subject": "Toán",
+  "name": "Bài 9. Phân tích đa thức thành nhân tử",
+  "term": 1,
+  "desc": "Chương 2. Hằng đẳng thức đáng nhớ và ứng dụng",
+  "questions": [
+   {
+    "text": "Phân tích đa thức thành nhân tử là:",
+    "options": [
+     "cộng các hạng tử lại",
+     "biến đổi đa thức thành tích của những đa thức",
+     "chia đa thức cho một số",
+     "rút gọn đa thức"
+    ],
+    "answer": 1,
+    "explain": "Viết đa thức dưới dạng tích."
+   },
+   {
+    "text": "2x² + 4x phân tích thành:",
+    "options": [
+     "2(x² + 2x)",
+     "x(2x + 4)",
+     "2x(x + 2)",
+     "4x(x + 1)"
+    ],
+    "answer": 2,
+    "explain": "Đặt nhân tử chung 2x (phân tích triệt để)."
+   },
+   {
+    "text": "x² − 4 phân tích thành:",
+    "options": [
+     "(x − 2)(x + 2)",
+     "(x − 4)(x + 1)",
+     "(x − 2)²",
+     "(x + 2)²"
+    ],
+    "answer": 0,
+    "explain": "Hiệu hai bình phương."
+   },
+   {
+    "text": "x² + 4x + 4 phân tích thành:",
+    "options": [
+     "(x − 2)²",
+     "(x + 4)²",
+     "(x + 2)²",
+     "(x + 2)(x − 2)"
+    ],
+    "answer": 2,
+    "explain": "Bình phương của một tổng."
+   },
+   {
+    "text": "x² − 5x + 6 phân tích thành:",
+    "options": [
+     "(x − 2)(x − 3)",
+     "(x + 2)(x + 3)",
+     "(x − 1)(x − 6)",
+     "(x + 1)(x − 6)"
+    ],
+    "answer": 0,
+    "explain": "x² − 2x − 3x + 6."
+   },
+   {
+    "text": "xy + x + y + 1 phân tích thành:",
+    "options": [
+     "(x + y)(1 + 1)",
+     "(x + 1)(y + 1)",
+     "(x − 1)(y − 1)",
+     "xy(x + y)"
+    ],
+    "answer": 1,
+    "explain": "Nhóm: x(y + 1) + (y + 1)."
+   },
+   {
+    "text": "x³ − x phân tích thành:",
+    "options": [
+     "x(x − 1)²",
+     "x(x² + 1)",
+     "x(x − 1)(x + 1)",
+     "(x − 1)(x² + x)"
+    ],
+    "answer": 2,
+    "explain": "x(x² − 1) = x(x − 1)(x + 1)."
+   },
+   {
+    "text": "Nếu (x − 2)(x + 3) = 0 thì x bằng:",
+    "options": [
+     "2 hoặc −3",
+     "−2 hoặc 3",
+     "chỉ 2",
+     "chỉ −3"
+    ],
+    "answer": 0,
+    "explain": "Mỗi nhân tử bằng 0."
+   }
+  ]
+ },
+ {
+  "id": 2010,
+  "subject": "Toán",
+  "name": "Bài 10. Tứ giác",
+  "term": 1,
+  "desc": "Chương 3. Tứ giác",
+  "questions": [
+   {
+    "text": "Tổng các góc trong của một tứ giác bằng:",
+    "options": [
+     "180°",
+     "270°",
+     "360°",
+     "540°"
+    ],
+    "answer": 2,
+    "explain": "Chia tứ giác thành 2 tam giác."
+   },
+   {
+    "text": "Tứ giác ABCD có ∠A = 90°, ∠B = 80°, ∠C = 100°. Số đo ∠D là:",
+    "options": [
+     "80°",
+     "90°",
+     "100°",
+     "110°"
+    ],
+    "answer": 1,
+    "explain": "360° − 270° = 90°."
+   },
+   {
+    "text": "Tứ giác ABCD có bao nhiêu đường chéo?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "answer": 1,
+    "explain": "AC và BD."
+   },
+   {
+    "text": "Tứ giác có ba góc 70°, 100°, 110°. Góc còn lại là:",
+    "options": [
+     "70°",
+     "90°",
+     "100°",
+     "80°"
+    ],
+    "answer": 3,
+    "explain": "360° − 280° = 80°."
+   },
+   {
+    "text": "Hai cạnh kề của tứ giác là hai cạnh:",
+    "options": [
+     "song song với nhau",
+     "có chung một đỉnh",
+     "bằng nhau",
+     "đối diện nhau"
+    ],
+    "answer": 1,
+    "explain": "Kề nhau: có chung đỉnh."
+   },
+   {
+    "text": "Trong tứ giác ABCD, hai đỉnh đối nhau là:",
+    "options": [
+     "A và B",
+     "B và C",
+     "A và C",
+     "C và D"
+    ],
+    "answer": 2,
+    "explain": "A đối với C, B đối với D."
+   },
+   {
+    "text": "Tứ giác có ba góc vuông thì góc thứ tư bằng:",
+    "options": [
+     "90°",
+     "60°",
+     "180°",
+     "45°"
+    ],
+    "answer": 0,
+    "explain": "360° − 270° = 90°."
+   },
+   {
+    "text": "Tứ giác ABCD có ∠A = ∠C = 60° và ∠B = ∠D. Số đo ∠B là:",
+    "options": [
+     "60°",
+     "100°",
+     "150°",
+     "120°"
+    ],
+    "answer": 3,
+    "explain": "(360° − 120°) : 2 = 120°."
+   }
+  ]
+ },
+ {
+  "id": 2011,
+  "subject": "Toán",
+  "name": "Bài 11. Hình thang cân",
+  "term": 1,
+  "desc": "Chương 3. Tứ giác",
+  "questions": [
+   {
+    "text": "Hình thang là tứ giác có:",
+    "options": [
+     "hai cạnh đối song song",
+     "bốn cạnh bằng nhau",
+     "bốn góc vuông",
+     "hai cạnh kề bằng nhau"
+    ],
+    "answer": 0,
+    "explain": "Chỉ cần một cặp cạnh đối song song."
+   },
+   {
+    "text": "Hình thang cân là hình thang có:",
+    "options": [
+     "hai cạnh bên song song",
+     "hai góc kề một đáy bằng nhau",
+     "hai đáy bằng nhau",
+     "một góc vuông"
+    ],
+    "answer": 1,
+    "explain": "Định nghĩa hình thang cân."
+   },
+   {
+    "text": "Trong hình thang cân, hai cạnh bên:",
+    "options": [
+     "song song",
+     "vuông góc",
+     "bằng nhau",
+     "khác nhau"
+    ],
+    "answer": 2,
+    "explain": "Tính chất của hình thang cân."
+   },
+   {
+    "text": "Trong hình thang cân, hai đường chéo:",
+    "options": [
+     "bằng nhau",
+     "vuông góc",
+     "song song",
+     "không cắt nhau"
+    ],
+    "answer": 0,
+    "explain": "Tính chất của hình thang cân."
+   },
+   {
+    "text": "Hình thang cân ABCD (AB // CD) có ∠A = 110°. Số đo ∠B là:",
+    "options": [
+     "70°",
+     "90°",
+     "110°",
+     "80°"
+    ],
+    "answer": 2,
+    "explain": "Hai góc kề đáy AB bằng nhau."
+   },
+   {
+    "text": "Hình thang cân ABCD (AB // CD) có ∠C = 65°. Số đo ∠A là:",
+    "options": [
+     "65°",
+     "115°",
+     "125°",
+     "105°"
+    ],
+    "answer": 1,
+    "explain": "∠A + ∠D = 180°, mà ∠D = ∠C = 65°."
+   },
+   {
+    "text": "Dấu hiệu nhận biết hình thang cân:",
+    "options": [
+     "hình thang có hai đáy bằng nhau",
+     "hình thang có hai cạnh bên song song",
+     "hình thang có hai đường chéo bằng nhau",
+     "tứ giác có hai cạnh bằng nhau"
+    ],
+    "answer": 2,
+    "explain": "Dấu hiệu nhận biết."
+   },
+   {
+    "text": "Trục đối xứng của hình thang cân là:",
+    "options": [
+     "đường chéo",
+     "cạnh bên",
+     "đường thẳng đi qua trung điểm hai đáy",
+     "không có"
+    ],
+    "answer": 2,
+    "explain": "Hình thang cân có một trục đối xứng."
+   }
+  ]
+ },
+ {
+  "id": 2012,
+  "subject": "Toán",
+  "name": "Bài 12. Hình bình hành",
+  "term": 1,
+  "desc": "Chương 3. Tứ giác",
+  "questions": [
+   {
+    "text": "Hình bình hành là tứ giác có:",
+    "options": [
+     "các cạnh đối song song",
+     "bốn góc vuông",
+     "hai đường chéo bằng nhau",
+     "bốn cạnh bằng nhau"
+    ],
+    "answer": 0,
+    "explain": "Định nghĩa."
+   },
+   {
+    "text": "Trong hình bình hành, các cạnh đối:",
+    "options": [
+     "vuông góc",
+     "bằng nhau",
+     "khác nhau",
+     "luôn bằng cạnh kề"
+    ],
+    "answer": 1,
+    "explain": "Tính chất."
+   },
+   {
+    "text": "Trong hình bình hành, hai đường chéo:",
+    "options": [
+     "bằng nhau",
+     "vuông góc",
+     "cắt nhau tại trung điểm mỗi đường",
+     "song song"
+    ],
+    "answer": 2,
+    "explain": "Tính chất."
+   },
+   {
+    "text": "Hình bình hành ABCD có ∠A = 70°. Số đo ∠C là:",
+    "options": [
+     "70°",
+     "110°",
+     "90°",
+     "20°"
+    ],
+    "answer": 0,
+    "explain": "Hai góc đối bằng nhau."
+   },
+   {
+    "text": "Hình bình hành ABCD có ∠A = 70°. Số đo ∠B là:",
+    "options": [
+     "70°",
+     "90°",
+     "110°",
+     "290°"
+    ],
+    "answer": 2,
+    "explain": "Hai góc kề bù nhau."
+   },
+   {
+    "text": "Tứ giác có hai cặp cạnh đối bằng nhau là:",
+    "options": [
+     "hình thang",
+     "hình bình hành",
+     "hình thang cân",
+     "hình thoi"
+    ],
+    "answer": 1,
+    "explain": "Dấu hiệu nhận biết."
+   },
+   {
+    "text": "Tứ giác có hai đường chéo cắt nhau tại trung điểm mỗi đường là:",
+    "options": [
+     "hình thang",
+     "hình thang cân",
+     "hình chữ nhật",
+     "hình bình hành"
+    ],
+    "answer": 3,
+    "explain": "Dấu hiệu nhận biết."
+   },
+   {
+    "text": "Hình bình hành ABCD có AB = 6 cm, BC = 4 cm. Chu vi bằng:",
+    "options": [
+     "10 cm",
+     "20 cm",
+     "24 cm",
+     "12 cm"
+    ],
+    "answer": 1,
+    "explain": "2 · (6 + 4) = 20 cm."
+   }
+  ]
+ },
+ {
+  "id": 2013,
+  "subject": "Toán",
+  "name": "Bài 13. Hình chữ nhật",
+  "term": 1,
+  "desc": "Chương 3. Tứ giác",
+  "questions": [
+   {
+    "text": "Hình chữ nhật là tứ giác có:",
+    "options": [
+     "bốn cạnh bằng nhau",
+     "hai cạnh bằng nhau",
+     "bốn góc vuông",
+     "hai góc vuông"
+    ],
+    "answer": 2,
+    "explain": "Định nghĩa."
+   },
+   {
+    "text": "Trong hình chữ nhật, hai đường chéo:",
+    "options": [
+     "bằng nhau và cắt nhau tại trung điểm mỗi đường",
+     "vuông góc",
+     "song song",
+     "chỉ bằng nhau"
+    ],
+    "answer": 0,
+    "explain": "Tính chất."
+   },
+   {
+    "text": "Hình bình hành có một góc vuông là:",
+    "options": [
+     "hình thoi",
+     "hình thang",
+     "hình chữ nhật",
+     "hình thang cân"
+    ],
+    "answer": 2,
+    "explain": "Dấu hiệu nhận biết."
+   },
+   {
+    "text": "Hình bình hành có hai đường chéo bằng nhau là:",
+    "options": [
+     "hình chữ nhật",
+     "hình thoi",
+     "hình thang",
+     "tứ giác thường"
+    ],
+    "answer": 0,
+    "explain": "Dấu hiệu nhận biết."
+   },
+   {
+    "text": "Hình chữ nhật ABCD có AB = 6 cm, BC = 8 cm. Đường chéo AC dài:",
+    "options": [
+     "14 cm",
+     "12 cm",
+     "10 cm",
+     "7 cm"
+    ],
+    "answer": 2,
+    "explain": "√(6² + 8²) = 10."
+   },
+   {
+    "text": "Trong tam giác vuông, đường trung tuyến ứng với cạnh huyền bằng:",
+    "options": [
+     "cạnh huyền",
+     "nửa cạnh huyền",
+     "một phần ba cạnh huyền",
+     "gấp đôi cạnh huyền"
+    ],
+    "answer": 1,
+    "explain": "Tính chất liên quan hình chữ nhật."
+   },
+   {
+    "text": "Hình chữ nhật (không phải hình vuông) có mấy trục đối xứng?",
+    "options": [
+     "1",
+     "4",
+     "2",
+     "0"
+    ],
+    "answer": 2,
+    "explain": "Hai đường nối trung điểm các cặp cạnh đối."
+   },
+   {
+    "text": "Tứ giác có ba góc vuông là:",
+    "options": [
+     "hình thoi",
+     "hình chữ nhật",
+     "hình thang cân",
+     "hình bình hành bất kì"
+    ],
+    "answer": 1,
+    "explain": "Góc thứ tư cũng vuông."
+   }
+  ]
+ },
+ {
+  "id": 2014,
+  "subject": "Toán",
+  "name": "Bài 14. Hình thoi và hình vuông",
+  "term": 1,
+  "desc": "Chương 3. Tứ giác",
+  "questions": [
+   {
+    "text": "Hình thoi là tứ giác có:",
+    "options": [
+     "bốn góc vuông",
+     "bốn cạnh bằng nhau",
+     "hai cạnh song song",
+     "hai đường chéo bằng nhau"
+    ],
+    "answer": 1,
+    "explain": "Định nghĩa hình thoi."
+   },
+   {
+    "text": "Trong hình thoi, hai đường chéo:",
+    "options": [
+     "bằng nhau",
+     "song song",
+     "vuông góc với nhau",
+     "chỉ cắt nhau"
+    ],
+    "answer": 2,
+    "explain": "Chúng còn là phân giác của các góc."
+   },
+   {
+    "text": "Hình bình hành có hai đường chéo vuông góc là:",
+    "options": [
+     "hình thoi",
+     "hình chữ nhật",
+     "hình thang cân",
+     "hình vuông"
+    ],
+    "answer": 0,
+    "explain": "Dấu hiệu nhận biết hình thoi."
+   },
+   {
+    "text": "Hình thoi có cạnh 5 cm. Chu vi là:",
+    "options": [
+     "10 cm",
+     "20 cm",
+     "25 cm",
+     "15 cm"
+    ],
+    "answer": 1,
+    "explain": "4 · 5 = 20 cm."
+   },
+   {
+    "text": "Hình vuông là tứ giác có:",
+    "options": [
+     "bốn góc vuông và bốn cạnh bằng nhau",
+     "chỉ có bốn góc vuông",
+     "chỉ có bốn cạnh bằng nhau",
+     "hai cặp cạnh song song"
+    ],
+    "answer": 0,
+    "explain": "Vừa là hình chữ nhật vừa là hình thoi."
+   },
+   {
+    "text": "Hình chữ nhật có hai cạnh kề bằng nhau là:",
+    "options": [
+     "hình thoi",
+     "hình thang",
+     "hình vuông",
+     "hình bình hành"
+    ],
+    "answer": 2,
+    "explain": "Dấu hiệu nhận biết hình vuông."
+   },
+   {
+    "text": "Hình vuông có cạnh 4 cm. Đường chéo dài:",
+    "options": [
+     "8 cm",
+     "4 cm",
+     "16 cm",
+     "4√2 cm"
+    ],
+    "answer": 3,
+    "explain": "d = a√2."
+   },
+   {
+    "text": "Hình thoi có hai đường chéo 6 cm và 8 cm. Cạnh hình thoi dài:",
+    "options": [
+     "5 cm",
+     "7 cm",
+     "10 cm",
+     "14 cm"
+    ],
+    "answer": 0,
+    "explain": "√(3² + 4²) = 5."
+   }
+  ]
+ },
+ {
+  "id": 2015,
+  "subject": "Toán",
+  "name": "Bài 15. Định lí Thalès trong tam giác",
+  "term": 1,
+  "desc": "Chương 4. Định lí Thalès",
+  "questions": [
+   {
+    "text": "Đường thẳng song song với một cạnh của tam giác và cắt hai cạnh còn lại thì:",
+    "options": [
+     "tạo ra tam giác vuông",
+     "định ra trên hai cạnh đó những đoạn thẳng tương ứng tỉ lệ",
+     "chia tam giác thành hai phần bằng nhau",
+     "song song với cả ba cạnh"
+    ],
+    "answer": 1,
+    "explain": "Định lí Thalès."
+   },
+   {
+    "text": "ΔABC có MN // BC (M ∈ AB, N ∈ AC). Khẳng định đúng là:",
+    "options": [
+     "AM/MB = AN/NC",
+     "AM/AB = AN/NC",
+     "AM/MB = AN/AC",
+     "AM/AB = MB/NC"
+    ],
+    "answer": 0,
+    "explain": "Các đoạn tương ứng tỉ lệ."
+   },
+   {
+    "text": "ΔABC có MN // BC, AM = 2, MB = 4, AN = 3. NC bằng:",
+    "options": [
+     "1,5",
+     "6",
+     "4",
+     "9"
+    ],
+    "answer": 1,
+    "explain": "2/4 = 3/NC nên NC = 6."
+   },
+   {
+    "text": "ΔABC có MN // BC, AM = 3, AB = 9, AN = 2. AC bằng:",
+    "options": [
+     "4",
+     "3",
+     "6",
+     "18"
+    ],
+    "answer": 2,
+    "explain": "3/9 = 2/AC nên AC = 6."
+   },
+   {
+    "text": "Định lí Thalès đảo: nếu đường thẳng cắt hai cạnh tam giác và định ra các đoạn thẳng tương ứng tỉ lệ thì đường thẳng đó:",
+    "options": [
+     "vuông góc với cạnh còn lại",
+     "đi qua trung điểm",
+     "song song với cạnh còn lại",
+     "trùng với cạnh còn lại"
+    ],
+    "answer": 2,
+    "explain": "Định lí Thalès đảo."
+   },
+   {
+    "text": "ΔABC có M ∈ AB, N ∈ AC và AM/MB = AN/NC. Khi đó:",
+    "options": [
+     "MN // BC",
+     "MN ⊥ BC",
+     "MN = BC",
+     "MN cắt BC"
+    ],
+    "answer": 0,
+    "explain": "Thalès đảo."
+   },
+   {
+    "text": "ΔABC có MN // BC và AM/AB = 1/3. Khi đó AN/AC bằng:",
+    "options": [
+     "1/2",
+     "2/3",
+     "1/3",
+     "3"
+    ],
+    "answer": 2,
+    "explain": "Tỉ số bằng nhau."
+   },
+   {
+    "text": "ΔABC có MN // BC, AM = 4, MB = 6. Tỉ số AN/NC bằng:",
+    "options": [
+     "3/2",
+     "2/3",
+     "2/5",
+     "5/2"
+    ],
+    "answer": 1,
+    "explain": "AN/NC = AM/MB = 4/6 = 2/3."
+   }
+  ]
+ },
+ {
+  "id": 2016,
+  "subject": "Toán",
+  "name": "Bài 16. Đường trung bình của tam giác",
+  "term": 1,
+  "desc": "Chương 4. Định lí Thalès",
+  "questions": [
+   {
+    "text": "Đường trung bình của tam giác là đoạn thẳng nối:",
+    "options": [
+     "một đỉnh với trung điểm cạnh đối",
+     "trung điểm hai cạnh của tam giác",
+     "hai đỉnh của tam giác",
+     "một đỉnh với chân đường cao"
+    ],
+    "answer": 1,
+    "explain": "Định nghĩa."
+   },
+   {
+    "text": "Đường trung bình của tam giác thì:",
+    "options": [
+     "vuông góc với cạnh thứ ba",
+     "bằng cạnh thứ ba",
+     "song song với cạnh thứ ba và bằng nửa cạnh ấy",
+     "bằng một phần ba cạnh thứ ba"
+    ],
+    "answer": 2,
+    "explain": "Tính chất."
+   },
+   {
+    "text": "ΔABC có M, N là trung điểm của AB, AC; BC = 10 cm. MN bằng:",
+    "options": [
+     "5 cm",
+     "10 cm",
+     "20 cm",
+     "2,5 cm"
+    ],
+    "answer": 0,
+    "explain": "MN = BC/2."
+   },
+   {
+    "text": "Một tam giác có bao nhiêu đường trung bình?",
+    "options": [
+     "1",
+     "2",
+     "4",
+     "3"
+    ],
+    "answer": 3,
+    "explain": "Ứng với ba cạnh."
+   },
+   {
+    "text": "ΔABC có MN là đường trung bình (M ∈ AB, N ∈ AC), MN = 4 cm. BC bằng:",
+    "options": [
+     "2 cm",
+     "8 cm",
+     "4 cm",
+     "16 cm"
+    ],
+    "answer": 1,
+    "explain": "BC = 2 · MN."
+   },
+   {
+    "text": "D, E, F là trung điểm BC, CA, AB. Chu vi ΔDEF bằng bao nhiêu lần chu vi ΔABC?",
+    "options": [
+     "1/2",
+     "1/3",
+     "2",
+     "1/4"
+    ],
+    "answer": 0,
+    "explain": "Mỗi cạnh của ΔDEF bằng nửa cạnh tương ứng."
+   },
+   {
+    "text": "Đường thẳng qua trung điểm một cạnh của tam giác và song song với cạnh thứ hai thì:",
+    "options": [
+     "đi qua đỉnh đối diện",
+     "đi qua trung điểm cạnh thứ ba",
+     "vuông góc với cạnh thứ ba",
+     "không cắt cạnh thứ ba"
+    ],
+    "answer": 1,
+    "explain": "Hệ quả của đường trung bình."
+   },
+   {
+    "text": "ΔABC có M là trung điểm AB, MN // BC (N ∈ AC). Khi đó:",
+    "options": [
+     "N là trung điểm AC",
+     "AN = 2NC",
+     "N trùng C",
+     "MN = BC"
+    ],
+    "answer": 0,
+    "explain": "N là trung điểm AC."
+   }
+  ]
+ },
+ {
+  "id": 2017,
+  "subject": "Toán",
+  "name": "Bài 17. Tính chất đường phân giác của tam giác",
+  "term": 1,
+  "desc": "Chương 4. Định lí Thalès",
+  "questions": [
+   {
+    "text": "Trong ΔABC, AD là phân giác của góc A (D ∈ BC). Khi đó:",
+    "options": [
+     "DB/DC = AB/AC",
+     "DB/DC = AC/AB",
+     "DB = DC",
+     "AD = BC"
+    ],
+    "answer": 0,
+    "explain": "Tính chất đường phân giác."
+   },
+   {
+    "text": "ΔABC có AB = 6, AC = 9, AD là phân giác, BC = 10. BD bằng:",
+    "options": [
+     "6",
+     "4",
+     "5",
+     "3,6"
+    ],
+    "answer": 1,
+    "explain": "DB/DC = 2/3 nên BD = 10 · 2/5 = 4."
+   },
+   {
+    "text": "Tính chất đường phân giác cho biết phân giác trong của tam giác:",
+    "options": [
+     "chia cạnh đối diện thành hai đoạn tỉ lệ với hai cạnh kề",
+     "chia cạnh đối diện thành hai đoạn bằng nhau",
+     "vuông góc với cạnh đối diện",
+     "bằng nửa cạnh đối diện"
+    ],
+    "answer": 0,
+    "explain": "Nội dung định lí."
+   },
+   {
+    "text": "ΔABC có AB = 4, AC = 8, AD là phân giác. Tỉ số DB/DC bằng:",
+    "options": [
+     "2",
+     "1/4",
+     "1/2",
+     "4"
+    ],
+    "answer": 2,
+    "explain": "DB/DC = AB/AC = 4/8."
+   },
+   {
+    "text": "ΔABC, AD là phân giác, DB = 3, DC = 5, AB = 6. AC bằng:",
+    "options": [
+     "3,6",
+     "9",
+     "15",
+     "10"
+    ],
+    "answer": 3,
+    "explain": "6/AC = 3/5 nên AC = 10."
+   },
+   {
+    "text": "Một tam giác có bao nhiêu đường phân giác (trong)?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "answer": 2,
+    "explain": "Mỗi góc có một đường phân giác."
+   },
+   {
+    "text": "ΔABC cân tại A, AD là phân giác. Khi đó D là:",
+    "options": [
+     "trung điểm của BC",
+     "chân đường cao ngoài",
+     "đỉnh A",
+     "điểm bất kì trên BC"
+    ],
+    "answer": 0,
+    "explain": "DB/DC = AB/AC = 1."
+   },
+   {
+    "text": "ΔABC có AB = AC, phân giác AD. Tỉ số DB/DC bằng:",
+    "options": [
+     "2",
+     "1/2",
+     "0",
+     "1"
+    ],
+    "answer": 3,
+    "explain": "Vì AB/AC = 1."
+   }
+  ]
+ },
+ {
+  "id": 2018,
+  "subject": "Toán",
+  "name": "Bài 18. Thu thập và phân loại dữ liệu",
+  "term": 1,
+  "desc": "Chương 5. Dữ liệu và biểu đồ",
+  "questions": [
+   {
+    "text": "Dữ liệu định tính là dữ liệu:",
+    "options": [
+     "luôn là số",
+     "không phải là số (mô tả tính chất)",
+     "luôn là phần trăm",
+     "chỉ là ngày tháng"
+    ],
+    "answer": 1,
+    "explain": "Ví dụ: màu sắc, tên."
+   },
+   {
+    "text": "Dữ liệu nào là dữ liệu định lượng?",
+    "options": [
+     "màu mắt",
+     "tên môn học",
+     "chiều cao của học sinh",
+     "loại hình thể thao yêu thích"
+    ],
+    "answer": 2,
+    "explain": "Dữ liệu là số, so sánh được."
+   },
+   {
+    "text": "Dữ liệu nào là dữ liệu định tính?",
+    "options": [
+     "môn thể thao yêu thích",
+     "cân nặng",
+     "số anh chị em",
+     "điểm thi"
+    ],
+    "answer": 0,
+    "explain": "Không phải là số."
+   },
+   {
+    "text": "Một cách thu thập dữ liệu trực tiếp là:",
+    "options": [
+     "đọc sách báo",
+     "tra cứu internet",
+     "lập phiếu hỏi và phỏng vấn trực tiếp",
+     "lấy bảng thống kê có sẵn"
+    ],
+    "answer": 2,
+    "explain": "Tự khảo sát, quan sát."
+   },
+   {
+    "text": "Dữ liệu lấy từ sách, báo, internet được gọi là dữ liệu:",
+    "options": [
+     "gián tiếp",
+     "trực tiếp",
+     "ngẫu nhiên",
+     "sai lệch"
+    ],
+    "answer": 0,
+    "explain": "Thu thập gián tiếp."
+   },
+   {
+    "text": "Số anh chị em ruột của một học sinh là dữ liệu:",
+    "options": [
+     "định tính",
+     "không phải dữ liệu",
+     "định lượng",
+     "không phân loại được"
+    ],
+    "answer": 2,
+    "explain": "Là một số đếm được."
+   },
+   {
+    "text": "Xếp loại học lực (Giỏi, Khá, Trung bình) là dữ liệu:",
+    "options": [
+     "định lượng",
+     "định tính",
+     "chỉ có ở lớp 8",
+     "không thống kê được"
+    ],
+    "answer": 1,
+    "explain": "Mô tả mức độ, không phải số đo."
+   },
+   {
+    "text": "Số điểm thi của học sinh thuộc loại dữ liệu:",
+    "options": [
+     "định lượng",
+     "định tính",
+     "không có",
+     "tên gọi"
+    ],
+    "answer": 0,
+    "explain": "Là số."
+   }
+  ]
+ },
+ {
+  "id": 2019,
+  "subject": "Toán",
+  "name": "Bài 19. Biểu diễn dữ liệu bằng bảng, biểu đồ",
+  "term": 1,
+  "desc": "Chương 5. Dữ liệu và biểu đồ",
+  "questions": [
+   {
+    "text": "Biểu đồ cột dùng để:",
+    "options": [
+     "so sánh số liệu giữa các nhóm hoặc đối tượng",
+     "chỉ biểu diễn phần trăm",
+     "biểu diễn đường đi",
+     "vẽ hình học"
+    ],
+    "answer": 0,
+    "explain": "Độ cao cột thể hiện giá trị."
+   },
+   {
+    "text": "Biểu đồ nào thích hợp để biểu diễn tỉ lệ phần trăm các phần trong một tổng thể?",
+    "options": [
+     "biểu đồ cột",
+     "biểu đồ đoạn thẳng",
+     "biểu đồ hình quạt tròn",
+     "bảng số liệu"
+    ],
+    "answer": 2,
+    "explain": "Mỗi phần quạt là một tỉ lệ."
+   },
+   {
+    "text": "Biểu đồ đoạn thẳng thích hợp để biểu diễn:",
+    "options": [
+     "tỉ lệ các phần",
+     "tên các đối tượng",
+     "số lượng so sánh các lớp",
+     "sự thay đổi của một đại lượng theo thời gian"
+    ],
+    "answer": 3,
+    "explain": "Nhìn được xu hướng tăng giảm."
+   },
+   {
+    "text": "Biểu đồ cột kép được dùng để:",
+    "options": [
+     "so sánh hai bộ dữ liệu cùng loại",
+     "chỉ đếm số lượng",
+     "vẽ hình vuông",
+     "đo góc"
+    ],
+    "answer": 0,
+    "explain": "Hai cột cạnh nhau cho mỗi đối tượng."
+   },
+   {
+    "text": "Trong biểu đồ hình quạt tròn, phần chiếm 25% có góc ở tâm là:",
+    "options": [
+     "45°",
+     "25°",
+     "90°",
+     "180°"
+    ],
+    "answer": 2,
+    "explain": "25% của 360° = 90°."
+   },
+   {
+    "text": "Lớp có 40 học sinh, 10 em thích bóng đá. Tỉ lệ phần trăm là:",
+    "options": [
+     "10%",
+     "25%",
+     "40%",
+     "4%"
+    ],
+    "answer": 1,
+    "explain": "10/40 = 25%."
+   },
+   {
+    "text": "Để dễ so sánh số học sinh của các lớp, nên dùng:",
+    "options": [
+     "biểu đồ cột",
+     "biểu đồ quạt tròn",
+     "chỉ dùng văn bản",
+     "bản đồ"
+    ],
+    "answer": 0,
+    "explain": "So sánh độ cao các cột."
+   },
+   {
+    "text": "Bảng thống kê gồm:",
+    "options": [
+     "chỉ có số liệu",
+     "chỉ có tên đối tượng",
+     "các hình vẽ minh họa",
+     "các đối tượng thống kê và số liệu tương ứng"
+    ],
+    "answer": 3,
+    "explain": "Mỗi hàng ghi đối tượng và số liệu."
+   }
+  ]
+ },
+ {
+  "id": 2020,
+  "subject": "Toán",
+  "name": "Bài 20. Phân tích dữ liệu thống kê dựa vào biểu đồ",
+  "term": 1,
+  "desc": "Chương 5. Dữ liệu và biểu đồ",
+  "questions": [
+   {
+    "text": "Để biểu diễn sự thay đổi nhiệt độ theo các ngày trong tuần nên dùng biểu đồ:",
+    "options": [
+     "hình quạt tròn",
+     "đoạn thẳng",
+     "tranh",
+     "không dùng biểu đồ"
+    ],
+    "answer": 1,
+    "explain": "Theo thời gian."
+   },
+   {
+    "text": "Để biểu diễn cơ cấu (tỉ lệ phần trăm) các loại tài nguyên nên dùng biểu đồ:",
+    "options": [
+     "đoạn thẳng",
+     "cột kép",
+     "hình quạt tròn",
+     "bảng ghi chú"
+    ],
+    "answer": 2,
+    "explain": "Thể hiện phần trong tổng thể."
+   },
+   {
+    "text": "Biểu đồ cột cho số học sinh lớp 8A, 8B, 8C là 30, 35, 28. Lớp đông nhất là:",
+    "options": [
+     "8A",
+     "8B",
+     "8C",
+     "bằng nhau"
+    ],
+    "answer": 1,
+    "explain": "35 là lớn nhất."
+   },
+   {
+    "text": "Với số liệu 30, 35, 28, tổng số học sinh ba lớp là:",
+    "options": [
+     "93",
+     "83",
+     "63",
+     "103"
+    ],
+    "answer": 0,
+    "explain": "30 + 35 + 28 = 93."
+   },
+   {
+    "text": "Biểu đồ tranh dùng để:",
+    "options": [
+     "tính diện tích",
+     "biểu diễn số liệu bằng hình ảnh biểu tượng",
+     "vẽ đồ thị hàm số",
+     "đo góc"
+    ],
+    "answer": 1,
+    "explain": "Mỗi hình biểu tượng ứng với một số lượng."
+   },
+   {
+    "text": "Trong biểu đồ hình quạt tròn, tổng các tỉ lệ phần trăm bằng:",
+    "options": [
+     "50%",
+     "360%",
+     "100%",
+     "10%"
+    ],
+    "answer": 2,
+    "explain": "Cả hình tròn là 100%."
+   },
+   {
+    "text": "Biểu đồ quạt có các phần 40%, 35%, x%. Giá trị x là:",
+    "options": [
+     "15",
+     "25",
+     "35",
+     "30"
+    ],
+    "answer": 1,
+    "explain": "100 − 40 − 35 = 25."
+   },
+   {
+    "text": "Khi chọn loại biểu đồ, điều cần xem xét trước tiên là:",
+    "options": [
+     "màu sắc yêu thích",
+     "kích thước giấy",
+     "mục đích biểu diễn và loại dữ liệu",
+     "tên người vẽ"
+    ],
+    "answer": 2,
+    "explain": "Chọn biểu đồ phù hợp dữ liệu."
+   }
+  ]
+ },
+ {
+  "id": 2021,
+  "subject": "Toán",
+  "name": "Bài 21. Phân thức đại số",
+  "term": 2,
+  "desc": "Chương 6. Phân thức đại số",
+  "questions": [
+   {
+    "text": "Phân thức đại số là biểu thức dạng A/B, trong đó:",
+    "options": [
+     "A, B là số tự nhiên",
+     "A là số, B là biến",
+     "A, B bất kì",
+     "A, B là đa thức và B khác đa thức 0"
+    ],
+    "answer": 3,
+    "explain": "Định nghĩa."
+   },
+   {
+    "text": "Biểu thức nào KHÔNG phải là phân thức đại số?",
+    "options": [
+     "(x + 1)/(x − 2)",
+     "3/x",
+     "1/(x² + 1)",
+     "√x/(x + 1)"
+    ],
+    "answer": 3,
+    "explain": "Chứa biến trong căn."
+   },
+   {
+    "text": "Điều kiện xác định của 1/(x − 3) là:",
+    "options": [
+     "x ≠ 3",
+     "x = 3",
+     "x ≠ 0",
+     "x > 3"
+    ],
+    "answer": 0,
+    "explain": "Mẫu phải khác 0."
+   },
+   {
+    "text": "Điều kiện xác định của 2/(x² − 4) là:",
+    "options": [
+     "x ≠ 2",
+     "x ≠ −2",
+     "x ≠ 2 và x ≠ −2",
+     "x ≠ 4"
+    ],
+    "answer": 2,
+    "explain": "x² − 4 = (x − 2)(x + 2) ≠ 0."
+   },
+   {
+    "text": "A/B = C/D khi:",
+    "options": [
+     "A + D = B + C",
+     "A · D = B · C",
+     "A · C = B · D",
+     "A = C"
+    ],
+    "answer": 1,
+    "explain": "Hai phân thức bằng nhau."
+   },
+   {
+    "text": "Giá trị của (x + 1)/(x − 1) tại x = 3 là:",
+    "options": [
+     "4",
+     "1",
+     "2",
+     "3"
+    ],
+    "answer": 2,
+    "explain": "4/2 = 2."
+   },
+   {
+    "text": "(x² − 1)/(x − 1) với x ≠ 1 bằng:",
+    "options": [
+     "x + 1",
+     "x − 1",
+     "x² + 1",
+     "1"
+    ],
+    "answer": 0,
+    "explain": "Rút gọn nhân tử x − 1."
+   },
+   {
+    "text": "Phân thức nào bằng 2/6?",
+    "options": [
+     "1/2",
+     "2/3",
+     "1/3",
+     "3/1"
+    ],
+    "answer": 2,
+    "explain": "Chia cả tử và mẫu cho 2."
+   }
+  ]
+ },
+ {
+  "id": 2022,
+  "subject": "Toán",
+  "name": "Bài 22. Tính chất cơ bản của phân thức đại số",
+  "term": 2,
+  "desc": "Chương 6. Phân thức đại số",
+  "questions": [
+   {
+    "text": "Nhân cả tử và mẫu của phân thức với cùng một đa thức khác 0 ta được:",
+    "options": [
+     "phân thức bằng phân thức đã cho",
+     "phân thức đối",
+     "phân thức nghịch đảo",
+     "phân thức bằng 0"
+    ],
+    "answer": 0,
+    "explain": "Tính chất cơ bản."
+   },
+   {
+    "text": "Rút gọn 6x²/(3x) (x ≠ 0):",
+    "options": [
+     "2",
+     "3x",
+     "2x",
+     "18x³"
+    ],
+    "answer": 2,
+    "explain": "Chia tử và mẫu cho 3x."
+   },
+   {
+    "text": "Rút gọn (x² − 4)/(x + 2) (x ≠ −2):",
+    "options": [
+     "x + 2",
+     "x − 2",
+     "x² − 2",
+     "2"
+    ],
+    "answer": 1,
+    "explain": "(x − 2)(x + 2)/(x + 2)."
+   },
+   {
+    "text": "Mẫu chung đơn giản của 1/x và 1/y là:",
+    "options": [
+     "x + y",
+     "x − y",
+     "xy",
+     "x/y"
+    ],
+    "answer": 2,
+    "explain": "Quy đồng."
+   },
+   {
+    "text": "(x − 1)/(1 − x) (x ≠ 1) bằng:",
+    "options": [
+     "1",
+     "−1",
+     "x",
+     "0"
+    ],
+    "answer": 1,
+    "explain": "Tử và mẫu đối nhau."
+   },
+   {
+    "text": "Rút gọn (3x + 3)/(6x + 6) (x ≠ −1):",
+    "options": [
+     "1/2",
+     "1/3",
+     "2",
+     "3"
+    ],
+    "answer": 0,
+    "explain": "3(x + 1)/[6(x + 1)]."
+   },
+   {
+    "text": "Rút gọn (x² − 2x)/(x² − 4) (x ≠ ±2):",
+    "options": [
+     "x/(x − 2)",
+     "(x − 2)/(x + 2)",
+     "1/2",
+     "x/(x + 2)"
+    ],
+    "answer": 3,
+    "explain": "x(x − 2)/[(x − 2)(x + 2)]."
+   },
+   {
+    "text": "Mẫu thức chung của 1/(x − 1) và 1/(x + 1) là:",
+    "options": [
+     "x²",
+     "(x − 1)(x + 1)",
+     "x − 1",
+     "2x"
+    ],
+    "answer": 1,
+    "explain": "Tích hai mẫu khác nhau."
+   }
+  ]
+ },
+ {
+  "id": 2023,
+  "subject": "Toán",
+  "name": "Bài 23. Phép cộng và phép trừ phân thức đại số",
+  "term": 2,
+  "desc": "Chương 6. Phân thức đại số",
+  "questions": [
+   {
+    "text": "1/x + 2/x (x ≠ 0) bằng:",
+    "options": [
+     "3/x",
+     "3/(2x)",
+     "2/x²",
+     "3/x²"
+    ],
+    "answer": 0,
+    "explain": "Cùng mẫu: cộng tử."
+   },
+   {
+    "text": "(x + 1)/(x − 1) − 2/(x − 1) (x ≠ 1) bằng:",
+    "options": [
+     "x + 1",
+     "1",
+     "−1",
+     "(x − 1)/2"
+    ],
+    "answer": 1,
+    "explain": "(x − 1)/(x − 1) = 1."
+   },
+   {
+    "text": "1/x + 1/y bằng:",
+    "options": [
+     "2/(x + y)",
+     "1/(xy)",
+     "(x + y)/(xy)",
+     "(x + y)/(x + y)"
+    ],
+    "answer": 2,
+    "explain": "Quy đồng mẫu xy."
+   },
+   {
+    "text": "1/(x − 1) − 1/(x + 1) bằng:",
+    "options": [
+     "0",
+     "2/((x − 1)(x + 1))",
+     "2/(x² + 1)",
+     "−2/((x − 1)(x + 1))"
+    ],
+    "answer": 1,
+    "explain": "[(x + 1) − (x − 1)]/(x² − 1)."
+   },
+   {
+    "text": "Muốn cộng hai phân thức khác mẫu ta:",
+    "options": [
+     "cộng tử với tử, mẫu với mẫu",
+     "nhân hai mẫu",
+     "quy đồng mẫu rồi cộng các tử, giữ nguyên mẫu chung",
+     "chỉ cộng các mẫu"
+    ],
+    "answer": 2,
+    "explain": "Quy tắc cộng."
+   },
+   {
+    "text": "x/(x + 1) + 1/(x + 1) (x ≠ −1) bằng:",
+    "options": [
+     "1",
+     "x",
+     "2",
+     "x/(x + 1)"
+    ],
+    "answer": 0,
+    "explain": "(x + 1)/(x + 1)."
+   },
+   {
+    "text": "3/(x − 2) − 3/(x − 2) (x ≠ 2) bằng:",
+    "options": [
+     "6/(x − 2)",
+     "1",
+     "0",
+     "3"
+    ],
+    "answer": 2,
+    "explain": "Hai phân thức bằng nhau."
+   },
+   {
+    "text": "2/x + 3/(2x) (x ≠ 0) bằng:",
+    "options": [
+     "5/(3x)",
+     "7/(2x)",
+     "5/(2x)",
+     "6/x²"
+    ],
+    "answer": 1,
+    "explain": "4/(2x) + 3/(2x)."
+   }
+  ]
+ },
+ {
+  "id": 2024,
+  "subject": "Toán",
+  "name": "Bài 24. Phép nhân và phép chia phân thức đại số",
+  "term": 2,
+  "desc": "Chương 6. Phân thức đại số",
+  "questions": [
+   {
+    "text": "(2/x) · (x²/4) (x ≠ 0) bằng:",
+    "options": [
+     "x/2",
+     "2/x",
+     "x²/2",
+     "1/(2x)"
+    ],
+    "answer": 0,
+    "explain": "Rút gọn."
+   },
+   {
+    "text": "(x/(x + 1)) · ((x + 1)/x²) bằng:",
+    "options": [
+     "x",
+     "1/x",
+     "x²",
+     "1"
+    ],
+    "answer": 1,
+    "explain": "Rút gọn x và (x + 1)."
+   },
+   {
+    "text": "Muốn chia A/B cho C/D (C/D ≠ 0) ta:",
+    "options": [
+     "chia tử cho tử, mẫu cho mẫu",
+     "cộng hai phân thức",
+     "nhân A/B với phân thức nghịch đảo D/C",
+     "nhân A/B với C/D"
+    ],
+    "answer": 2,
+    "explain": "Chia bằng nhân với nghịch đảo."
+   },
+   {
+    "text": "Phân thức nghịch đảo của (x + 1)/(x − 2) là:",
+    "options": [
+     "(x − 2)/(x + 1)",
+     "−(x + 1)/(x − 2)",
+     "(x + 1)/(2 − x)",
+     "1"
+    ],
+    "answer": 0,
+    "explain": "Đảo tử và mẫu."
+   },
+   {
+    "text": "(x/3) : (x/6) (x ≠ 0) bằng:",
+    "options": [
+     "1/2",
+     "2",
+     "6",
+     "18"
+    ],
+    "answer": 1,
+    "explain": "(x/3) · (6/x) = 2."
+   },
+   {
+    "text": "((x² − 1)/x) · (x/(x − 1)) (x ≠ 0, 1) bằng:",
+    "options": [
+     "x − 1",
+     "x²",
+     "1",
+     "x + 1"
+    ],
+    "answer": 3,
+    "explain": "(x − 1)(x + 1)/(x − 1)."
+   },
+   {
+    "text": "(4/x) : (2/x²) (x ≠ 0) bằng:",
+    "options": [
+     "2x",
+     "2/x",
+     "8/x³",
+     "x/2"
+    ],
+    "answer": 0,
+    "explain": "(4/x) · (x²/2) = 2x."
+   },
+   {
+    "text": "(x²/(x + 2)) : (x/(x + 2)) (x ≠ 0, −2) bằng:",
+    "options": [
+     "x²",
+     "1/x",
+     "x",
+     "2"
+    ],
+    "answer": 2,
+    "explain": "Rút gọn."
+   }
+  ]
+ },
+ {
+  "id": 2025,
+  "subject": "Toán",
+  "name": "Bài 25. Phương trình bậc nhất một ẩn",
+  "term": 2,
+  "desc": "Chương 7. Phương trình bậc nhất và hàm số bậc nhất",
+  "questions": [
+   {
+    "text": "Phương trình bậc nhất một ẩn có dạng:",
+    "options": [
+     "ax² + b = 0",
+     "ax + b = 0 (a ≠ 0)",
+     "a/x = b",
+     "0x + b = 0"
+    ],
+    "answer": 1,
+    "explain": "Định nghĩa."
+   },
+   {
+    "text": "Nghiệm của phương trình 2x − 6 = 0 là:",
+    "options": [
+     "3",
+     "−3",
+     "6",
+     "12"
+    ],
+    "answer": 0,
+    "explain": "x = 6/2."
+   },
+   {
+    "text": "Phương trình 3x + 5 = 11 có nghiệm:",
+    "options": [
+     "6",
+     "16/3",
+     "2",
+     "3"
+    ],
+    "answer": 2,
+    "explain": "3x = 6."
+   },
+   {
+    "text": "Phương trình nào là phương trình bậc nhất một ẩn?",
+    "options": [
+     "x² − 1 = 0",
+     "0x + 5 = 0",
+     "1/x = 2",
+     "2x + 3 = 0"
+    ],
+    "answer": 3,
+    "explain": "Có dạng ax + b = 0, a ≠ 0."
+   },
+   {
+    "text": "Phương trình 5x = 0 có nghiệm:",
+    "options": [
+     "5",
+     "0",
+     "−5",
+     "vô nghiệm"
+    ],
+    "answer": 1,
+    "explain": "x = 0."
+   },
+   {
+    "text": "Phương trình 2(x − 1) = x + 3 có nghiệm:",
+    "options": [
+     "5",
+     "1",
+     "−5",
+     "3"
+    ],
+    "answer": 0,
+    "explain": "2x − 2 = x + 3."
+   },
+   {
+    "text": "Khi chuyển một hạng tử từ vế này sang vế kia ta phải:",
+    "options": [
+     "giữ nguyên dấu",
+     "đổi dấu hạng tử đó",
+     "nhân với 2",
+     "bỏ hạng tử đó"
+    ],
+    "answer": 1,
+    "explain": "Quy tắc chuyển vế."
+   },
+   {
+    "text": "Phương trình (x − 1)/2 = 3 có nghiệm:",
+    "options": [
+     "5",
+     "6",
+     "7",
+     "4"
+    ],
+    "answer": 2,
+    "explain": "x − 1 = 6."
+   }
+  ]
+ },
+ {
+  "id": 2026,
+  "subject": "Toán",
+  "name": "Bài 26. Giải bài toán bằng cách lập phương trình",
+  "term": 2,
+  "desc": "Chương 7. Phương trình bậc nhất và hàm số bậc nhất",
+  "questions": [
+   {
+    "text": "Bước đầu tiên khi giải bài toán bằng cách lập phương trình là:",
+    "options": [
+     "giải phương trình",
+     "kết luận",
+     "chọn ẩn và đặt điều kiện cho ẩn",
+     "thử lại nghiệm"
+    ],
+    "answer": 2,
+    "explain": "Chọn ẩn trước."
+   },
+   {
+    "text": "Hai số tự nhiên liên tiếp có tổng 31. Số bé là:",
+    "options": [
+     "14",
+     "15",
+     "16",
+     "13"
+    ],
+    "answer": 1,
+    "explain": "x + (x + 1) = 31."
+   },
+   {
+    "text": "Hình chữ nhật dài hơn rộng 3 m, chu vi 26 m. Chiều rộng là:",
+    "options": [
+     "5 m",
+     "8 m",
+     "10 m",
+     "3 m"
+    ],
+    "answer": 0,
+    "explain": "2(2x + 3) = 26."
+   },
+   {
+    "text": "Tuổi mẹ gấp 3 lần tuổi con, tổng hai tuổi là 48. Tuổi con là:",
+    "options": [
+     "16",
+     "24",
+     "36",
+     "12"
+    ],
+    "answer": 3,
+    "explain": "x + 3x = 48."
+   },
+   {
+    "text": "Ô tô đi với vận tốc 60 km/h trong 2 giờ. Quãng đường là:",
+    "options": [
+     "30 km",
+     "62 km",
+     "120 km",
+     "240 km"
+    ],
+    "answer": 2,
+    "explain": "s = v · t."
+   },
+   {
+    "text": "Công thức tính quãng đường:",
+    "options": [
+     "vận tốc : thời gian",
+     "vận tốc × thời gian",
+     "vận tốc + thời gian",
+     "thời gian : vận tốc"
+    ],
+    "answer": 1,
+    "explain": "s = v · t."
+   },
+   {
+    "text": "Sau khi giải phương trình, cần:",
+    "options": [
+     "đối chiếu nghiệm với điều kiện của ẩn rồi kết luận",
+     "không cần làm gì",
+     "chỉ ghi đáp số",
+     "đổi dấu nghiệm"
+    ],
+    "answer": 0,
+    "explain": "Bước kiểm tra điều kiện."
+   },
+   {
+    "text": "Tổng hai số bằng 50, số này gấp 4 lần số kia. Số lớn là:",
+    "options": [
+     "10",
+     "40",
+     "30",
+     "25"
+    ],
+    "answer": 1,
+    "explain": "x + 4x = 50 nên x = 10."
+   }
+  ]
+ },
+ {
+  "id": 2027,
+  "subject": "Toán",
+  "name": "Bài 27. Khái niệm hàm số và đồ thị của hàm số",
+  "term": 2,
+  "desc": "Chương 7. Phương trình bậc nhất và hàm số bậc nhất",
+  "questions": [
+   {
+    "text": "Đại lượng y là hàm số của đại lượng x nếu:",
+    "options": [
+     "mỗi giá trị của y ứng với nhiều x",
+     "x và y luôn bằng nhau",
+     "mỗi giá trị của x xác định được duy nhất một giá trị của y",
+     "y luôn lớn hơn x"
+    ],
+    "answer": 2,
+    "explain": "Định nghĩa hàm số."
+   },
+   {
+    "text": "Cho hàm số y = 2x + 1. Giá trị của y khi x = 3 là:",
+    "options": [
+     "6",
+     "7",
+     "5",
+     "9"
+    ],
+    "answer": 1,
+    "explain": "2·3 + 1 = 7."
+   },
+   {
+    "text": "Cho y = x². Giá trị của y khi x = −2 là:",
+    "options": [
+     "−4",
+     "4",
+     "2",
+     "−2"
+    ],
+    "answer": 1,
+    "explain": "(−2)² = 4."
+   },
+   {
+    "text": "Điểm nào thuộc đồ thị hàm số y = 2x?",
+    "options": [
+     "(2; 2)",
+     "(1; 3)",
+     "(1; 2)",
+     "(0; 1)"
+    ],
+    "answer": 2,
+    "explain": "Thay x = 1: y = 2."
+   },
+   {
+    "text": "Đồ thị của hàm số y = f(x) là:",
+    "options": [
+     "tập hợp các điểm biểu diễn các cặp (x; f(x))",
+     "một số duy nhất",
+     "một đoạn thẳng cố định",
+     "bảng giá trị"
+    ],
+    "answer": 0,
+    "explain": "Định nghĩa đồ thị."
+   },
+   {
+    "text": "Trong mặt phẳng Oxy, điểm có hoành độ bằng 0 nằm trên:",
+    "options": [
+     "trục hoành",
+     "trục tung",
+     "cả hai trục",
+     "không nằm trên trục nào"
+    ],
+    "answer": 1,
+    "explain": "Hoành độ x = 0 là trục Oy."
+   },
+   {
+    "text": "Điểm A(3; −2) có tung độ là:",
+    "options": [
+     "3",
+     "1",
+     "−2",
+     "−3"
+    ],
+    "answer": 2,
+    "explain": "Tung độ là số thứ hai."
+   },
+   {
+    "text": "Hàm số y = 5 − x có giá trị tại x = 5 là:",
+    "options": [
+     "10",
+     "0",
+     "5",
+     "−5"
+    ],
+    "answer": 1,
+    "explain": "5 − 5 = 0."
+   }
+  ]
+ },
+ {
+  "id": 2028,
+  "subject": "Toán",
+  "name": "Bài 28. Hàm số bậc nhất và đồ thị của hàm số bậc nhất",
+  "term": 2,
+  "desc": "Chương 7. Phương trình bậc nhất và hàm số bậc nhất",
+  "questions": [
+   {
+    "text": "Hàm số bậc nhất có dạng:",
+    "options": [
+     "y = ax + b (a ≠ 0)",
+     "y = ax² + b",
+     "y = a/x",
+     "y = b"
+    ],
+    "answer": 0,
+    "explain": "Định nghĩa."
+   },
+   {
+    "text": "Hàm số nào là hàm số bậc nhất?",
+    "options": [
+     "y = x² + 1",
+     "y = 5",
+     "y = 3x − 2",
+     "y = 1/x"
+    ],
+    "answer": 2,
+    "explain": "Dạng ax + b, a = 3."
+   },
+   {
+    "text": "Hàm số y = −2x + 1 là hàm số:",
+    "options": [
+     "đồng biến",
+     "nghịch biến",
+     "không đổi",
+     "không xác định"
+    ],
+    "answer": 1,
+    "explain": "a = −2 < 0."
+   },
+   {
+    "text": "Đồ thị của hàm số y = ax + b (a ≠ 0) là:",
+    "options": [
+     "một parabol",
+     "một đường tròn",
+     "một đường thẳng",
+     "hai đường thẳng"
+    ],
+    "answer": 2,
+    "explain": "Đường thẳng."
+   },
+   {
+    "text": "Đồ thị y = 2x − 4 cắt trục tung tại điểm:",
+    "options": [
+     "(0; −4)",
+     "(−4; 0)",
+     "(2; 0)",
+     "(0; 2)"
+    ],
+    "answer": 0,
+    "explain": "Cho x = 0 được y = −4."
+   },
+   {
+    "text": "Đồ thị y = 2x − 4 cắt trục hoành tại điểm:",
+    "options": [
+     "(0; −4)",
+     "(2; 0)",
+     "(4; 0)",
+     "(−2; 0)"
+    ],
+    "answer": 1,
+    "explain": "Cho y = 0 được x = 2."
+   },
+   {
+    "text": "Đồ thị hàm số y = ax (a ≠ 0) đi qua:",
+    "options": [
+     "điểm (1; 0)",
+     "điểm (0; 1)",
+     "gốc tọa độ",
+     "không điểm cố định"
+    ],
+    "answer": 2,
+    "explain": "Khi x = 0 thì y = 0."
+   },
+   {
+    "text": "Hàm số y = 3x + 1 đồng biến khi:",
+    "options": [
+     "mọi x thuộc ℝ",
+     "chỉ khi x > 0",
+     "chỉ khi x < 0",
+     "không có x nào"
+    ],
+    "answer": 0,
+    "explain": "a = 3 > 0."
+   }
+  ]
+ },
+ {
+  "id": 2029,
+  "subject": "Toán",
+  "name": "Bài 29. Hệ số góc của đường thẳng",
+  "term": 2,
+  "desc": "Chương 7. Phương trình bậc nhất và hàm số bậc nhất",
+  "questions": [
+   {
+    "text": "Hệ số góc của đường thẳng y = 3x − 5 là:",
+    "options": [
+     "−5",
+     "3",
+     "5",
+     "−3"
+    ],
+    "answer": 1,
+    "explain": "Hệ số của x."
+   },
+   {
+    "text": "Hai đường thẳng y = ax + b và y = a'x + b' song song khi:",
+    "options": [
+     "a = a' và b ≠ b'",
+     "a ≠ a'",
+     "a = a' và b = b'",
+     "a · a' = −1"
+    ],
+    "answer": 0,
+    "explain": "Cùng hệ số góc, khác tung độ gốc."
+   },
+   {
+    "text": "y = 2x + 1 và y = 2x − 3 có vị trí:",
+    "options": [
+     "cắt nhau",
+     "trùng nhau",
+     "song song",
+     "vuông góc"
+    ],
+    "answer": 2,
+    "explain": "Cùng a = 2, khác b."
+   },
+   {
+    "text": "y = x + 2 và y = 2x + 2 có vị trí:",
+    "options": [
+     "song song",
+     "trùng nhau",
+     "cắt nhau",
+     "không xác định"
+    ],
+    "answer": 2,
+    "explain": "Hệ số góc khác nhau."
+   },
+   {
+    "text": "Hệ số góc của đường thẳng y = −x + 4 là:",
+    "options": [
+     "4",
+     "1",
+     "−4",
+     "−1"
+    ],
+    "answer": 3,
+    "explain": "a = −1."
+   },
+   {
+    "text": "Đường thẳng y = ax + b có a > 0 tạo với trục Ox một góc:",
+    "options": [
+     "tù",
+     "vuông",
+     "nhọn",
+     "bẹt"
+    ],
+    "answer": 2,
+    "explain": "Hàm số đồng biến."
+   },
+   {
+    "text": "y = 3x + m song song với y = 3x − 1 khi:",
+    "options": [
+     "m = −1",
+     "m ≠ −1",
+     "m = 3",
+     "m bất kì"
+    ],
+    "answer": 1,
+    "explain": "Khác tung độ gốc."
+   },
+   {
+    "text": "Đường thẳng đi qua (0; 2) và có hệ số góc 3 là:",
+    "options": [
+     "y = 3x + 2",
+     "y = 2x + 3",
+     "y = 3x − 2",
+     "y = x + 6"
+    ],
+    "answer": 0,
+    "explain": "y = ax + b, b = 2."
+   }
+  ]
+ },
+ {
+  "id": 2030,
+  "subject": "Toán",
+  "name": "Bài 30. Kết quả có thể và kết quả thuận lợi",
+  "term": 2,
+  "desc": "Chương 8. Mở đầu về tính xác suất của biến cố",
+  "questions": [
+   {
+    "text": "Gieo một đồng xu cân đối. Có bao nhiêu kết quả có thể?",
+    "options": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ],
+    "answer": 1,
+    "explain": "Sấp hoặc ngửa."
+   },
+   {
+    "text": "Gieo một con xúc xắc 6 mặt. Số kết quả có thể là:",
+    "options": [
+     "6",
+     "3",
+     "12",
+     "36"
+    ],
+    "answer": 0,
+    "explain": "Các mặt 1 đến 6."
+   },
+   {
+    "text": "Gieo xúc xắc. Số kết quả thuận lợi cho biến cố 'số chấm là số chẵn' là:",
+    "options": [
+     "2",
+     "4",
+     "6",
+     "3"
+    ],
+    "answer": 3,
+    "explain": "2, 4, 6."
+   },
+   {
+    "text": "Biến cố (trong phép thử) là:",
+    "options": [
+     "một con số",
+     "tập hợp một số kết quả của phép thử",
+     "một phép thử",
+     "một đồ thị"
+    ],
+    "answer": 1,
+    "explain": "Định nghĩa biến cố."
+   },
+   {
+    "text": "Rút một thẻ từ 10 thẻ đánh số 1–10. Số kết quả có thể là:",
+    "options": [
+     "10",
+     "5",
+     "9",
+     "1"
+    ],
+    "answer": 0,
+    "explain": "Mỗi thẻ là một kết quả."
+   },
+   {
+    "text": "Với 10 thẻ số 1–10, số kết quả thuận lợi cho 'số trên thẻ là số nguyên tố' là:",
+    "options": [
+     "3",
+     "5",
+     "4",
+     "6"
+    ],
+    "answer": 2,
+    "explain": "2, 3, 5, 7."
+   },
+   {
+    "text": "Với biến cố chắc chắn, số kết quả thuận lợi:",
+    "options": [
+     "bằng 0",
+     "nhiều hơn tổng",
+     "ít hơn tổng",
+     "bằng tổng số kết quả có thể"
+    ],
+    "answer": 3,
+    "explain": "Mọi kết quả đều thuận lợi."
+   },
+   {
+    "text": "Gieo hai đồng xu. Số kết quả có thể là:",
+    "options": [
+     "2",
+     "3",
+     "4",
+     "6"
+    ],
+    "answer": 2,
+    "explain": "SS, SN, NS, NN."
+   }
+  ]
+ },
+ {
+  "id": 2031,
+  "subject": "Toán",
+  "name": "Bài 31. Cách tính xác suất của biến cố bằng tỉ số",
+  "term": 2,
+  "desc": "Chương 8. Mở đầu về tính xác suất của biến cố",
+  "questions": [
+   {
+    "text": "Gieo xúc xắc cân đối. Xác suất xuất hiện mặt 6 chấm là:",
+    "options": [
+     "1/6",
+     "1/3",
+     "1/2",
+     "6"
+    ],
+    "answer": 0,
+    "explain": "1 kết quả thuận lợi / 6."
+   },
+   {
+    "text": "Xác suất của biến cố chắc chắn là:",
+    "options": [
+     "0",
+     "1/2",
+     "1",
+     "2"
+    ],
+    "answer": 2,
+    "explain": "Luôn xảy ra."
+   },
+   {
+    "text": "Xác suất của biến cố không thể là:",
+    "options": [
+     "1",
+     "0",
+     "1/2",
+     "−1"
+    ],
+    "answer": 1,
+    "explain": "Không bao giờ xảy ra."
+   },
+   {
+    "text": "Gieo xúc xắc. Xác suất mặt có số chấm chẵn là:",
+    "options": [
+     "1/6",
+     "1/3",
+     "2/3",
+     "1/2"
+    ],
+    "answer": 3,
+    "explain": "3/6."
+   },
+   {
+    "text": "Rút 1 thẻ từ 10 thẻ 1–10. Xác suất thẻ chia hết cho 5 là:",
+    "options": [
+     "1/10",
+     "1/5",
+     "1/2",
+     "2/5"
+    ],
+    "answer": 1,
+    "explain": "Thẻ 5 và 10: 2/10."
+   },
+   {
+    "text": "Xác suất của một biến cố luôn nằm trong khoảng:",
+    "options": [
+     "từ 0 đến 1",
+     "từ −1 đến 1",
+     "lớn hơn 1",
+     "từ 1 đến 10"
+    ],
+    "answer": 0,
+    "explain": "0 ≤ P ≤ 1."
+   },
+   {
+    "text": "Hộp có 3 bi đỏ, 2 bi xanh. Lấy ngẫu nhiên 1 bi. Xác suất bi đỏ là:",
+    "options": [
+     "2/5",
+     "3/5",
+     "1/2",
+     "3/2"
+    ],
+    "answer": 1,
+    "explain": "3 trên 5."
+   },
+   {
+    "text": "Xác suất P(A) bằng:",
+    "options": [
+     "số kết quả có thể chia cho số kết quả thuận lợi",
+     "số kết quả thuận lợi cho A chia cho số kết quả có thể",
+     "tổng hai số trên",
+     "hiệu hai số trên"
+    ],
+    "answer": 1,
+    "explain": "Tỉ số."
+   }
+  ]
+ },
+ {
+  "id": 2032,
+  "subject": "Toán",
+  "name": "Bài 32. Mối liên hệ giữa xác suất thực nghiệm với xác suất lí thuyết",
+  "term": 2,
+  "desc": "Chương 8. Mở đầu về tính xác suất của biến cố",
+  "questions": [
+   {
+    "text": "Xác suất thực nghiệm của biến cố A bằng:",
+    "options": [
+     "số lần A xảy ra chia cho tổng số lần thực hiện phép thử",
+     "số kết quả có thể chia cho 2",
+     "luôn bằng 1/2",
+     "số lần thử cộng số lần A xảy ra"
+    ],
+    "answer": 0,
+    "explain": "Dựa trên số liệu thực tế."
+   },
+   {
+    "text": "Tung đồng xu 100 lần được 48 lần ngửa. Xác suất thực nghiệm mặt ngửa là:",
+    "options": [
+     "0,52",
+     "0,48",
+     "0,5",
+     "48"
+    ],
+    "answer": 1,
+    "explain": "48/100."
+   },
+   {
+    "text": "Khi số lần thử rất lớn thì xác suất thực nghiệm thường:",
+    "options": [
+     "càng xa xác suất lí thuyết",
+     "luôn bằng 0",
+     "gần với xác suất lí thuyết",
+     "luôn bằng 1"
+    ],
+    "answer": 2,
+    "explain": "Quy luật số lớn."
+   },
+   {
+    "text": "Xác suất lí thuyết mặt ngửa khi tung đồng xu cân đối là:",
+    "options": [
+     "1",
+     "0",
+     "1/4",
+     "1/2"
+    ],
+    "answer": 3,
+    "explain": "Hai kết quả đồng khả năng."
+   },
+   {
+    "text": "Gieo xúc xắc 60 lần, mặt 6 chấm xuất hiện 12 lần. Xác suất thực nghiệm là:",
+    "options": [
+     "0,2",
+     "0,1",
+     "0,5",
+     "12"
+    ],
+    "answer": 0,
+    "explain": "12/60."
+   },
+   {
+    "text": "Xác suất thực nghiệm phụ thuộc vào:",
+    "options": [
+     "chỉ lí thuyết",
+     "kết quả của các lần thử thực tế",
+     "màu của đồng xu",
+     "người làm thí nghiệm"
+    ],
+    "answer": 1,
+    "explain": "Dựa trên dữ liệu đo được."
+   },
+   {
+    "text": "Tung đồng xu 50 lần, mặt sấp 24 lần. Xác suất thực nghiệm mặt ngửa là:",
+    "options": [
+     "0,48",
+     "0,5",
+     "0,52",
+     "0,26"
+    ],
+    "answer": 2,
+    "explain": "26/50."
+   },
+   {
+    "text": "Xác suất lí thuyết 'số chấm lớn hơn 4' khi gieo xúc xắc là:",
+    "options": [
+     "1/6",
+     "1/2",
+     "1/3",
+     "2/3"
+    ],
+    "answer": 2,
+    "explain": "Mặt 5 và 6: 2/6."
+   }
+  ]
+ },
+ {
+  "id": 2033,
+  "subject": "Toán",
+  "name": "Bài 33. Hai tam giác đồng dạng",
+  "term": 2,
+  "desc": "Chương 9. Tam giác đồng dạng",
+  "questions": [
+   {
+    "text": "Hai tam giác đồng dạng là hai tam giác có:",
+    "options": [
+     "các cạnh bằng nhau",
+     "các góc tương ứng bằng nhau và các cạnh tương ứng tỉ lệ",
+     "cùng chu vi",
+     "cùng diện tích"
+    ],
+    "answer": 1,
+    "explain": "Định nghĩa."
+   },
+   {
+    "text": "Tỉ số đồng dạng của ΔABC ∽ ΔDEF với AB = 4, DE = 8 là:",
+    "options": [
+     "2",
+     "1/2",
+     "4",
+     "1/4"
+    ],
+    "answer": 1,
+    "explain": "AB/DE = 4/8."
+   },
+   {
+    "text": "ΔABC ∽ ΔDEF theo tỉ số k thì tỉ số chu vi bằng:",
+    "options": [
+     "k²",
+     "1/k",
+     "k",
+     "2k"
+    ],
+    "answer": 2,
+    "explain": "Tỉ số chu vi bằng tỉ số đồng dạng."
+   },
+   {
+    "text": "ΔABC ∽ ΔMNP và ∠A = 50°. Khi đó ∠M bằng:",
+    "options": [
+     "50°",
+     "40°",
+     "130°",
+     "90°"
+    ],
+    "answer": 0,
+    "explain": "Góc tương ứng bằng nhau."
+   },
+   {
+    "text": "Hai tam giác bằng nhau thì:",
+    "options": [
+     "không đồng dạng",
+     "đồng dạng với tỉ số 1",
+     "đồng dạng với tỉ số 2",
+     "chỉ đồng dạng nếu cân"
+    ],
+    "answer": 1,
+    "explain": "Trường hợp đặc biệt của đồng dạng."
+   },
+   {
+    "text": "MN // BC (M ∈ AB, N ∈ AC) thì ΔAMN và ΔABC:",
+    "options": [
+     "bằng nhau",
+     "không liên quan",
+     "đồng dạng",
+     "cùng diện tích"
+    ],
+    "answer": 2,
+    "explain": "Định lí tam giác đồng dạng."
+   },
+   {
+    "text": "Hai tam giác đều bất kì:",
+    "options": [
+     "luôn đồng dạng",
+     "không đồng dạng",
+     "chỉ đồng dạng khi cạnh bằng nhau",
+     "chỉ đồng dạng khi cùng chu vi"
+    ],
+    "answer": 0,
+    "explain": "Mọi góc đều 60°."
+   },
+   {
+    "text": "ΔABC ∽ ΔDEF theo tỉ số k thì tỉ số diện tích bằng:",
+    "options": [
+     "k",
+     "2k",
+     "k²",
+     "1/k"
+    ],
+    "answer": 2,
+    "explain": "Diện tích tỉ lệ bình phương tỉ số."
+   }
+  ]
+ },
+ {
+  "id": 2034,
+  "subject": "Toán",
+  "name": "Bài 34. Ba trường hợp đồng dạng của hai tam giác",
+  "term": 2,
+  "desc": "Chương 9. Tam giác đồng dạng",
+  "questions": [
+   {
+    "text": "Trường hợp c.c.c: hai tam giác đồng dạng nếu:",
+    "options": [
+     "ba cạnh tỉ lệ",
+     "hai cạnh tỉ lệ",
+     "ba góc bằng nhau",
+     "một góc bằng nhau"
+    ],
+    "answer": 0,
+    "explain": "Cạnh – cạnh – cạnh."
+   },
+   {
+    "text": "Trường hợp c.g.c: hai tam giác đồng dạng nếu:",
+    "options": [
+     "hai cạnh tỉ lệ và góc xen giữa bằng nhau",
+     "hai cạnh tỉ lệ",
+     "một cạnh bằng nhau",
+     "hai góc bằng nhau"
+    ],
+    "answer": 0,
+    "explain": "Cạnh – góc – cạnh."
+   },
+   {
+    "text": "Trường hợp g.g: hai tam giác đồng dạng nếu:",
+    "options": [
+     "hai cạnh bằng nhau",
+     "hai góc của tam giác này lần lượt bằng hai góc của tam giác kia",
+     "một góc bằng nhau",
+     "cùng chu vi"
+    ],
+    "answer": 1,
+    "explain": "Góc – góc."
+   },
+   {
+    "text": "ΔABC: 3, 4, 5; ΔDEF: 6, 8, 10. Hai tam giác:",
+    "options": [
+     "không đồng dạng",
+     "bằng nhau",
+     "đồng dạng (c.c.c) với tỉ số 1/2",
+     "đồng dạng với tỉ số 2/3"
+    ],
+    "answer": 2,
+    "explain": "Các cạnh tỉ lệ 1/2."
+   },
+   {
+    "text": "ΔABC có ∠A = 40°, ∠B = 60°; ΔDEF có ∠D = 40°, ∠E = 60°. Hai tam giác:",
+    "options": [
+     "không đồng dạng",
+     "bằng nhau",
+     "đồng dạng (g.g)",
+     "chỉ đồng dạng nếu vuông"
+    ],
+    "answer": 2,
+    "explain": "Hai cặp góc bằng nhau."
+   },
+   {
+    "text": "ΔABC, ΔDEF có ∠A = ∠D = 70°, AB/DE = AC/DF = 2. Hai tam giác:",
+    "options": [
+     "đồng dạng (c.g.c)",
+     "không đồng dạng",
+     "bằng nhau",
+     "chỉ có một cặp góc"
+    ],
+    "answer": 0,
+    "explain": "Hai cạnh tỉ lệ, góc xen giữa bằng nhau."
+   },
+   {
+    "text": "Hai tam giác cân có một cặp góc ở đỉnh bằng nhau thì:",
+    "options": [
+     "bằng nhau",
+     "không đồng dạng",
+     "đồng dạng",
+     "cùng diện tích"
+    ],
+    "answer": 2,
+    "explain": "Các góc ở đáy cũng bằng nhau."
+   },
+   {
+    "text": "Hai tam giác vuông cân bất kì:",
+    "options": [
+     "luôn đồng dạng",
+     "không bao giờ đồng dạng",
+     "chỉ đồng dạng khi bằng nhau",
+     "chỉ đồng dạng khi cạnh bằng 1"
+    ],
+    "answer": 0,
+    "explain": "Các góc 45°, 45°, 90°."
+   }
+  ]
+ },
+ {
+  "id": 2035,
+  "subject": "Toán",
+  "name": "Bài 35. Định lí Pythagore và ứng dụng",
+  "term": 2,
+  "desc": "Chương 9. Tam giác đồng dạng",
+  "questions": [
+   {
+    "text": "Trong tam giác vuông, bình phương cạnh huyền bằng:",
+    "options": [
+     "hiệu bình phương hai cạnh góc vuông",
+     "tổng bình phương hai cạnh góc vuông",
+     "tích hai cạnh góc vuông",
+     "tổng hai cạnh góc vuông"
+    ],
+    "answer": 1,
+    "explain": "Định lí Pythagore."
+   },
+   {
+    "text": "Tam giác vuông có hai cạnh góc vuông 3 và 4. Cạnh huyền là:",
+    "options": [
+     "7",
+     "6",
+     "5",
+     "12"
+    ],
+    "answer": 2,
+    "explain": "√(9 + 16) = 5."
+   },
+   {
+    "text": "Tam giác vuông có cạnh huyền 13, một cạnh góc vuông 5. Cạnh góc vuông kia là:",
+    "options": [
+     "8",
+     "12",
+     "18",
+     "10"
+    ],
+    "answer": 1,
+    "explain": "√(169 − 25) = 12."
+   },
+   {
+    "text": "Bộ ba số nào là ba cạnh của một tam giác vuông?",
+    "options": [
+     "4, 5, 6",
+     "5, 6, 7",
+     "2, 3, 4",
+     "6, 8, 10"
+    ],
+    "answer": 3,
+    "explain": "36 + 64 = 100."
+   },
+   {
+    "text": "Nếu tam giác có a² = b² + c² thì:",
+    "options": [
+     "tam giác nhọn",
+     "tam giác vuông",
+     "tam giác tù",
+     "tam giác đều"
+    ],
+    "answer": 1,
+    "explain": "Định lí Pythagore đảo."
+   },
+   {
+    "text": "Tam giác có ba cạnh 7, 24, 25 là tam giác:",
+    "options": [
+     "vuông",
+     "nhọn",
+     "tù",
+     "đều"
+    ],
+    "answer": 0,
+    "explain": "49 + 576 = 625."
+   },
+   {
+    "text": "Hình vuông cạnh 1 có đường chéo dài:",
+    "options": [
+     "1",
+     "2",
+     "√2",
+     "√3"
+    ],
+    "answer": 2,
+    "explain": "√(1² + 1²)."
+   },
+   {
+    "text": "Tam giác vuông cân có cạnh góc vuông 2. Cạnh huyền bằng:",
+    "options": [
+     "2√2",
+     "4",
+     "2",
+     "√2"
+    ],
+    "answer": 0,
+    "explain": "√(4 + 4) = 2√2."
+   }
+  ]
+ },
+ {
+  "id": 2036,
+  "subject": "Toán",
+  "name": "Bài 36. Các trường hợp đồng dạng của hai tam giác vuông",
+  "term": 2,
+  "desc": "Chương 9. Tam giác đồng dạng",
+  "questions": [
+   {
+    "text": "Hai tam giác vuông đồng dạng nếu:",
+    "options": [
+     "có một cặp góc nhọn bằng nhau",
+     "có cạnh huyền bằng nhau",
+     "cùng chu vi",
+     "có một cạnh bằng nhau"
+    ],
+    "answer": 0,
+    "explain": "Trường hợp góc nhọn."
+   },
+   {
+    "text": "Hai tam giác vuông đồng dạng nếu hai cạnh góc vuông của tam giác này:",
+    "options": [
+     "bằng nhau",
+     "tỉ lệ với hai cạnh góc vuông của tam giác kia",
+     "cùng chu vi",
+     "bằng cạnh huyền"
+    ],
+    "answer": 1,
+    "explain": "Trường hợp hai cạnh góc vuông."
+   },
+   {
+    "text": "Hai tam giác vuông có cạnh huyền và một cạnh góc vuông tỉ lệ thì:",
+    "options": [
+     "không đồng dạng",
+     "bằng nhau",
+     "đồng dạng",
+     "chỉ cân"
+    ],
+    "answer": 2,
+    "explain": "Trường hợp cạnh huyền – cạnh góc vuông."
+   },
+   {
+    "text": "ΔABC vuông tại A, AH ⊥ BC. ΔABH ∽ ΔCBA theo trường hợp:",
+    "options": [
+     "c.c.c",
+     "c.g.c",
+     "không đồng dạng",
+     "g.g (chung góc B, cùng có một góc vuông)"
+    ],
+    "answer": 3,
+    "explain": "Hai góc bằng nhau."
+   },
+   {
+    "text": "ΔABC vuông tại A, AH là đường cao. Hệ thức đúng là:",
+    "options": [
+     "AB² = BH · BC",
+     "AB = BH · BC",
+     "AB² = BH · CH",
+     "AB² = AH · BC"
+    ],
+    "answer": 0,
+    "explain": "Từ ΔABH ∽ ΔCBA."
+   },
+   {
+    "text": "ΔABC vuông tại A, AH ⊥ BC. AH² bằng:",
+    "options": [
+     "AB · AC",
+     "BH · CH",
+     "BC²",
+     "BH + CH"
+    ],
+    "answer": 1,
+    "explain": "Từ ΔABH ∽ ΔCAH."
+   },
+   {
+    "text": "Tam giác vuông có cạnh góc vuông 6, 8 đồng dạng với tam giác vuông có cạnh góc vuông 3 và x (3 ứng với 6). x bằng:",
+    "options": [
+     "4",
+     "3",
+     "5",
+     "2"
+    ],
+    "answer": 0,
+    "explain": "Tỉ số 1/2 nên x = 4."
+   },
+   {
+    "text": "Tỉ số hai đường cao tương ứng của hai tam giác đồng dạng bằng:",
+    "options": [
+     "bình phương tỉ số đồng dạng",
+     "tỉ số đồng dạng",
+     "1",
+     "tỉ số diện tích"
+    ],
+    "answer": 1,
+    "explain": "Bằng tỉ số đồng dạng."
+   }
+  ]
+ },
+ {
+  "id": 2037,
+  "subject": "Toán",
+  "name": "Bài 37. Hình đồng dạng",
+  "term": 2,
+  "desc": "Chương 9. Tam giác đồng dạng",
+  "questions": [
+   {
+    "text": "Hai hình đồng dạng là hai hình có:",
+    "options": [
+     "cùng hình dạng nhưng kích thước có thể khác nhau",
+     "cùng diện tích",
+     "cùng chu vi",
+     "cùng màu"
+    ],
+    "answer": 0,
+    "explain": "Phóng to hoặc thu nhỏ."
+   },
+   {
+    "text": "Phép phóng to hoặc thu nhỏ một hình theo cùng một tỉ lệ cho ta:",
+    "options": [
+     "hình bằng hình ban đầu",
+     "hình đồng dạng với hình ban đầu",
+     "hình khác hẳn",
+     "hình có diện tích bằng nhau"
+    ],
+    "answer": 1,
+    "explain": "Phép đồng dạng."
+   },
+   {
+    "text": "Hai hình tròn bất kì:",
+    "options": [
+     "không đồng dạng",
+     "chỉ đồng dạng nếu cùng bán kính",
+     "luôn đồng dạng",
+     "chỉ đồng dạng nếu cùng tâm"
+    ],
+    "answer": 2,
+    "explain": "Cùng hình dạng."
+   },
+   {
+    "text": "Hai hình vuông bất kì:",
+    "options": [
+     "đồng dạng",
+     "không đồng dạng",
+     "bằng nhau",
+     "chỉ đồng dạng khi cạnh chẵn"
+    ],
+    "answer": 0,
+    "explain": "Mọi góc vuông, cạnh tỉ lệ."
+   },
+   {
+    "text": "Hai hình chữ nhật bất kì:",
+    "options": [
+     "luôn đồng dạng",
+     "không nhất thiết đồng dạng",
+     "luôn bằng nhau",
+     "luôn cùng chu vi"
+    ],
+    "answer": 1,
+    "explain": "Còn phụ thuộc tỉ số các cạnh."
+   },
+   {
+    "text": "Bản đồ tỉ lệ 1 : 1 000 000. 1 cm trên bản đồ ứng với thực tế:",
+    "options": [
+     "1 km",
+     "100 km",
+     "10 m",
+     "10 km"
+    ],
+    "answer": 3,
+    "explain": "1 000 000 cm = 10 km."
+   },
+   {
+    "text": "Hai hình đồng dạng theo tỉ số k thì tỉ số chu vi bằng:",
+    "options": [
+     "k",
+     "k²",
+     "1/k",
+     "2k"
+    ],
+    "answer": 0,
+    "explain": "Chu vi tỉ lệ với tỉ số đồng dạng."
+   },
+   {
+    "text": "Hình nào luôn đồng dạng với nhau?",
+    "options": [
+     "hai hình thoi",
+     "hai hình chữ nhật",
+     "hai tam giác cân",
+     "hai tam giác đều"
+    ],
+    "answer": 3,
+    "explain": "Mọi tam giác đều có các góc 60°."
+   }
+  ]
+ },
+ {
+  "id": 2038,
+  "subject": "Toán",
+  "name": "Bài 38. Hình chóp tam giác đều",
+  "term": 2,
+  "desc": "Chương 10. Một số hình khối trong thực tiễn",
+  "questions": [
+   {
+    "text": "Đáy của hình chóp tam giác đều là:",
+    "options": [
+     "tam giác đều",
+     "hình vuông",
+     "tam giác vuông",
+     "hình tròn"
+    ],
+    "answer": 0,
+    "explain": "Tam giác đều."
+   },
+   {
+    "text": "Các mặt bên của hình chóp tam giác đều là:",
+    "options": [
+     "các tam giác vuông",
+     "các hình vuông",
+     "các tam giác đều bất kì",
+     "các tam giác cân bằng nhau"
+    ],
+    "answer": 3,
+    "explain": "Tam giác cân bằng nhau."
+   },
+   {
+    "text": "Hình chóp tam giác đều có tất cả bao nhiêu mặt (kể cả đáy)?",
+    "options": [
+     "3",
+     "5",
+     "4",
+     "6"
+    ],
+    "answer": 2,
+    "explain": "1 đáy và 3 mặt bên."
+   },
+   {
+    "text": "Hình chóp tam giác đều có bao nhiêu cạnh?",
+    "options": [
+     "6",
+     "4",
+     "3",
+     "9"
+    ],
+    "answer": 0,
+    "explain": "3 cạnh đáy và 3 cạnh bên."
+   },
+   {
+    "text": "Hình chóp tam giác đều có bao nhiêu đỉnh?",
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ],
+    "answer": 1,
+    "explain": "3 đỉnh đáy và 1 đỉnh chóp."
+   },
+   {
+    "text": "Chân đường cao của hình chóp tam giác đều trùng với:",
+    "options": [
+     "một đỉnh của đáy",
+     "trung điểm một cạnh bên",
+     "tâm của tam giác đều ở đáy",
+     "đỉnh chóp"
+    ],
+    "answer": 2,
+    "explain": "Tâm đường tròn ngoại tiếp đáy."
+   },
+   {
+    "text": "Thể tích hình chóp bằng:",
+    "options": [
+     "S đáy × h",
+     "(1/3) · S đáy × h",
+     "(1/2) · S đáy × h",
+     "3 · S đáy × h"
+    ],
+    "answer": 1,
+    "explain": "V = S·h/3."
+   },
+   {
+    "text": "Hình chóp tam giác đều có diện tích đáy 12 cm², chiều cao 6 cm. Thể tích là:",
+    "options": [
+     "72 cm³",
+     "36 cm³",
+     "24 cm³",
+     "12 cm³"
+    ],
+    "answer": 2,
+    "explain": "(1/3) · 12 · 6."
+   }
+  ]
+ },
+ {
+  "id": 2039,
+  "subject": "Toán",
+  "name": "Bài 39. Hình chóp tứ giác đều",
+  "term": 2,
+  "desc": "Chương 10. Một số hình khối trong thực tiễn",
+  "questions": [
+   {
+    "text": "Đáy của hình chóp tứ giác đều là:",
+    "options": [
+     "tam giác đều",
+     "hình chữ nhật bất kì",
+     "hình thoi bất kì",
+     "hình vuông"
+    ],
+    "answer": 3,
+    "explain": "Hình vuông."
+   },
+   {
+    "text": "Số mặt bên của hình chóp tứ giác đều là:",
+    "options": [
+     "4",
+     "3",
+     "5",
+     "8"
+    ],
+    "answer": 0,
+    "explain": "Mỗi cạnh đáy tạo một mặt bên."
+   },
+   {
+    "text": "Hình chóp tứ giác đều có tổng cộng bao nhiêu mặt?",
+    "options": [
+     "4",
+     "6",
+     "5",
+     "8"
+    ],
+    "answer": 2,
+    "explain": "4 mặt bên và 1 đáy."
+   },
+   {
+    "text": "Số cạnh của hình chóp tứ giác đều là:",
+    "options": [
+     "5",
+     "8",
+     "6",
+     "12"
+    ],
+    "answer": 1,
+    "explain": "4 cạnh đáy và 4 cạnh bên."
+   },
+   {
+    "text": "Số đỉnh của hình chóp tứ giác đều là:",
+    "options": [
+     "5",
+     "4",
+     "6",
+     "8"
+    ],
+    "answer": 0,
+    "explain": "4 đỉnh đáy và 1 đỉnh chóp."
+   },
+   {
+    "text": "Chóp tứ giác đều có đáy cạnh 6 cm, chiều cao 5 cm. Thể tích là:",
+    "options": [
+     "180 cm³",
+     "90 cm³",
+     "30 cm³",
+     "60 cm³"
+    ],
+    "answer": 3,
+    "explain": "(1/3) · 36 · 5 = 60."
+   },
+   {
+    "text": "Các mặt bên của hình chóp tứ giác đều là:",
+    "options": [
+     "các hình vuông",
+     "các tam giác cân bằng nhau",
+     "các hình chữ nhật",
+     "các tam giác vuông"
+    ],
+    "answer": 1,
+    "explain": "Tam giác cân bằng nhau."
+   },
+   {
+    "text": "Diện tích xung quanh hình chóp đều bằng:",
+    "options": [
+     "chu vi đáy nhân chiều cao",
+     "diện tích đáy nhân trung đoạn",
+     "nửa chu vi đáy nhân trung đoạn",
+     "tổng các cạnh bên"
+    ],
+    "answer": 2,
+    "explain": "S_xq = p · d."
+   }
+  ]
+ }
+]
