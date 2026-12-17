@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: xhamhoc
+    runtime: docker
+    plan: starter          # ổ đĩa lưu bền yêu cầu gói trả phí
+    disk:
+      name: xhamhoc-data
+      mountPath: /data
+      sizeGB: 1

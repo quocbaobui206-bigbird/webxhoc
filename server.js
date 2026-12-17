@@ -8,6 +8,7 @@ const PORT = process.env.PORT || 3000;
 const DB_FILE = process.env.DB_FILE || path.join(__dirname, 'data', 'xhamhoc.db');
 const PUBLIC = path.join(__dirname, 'public');
 
+fs.mkdirSync(path.dirname(DB_FILE), { recursive: true });
 const db = new DatabaseSync(DB_FILE);
 db.exec(`
 PRAGMA journal_mode=WAL; PRAGMA foreign_keys=ON;
